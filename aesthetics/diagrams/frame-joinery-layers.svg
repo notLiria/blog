@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">One bay of a Song hall, layer by layer</text>
+<rect x="60" y="540" width="80" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="300" y="540" width="80" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="80,540 120,540 126,255 92,255" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="320,540 360,540 348,255 314,255" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="70" y1="540" x2="70" y2="255" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="92" y="226" width="256" height="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="84" y="204" width="272" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="80" y="178" width="60" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="96" y="152" width="28" height="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="190" y="178" width="60" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="206" y="152" width="28" height="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="300" y="178" width="60" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="316" y="152" width="28" height="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="80" y="140" width="280" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="76" y="108" width="288" height="32" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="110" cy="86" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="220" cy="86" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="330" cy="86" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M50,112 L220,40 L390,112" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="420" y="70" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">槫</tspan> purlin</text>
+<line x1="414" y1="64" x2="348" y2="82" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="348" cy="82" r="3" fill="#3a2f25"/>
+<text x="420" y="130" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">梁</tspan> beam</text>
+<line x1="414" y1="124" x2="364" y2="124" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="364" cy="124" r="3" fill="#3a2f25"/>
+<text x="420" y="184" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">铺作</tspan> bracket layer</text>
+<line x1="414" y1="178" x2="360" y2="190" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="360" cy="190" r="3" fill="#3a2f25"/>
+<text x="420" y="220" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">普拍方</tspan> plank on top</text>
+<line x1="414" y1="214" x2="356" y2="214" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="356" cy="214" r="3" fill="#3a2f25"/>
+<text x="420" y="252" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">阑额</tspan> tie-beam</text>
+<line x1="414" y1="246" x2="348" y2="242" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="348" cy="242" r="3" fill="#3a2f25"/>
+<text x="420" y="380" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">柱</tspan> column</text>
+<line x1="414" y1="374" x2="340" y2="380" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="340" cy="380" r="3" fill="#3a2f25"/>
+<text x="420" y="440" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">侧脚</tspan> lean inward</text>
+<text x="420" y="466" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">(dashed line: plumb)</text>
+<line x1="414" y1="434" x2="345" y2="330" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="345" cy="330" r="3" fill="#3a2f25"/>
+<text x="420" y="560" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">柱础</tspan> stone plinth</text>
+<line x1="414" y1="554" x2="380" y2="553" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="380" cy="553" r="3" fill="#3a2f25"/>
+</svg>

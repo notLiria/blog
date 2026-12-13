@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<g transform="translate(-130,0)">
+<path d="M160,90 L500,90 L470,50 L190,50 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="190" y="90" width="280" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M196,132 L230,132 L230,120 L221,120 L221,108 L205,108 L205,120 L196,120 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M243,132 L277,132 L277,120 L268,120 L268,108 L252,108 L252,120 L243,120 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M290,132 L324,132 L324,120 L315,120 L315,108 L299,108 L299,120 L290,120 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M337,132 L371,132 L371,120 L362,120 L362,108 L346,108 L346,120 L337,120 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M384,132 L418,132 L418,120 L409,120 L409,108 L393,108 L393,120 L384,120 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M431,132 L465,132 L465,120 L456,120 L456,108 L440,108 L440,120 L431,120 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="190" y="134" width="280" height="74" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="212" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="251" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="290" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="329" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="368" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="407" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="446" cy="171" rx="13" ry="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="190" y="208" width="280" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="280" y="218" width="100" height="50" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<rect x="198" y="216" width="74" height="54" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="388" y="216" width="74" height="54" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="190" y="278" width="280" height="64" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="212" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="251" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="290" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="329" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="368" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="407" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="446" cy="310" rx="13" ry="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="180" y="278" width="24" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M180,378 L204,378 L192,400 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="456" y="278" width="24" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M456,378 L480,378 L468,400 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="220" y="342" width="220" height="230" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<line x1="160" y1="572" x2="500" y2="572" stroke="#3a2f25" stroke-width="2"/>
+</g>
+<line x1="330" y1="112" x2="370" y2="84" stroke="#3a2f25" stroke-width="1"/><circle cx="330" cy="112" r="3" fill="#3a2f25"/>
+<text x="370" y="90" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">檐拱 一斗三升</text>
+<text x="370" y="112" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">eave brackets (6 sets)</text>
+<line x1="330" y1="171" x2="370" y2="154" stroke="#3a2f25" stroke-width="1"/><circle cx="330" cy="171" r="3" fill="#3a2f25"/>
+<text x="370" y="160" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">上额枋 透雕</text>
+<text x="370" y="182" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">upper lintel, pierced picture</text>
+<line x1="310" y1="243" x2="370" y2="224" stroke="#3a2f25" stroke-width="1"/><circle cx="310" cy="243" r="3" fill="#3a2f25"/>
+<text x="370" y="230" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">兜肚 / 匾额</text>
+<text x="370" y="252" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">stomach panel / plaque</text>
+<line x1="330" y1="310" x2="370" y2="294" stroke="#3a2f25" stroke-width="1"/><circle cx="330" cy="310" r="3" fill="#3a2f25"/>
+<text x="370" y="300" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">下额枋 透雕</text>
+<text x="370" y="322" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lower lintel, pierced picture</text>
+<line x1="338" y1="350" x2="370" y2="364" stroke="#3a2f25" stroke-width="1"/><circle cx="338" cy="350" r="3" fill="#3a2f25"/>
+<text x="370" y="370" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">垂花柱</text>
+<text x="370" y="392" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">pendant post</text>
+<line x1="310" y1="450" x2="370" y2="454" stroke="#3a2f25" stroke-width="1"/><circle cx="310" cy="450" r="3" fill="#3a2f25"/>
+<text x="370" y="460" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">门洞</text>
+<text x="370" y="482" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">doorway</text>
+</svg>

@@ -106,26 +106,27 @@ export function mountViewer(root, data, opts = {}) {
         eye.setAttribute('aria-pressed', String(!off)); eye.classList.toggle('off', off);
         eye.title = off ? 'Show this label' : 'Hide this label';
         eye.setAttribute('aria-label', `${off ? 'Show' : 'Hide'} the ${g.p.en} label`);
-        eye.innerHTML = off ? EYE_OFF : EYE;
+        eye.innerHTML = off ? EYE_OFF : EYE; dirty = true;
       };
       if (eye) eye.onkeydown = e => e.stopPropagation();
     });
   }
 
-  let selected = null, hovered = null;
+  let selected = null, hovered = null, dirty = true;
   function paint() {
     items.forEach(it => {
       const on = it.key === selected, hv = it.key === hovered;
       it.mat.emissive.set(on ? 0x8a2e14 : hv ? 0x5a3a18 : 0x000000);
       it.mat.emissiveIntensity = on ? 0.55 : hv ? 0.45 : 0;
       const dim = selected && !on && it.p.kind !== 'ghost';
-      it.mat.transparent = dim || it.p.kind === 'ghost';
+      const tr = dim || it.p.kind === 'ghost';
+      if (it.mat.transparent !== tr) { it.mat.transparent = tr; it.mat.depthWrite = !tr; it.mat.needsUpdate = true; }
       it.mat.opacity = dim ? 0.22 : it.p.kind === 'ghost' ? 0.35 : 1;
-      it.mat.depthWrite = !it.mat.transparent;
       it.edges.material.opacity = dim ? 0.12 : it.p.kind === 'ghost' ? 0.15 : 0.55;
       it.grp.children[1] && (it.grp.children[1].visible = !dim);
     });
     labels.forEach(l => l.el.classList.toggle('on', l.it.key === selected));
+    dirty = true;
     if (compact) return;
     root.querySelectorAll('.av-list li').forEach(li => li.classList.toggle('on', groups[+li.dataset.i].key === selected));
     const g = groups.find(x => x.key === selected);
@@ -138,9 +139,10 @@ export function mountViewer(root, data, opts = {}) {
 
   // explode
   let ex = opts.explode ?? 0;
-  function place() { items.forEach(it => it.grp.position.copy(it.ex).multiplyScalar(ex)); }
+  function place() { items.forEach(it => it.grp.position.copy(it.ex).multiplyScalar(ex)); dirty = true; }
   // section
   let axis = '', cut = 0.5, flip = false;
+  let clipOn = false;
   function section() {
     clip.length = 0;
     if (axis) {
@@ -152,7 +154,9 @@ export function mountViewer(root, data, opts = {}) {
       plane.normal.copy(n); plane.constant = -n.getComponent(i) * at;
       clip.push(plane);
     }
-    items.forEach(it => { it.mat.needsUpdate = true; });
+    // the shaders only change when the plane is switched on or off, not when it moves
+    if (clipOn !== !!axis) { clipOn = !!axis; items.forEach(it => { it.mat.needsUpdate = true; }); }
+    dirty = true;
   }
   place(); section(); paint();
 
@@ -170,7 +174,7 @@ export function mountViewer(root, data, opts = {}) {
     ax.onchange = () => { axis = ax.value; cutEl.disabled = flipEl.disabled = !axis; section(); };
     cutEl.oninput = () => { cut = +cutEl.value; section(); };
     flipEl.onchange = () => { flip = flipEl.checked; section(); };
-    const lab = $('.av-lab'); lab.onchange = () => labelLayer.classList.toggle('off', !lab.checked);
+    const lab = $('.av-lab'); lab.onchange = () => { labelLayer.classList.toggle('off', !lab.checked); dirty = true; };
     $('.av-reset').onclick = () => { ex = 0; exEl.value = 0; axis = ''; ax.value = ''; cutEl.disabled = flipEl.disabled = true; play.textContent = 'Take apart'; select(null); place(); section(); frame(); };
   }
   if (opts.labels === false) labelLayer.classList.add('off');
@@ -199,29 +203,60 @@ export function mountViewer(root, data, opts = {}) {
   let W = 0, H = 0;
   const ro = new ResizeObserver(() => {
     W = stage.clientWidth; H = stage.clientHeight; if (!W || !H) return;
-    renderer.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); frame();
+    renderer.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); frame(); dirty = true;
   });
   ro.observe(stage);
-  if (opts.spin) { ctl.autoRotate = true; ctl.autoRotateSpeed = 0.8; canvas.addEventListener('pointerdown', () => { ctl.autoRotate = false; }, {once: true}); }
+  if (opts.spin) {
+    ctl.autoRotate = true; ctl.autoRotateSpeed = 0.8;
+    canvas.addEventListener('pointerdown', () => { ctl.autoRotate = false; }, {once: true});
+    setTimeout(() => { ctl.autoRotate = false; }, 30000);  // a page left open should not keep the GPU busy
+  }
 
-  const v = new THREE.Vector3();
-  renderer.setAnimationLoop(now => {
+  const v = new THREE.Vector3(), at = new THREE.Vector3();
+  ctl.addEventListener('change', () => { dirty = true; });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) ctl.autoRotate = false;
+  // the loop runs only while the viewer is on screen and the page is visible, and draws only when something changed
+  let onScreen = true, running = false, disposed = false, last = 0;
+  function run() {
+    const on = onScreen && !document.hidden && !disposed;
+    if (on === running) return;
+    running = on; renderer.setAnimationLoop(on ? tick : null);
+    if (on) dirty = true;
+  }
+  const io = new IntersectionObserver(es => { onScreen = es[es.length - 1].isIntersecting; run(); });
+  io.observe(stage);
+  document.addEventListener('visibilitychange', run);
+  // free the GPU when the page is left: the back/forward cache would otherwise keep every viewer's WebGL context alive
+  function dispose() {
+    if (disposed) return; disposed = true; run();
+    io.disconnect(); ro.disconnect(); ctl.dispose();
+    document.removeEventListener('visibilitychange', run);
+    items.forEach(it => { it.mesh.geometry.dispose(); it.mat.dispose(); it.grp.children[1]?.material?.dispose(); it.edges.geometry.dispose(); it.edges.material.dispose(); });
+    renderer.dispose(); renderer.forceContextLoss();
+  }
+  addEventListener('pagehide', dispose, {once: true});
+  addEventListener('pageshow', e => { if (e.persisted && disposed) location.reload(); });
+  function tick(now) {
     if (anim) {
       const t = Math.min(1, (now - anim.t0) / 1100), e = t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
       ex = anim.from + (anim.to - anim.from) * e; place(); section();
       if (!compact) root.querySelector('.av-explode').value = ex;
       if (t >= 1) anim = null;
     }
-    ctl.update();
+    if (ctl.autoRotate && !anim && now - last < 32) return;  // the idle spin needs no more than 30 frames a second
+    last = now;
+    if (ctl.update()) dirty = true;  // damping and auto-rotate move the camera on their own
+    if (!dirty) return;
+    dirty = false;
     renderer.render(scene, cam);
     // labels: anchor dot at the piece, text set off to the side, nudged so no two overlap
     const placed = [], vis = [];
     labels.forEach(l => {
-      const at = l.it.c.clone().addScaledVector(l.it.ex, ex);
+      at.copy(l.it.c).addScaledVector(l.it.ex, ex);
       v.copy(at).project(cam);
       const hide = !W || !Number.isFinite(v.x) || !Number.isFinite(v.y) || v.z > 1 ||
         (clip.length && clip[0].distanceToPoint(at) < 0) || labelLayer.classList.contains('off') || hiddenLab.has(l.it.key);
-      l.el.style.display = hide ? 'none' : ''; l.ln.style.display = hide ? 'none' : '';
+      if (l.hid !== hide) { l.hid = hide; l.el.style.display = l.ln.style.display = hide ? 'none' : ''; }
       if (!hide) { l.x = (v.x + 1) / 2 * W; l.y = (1 - v.y) / 2 * H; vis.push(l); }
     });
     vis.sort((a, b) => a.y - b.y);
@@ -232,12 +267,15 @@ export function mountViewer(root, data, opts = {}) {
       const free = ty => ty >= 4 && ty + l.h <= H - 30 && !placed.some(r => tx < r.x + r.w + 6 && tx + l.w + 6 > r.x && ty < r.y + r.h + 2 && ty + l.h + 2 > r.y);
       let ty = null;
       for (let n = 0; n <= 24 && ty === null; n++) for (const t of n ? [y0 - n * 6, y0 + n * 6] : [y0]) if (ty === null && free(t)) ty = t;
-      if (ty === null) { l.el.style.display = 'none'; l.ln.style.display = 'none'; return; }
+      if (ty === null) { l.hid = true; l.el.style.display = l.ln.style.display = 'none'; return; }
       placed.push({x: tx, y: ty, w: l.w, h: l.h});
-      l.el.style.transform = `translate(${tx}px, ${ty}px)`;
+      const tf = `translate(${tx | 0}px, ${ty | 0}px)`;
+      if (l.tf !== tf) { l.tf = tf; l.el.style.transform = tf; }
       const ex2 = right ? tx - 3 : tx + l.w + 3, ey = ty + l.h / 2;
-      l.ln.setAttribute('d', `M${l.x.toFixed(1)},${l.y.toFixed(1)} L${ex2.toFixed(1)},${ey.toFixed(1)}`);
+      const d = `M${l.x.toFixed(1)},${l.y.toFixed(1)} L${ex2.toFixed(1)},${ey.toFixed(1)}`;
+      if (l.d !== d) { l.d = d; l.ln.setAttribute('d', d); }
     });
-  });
-  return {select, setExplode: x => { ex = x; place(); section(); }};
+  }
+  run();
+  return {select, setExplode: x => { ex = x; place(); section(); }, dispose};
 }

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<polygon points="30,70 330,70 330,100 30,100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="54,70 62,42 98,42 106,70" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="144,70 152,52 188,52 196,70" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="224,70 232,36 268,36 276,70" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="360" y="52" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">浮雕  relief</text>
+<text x="360" y="78" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">figures stand out of the ground</text>
+<polygon points="30,180 330,180 330,230 30,230" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="56,180 66,204 94,204 104,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="146,180 156,204 184,204 194,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="226,180 236,204 264,204 274,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="360" y="182" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">沉雕  sunk relief</text>
+<text x="360" y="208" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">cut down into the surface</text>
+<polygon points="30,310 120,310 120,360 30,360" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="170,310 220,310 220,360 170,360" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="270,310 330,310 330,360 270,360" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="310" width="300" height="50" fill="none" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="360" y="312" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">透雕  pierced</text>
+<text x="360" y="338" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">background cut away, light passes</text>
+<polygon points="30,420 140,420 140,442 30,442" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="90,448 200,448 200,470 90,470" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="160,476 330,476 330,498 160,498" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="330" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">front</text>
+<text x="30" y="510" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">back</text>
+<text x="360" y="442" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">通雕  multi-layer pierced</text>
+<text x="360" y="468" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Chaozhou: layers at different depths</text>
+<ellipse cx="110" cy="605" rx="50" ry="14" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M70,605 Q60,550 110,550 Q160,550 150,605 Q110,622 70,605 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="110" cy="572" r="12" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="360" y="572" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">圆雕  in the round</text>
+<text x="360" y="598" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">free-standing, seen from all sides</text>
+</svg>

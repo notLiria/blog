@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="32" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">A  卷  the volute</text>
+<path d="M148.0,200.0 A22,22 0 0 1 170.0,178.0 A44,44 0 0 1 214.0,222.0 A66,66 0 0 1 148.0,288.0 A88,88 0 0 1 60.0,200.0 A110,110 0 0 1 170.0,90.0 A132,132 0 0 1 302.0,222.0" fill="none" stroke="#3a2f25" stroke-width="3" stroke-linecap="round"/>
+<rect x="148.0" y="200" width="22.0" height="22.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="170.0" cy="200.0" r="3.5" fill="#3a2f25"/>
+<circle cx="170.0" cy="222.0" r="3.5" fill="#3a2f25"/>
+<circle cx="148.0" cy="222.0" r="3.5" fill="#3a2f25"/>
+<circle cx="148.0" cy="200.0" r="3.5" fill="#3a2f25"/>
+<text x="330" y="130" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">方 small square, side s</text>
+<line x1="326" y1="126" x2="174" y2="211.0" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="330" y="196" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25">arcs of radius s, 2s, 3s, 4s,</text>
+<text x="330" y="222" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25">each round the next corner</text>
+<text x="330" y="248" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25">tangent at every joint 相切</text>
+<text x="20" y="330" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">B  弧波  the arc-wave stem</text>
+<line x1="20" y1="400" x2="700" y2="400" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 5"/>
+<path d="M30,400 A36,36 0 0 1 102,400 A36,36 0 0 0 174,400 A36,36 0 0 1 246,400 A36,36 0 0 0 318,400 A36,36 0 0 1 390,400 A36,36 0 0 0 462,400 A36,36 0 0 1 534,400 A36,36 0 0 0 606,400" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<line x1="30" y1="452" x2="174" y2="452" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="30" y1="446" x2="30" y2="458" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="174" y1="446" x2="174" y2="458" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="102" y="478" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">period 4R</text>
+<line x1="66" y1="400" x2="66" y2="364" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="74" y="389.0" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25">R</text>
+<text x="250" y="478" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25">半圆交替 semicircles above and below</text>
+<text x="250" y="502" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25">花叶坐在弯里 flowers sit in the bays</text>
+</svg>

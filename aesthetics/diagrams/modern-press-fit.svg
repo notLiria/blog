@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Press-fit slot, cut through the panel (not to scale)</text>
+<path d="M40,220 L280,220 L280,320 L360,320 L360,220 L400,220 L400,320 L40,320 Z" fill="none"/>
+<rect x="40" y="220" width="240" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="360" y="220" width="40" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M284,60 L284,260 L280,290 L360,290 L356,260 L356,60 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="275" y="220" width="5" height="100" fill="#3a2f25" opacity="0.55"/>
+<rect x="360" y="220" width="5" height="100" fill="#3a2f25" opacity="0.55"/>
+<line x1="280" y1="356" x2="360" y2="356" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="280" y1="348" x2="280" y2="364" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="360" y1="348" x2="360" y2="364" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="300" y="404" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">槽宽</text>
+<text x="300" y="427" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">slot, start 6.2 mm</text>
+<text x="320" y="348" font-size="1" fill="none">.</text>
+<text x="440" y="80" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">榫</text>
+<text x="440" y="103" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">tab, flared root</text>
+<line x1="434" y1="98" x2="358" y2="120" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="358" cy="120" r="3" fill="#3a2f25"/>
+<text x="440" y="190" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">切口</text>
+<text x="440" y="213" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">kerf, about 0.2 mm</text>
+<line x1="434" y1="205" x2="364" y2="250" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="364" cy="250" r="3" fill="#3a2f25"/>
+<text x="440" y="300" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">夹板</text>
+<text x="440" y="323" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">ply, 5.8-6.2 mm</text>
+<text x="440" y="346" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">measure every batch</text>
+<line x1="434" y1="318" x2="396" y2="290" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="396" cy="290" r="3" fill="#3a2f25"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="10" y="112" width="222" height="30" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="8" y="90" width="226" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="104" y="112" width="34" height="190" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M104,142 L104,186 Q98,150 62,142 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M138,142 L138,186 Q144,150 180,142 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="106" y="150" width="14" height="14" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="122" y="150" width="14" height="14" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="91" y1="64" x2="113" y2="157" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="113" cy="157" r="3" fill="#3a2f25"/>
+<text x="121" y="56" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">暗槽 two slots</text>
+<text x="121" y="336" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">proto-夹头榫</text>
+<text x="121" y="364" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">two spandrels,</text>
+<text x="121" y="390" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">two closed slots</text>
+<text x="121" y="420" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">钜鹿 Julu</text>
+<rect x="248" y="112" width="222" height="30" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="246" y="90" width="226" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="342" y="112" width="34" height="190" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M342,142 L342,186 Q336,150 300,142 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M376,142 L376,186 Q382,150 418,142 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="344" y="150" width="30" height="14" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="329" y1="64" x2="351" y2="157" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="351" cy="157" r="3" fill="#3a2f25"/>
+<text x="359" y="56" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">暗槽 one slot</text>
+<text x="359" y="336" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">成熟夹头榫</text>
+<text x="359" y="364" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">one slot runs</text>
+<text x="359" y="390" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">through the head</text>
+<text x="359" y="420" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Yuan 元</text>
+<rect x="580" y="112" width="34" height="190" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="484" y="90" width="226" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M486,112 L708,112 L708,142 L654,142 L614,196 L580,196 L540,142 L486,142 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="567" y1="64" x2="544" y2="150" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="544" cy="150" r="3" fill="#3a2f25"/>
+<text x="597" y="56" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">肩 shoulder</text>
+<text x="597" y="336" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">插肩榫</text>
+<text x="597" y="364" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">apron slopes into</text>
+<text x="597" y="390" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">the leg line</text>
+<text x="597" y="420" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Liao 辽 / Yuan</text>
+</svg>

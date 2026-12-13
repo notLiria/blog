@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="360" y="28" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">复廊 double corridor, cross-section (schematic)</text>
+<rect x="200" y="420" width="320" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M190,170 Q198,162 210,156 L360,76 L510,156 Q522,162 530,170 L520,172 L360,96 L200,172 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M210,156 L360,76 L510,156" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="346" y="96" width="28" height="324" fill="#fbf7ee" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="344" y="270" width="32" height="76" fill="#ffffff" stroke="none"/>
+<line x1="344" y1="270" x2="376" y2="270" stroke="#3a2f25" stroke-width="3"/>
+<line x1="344" y1="346" x2="376" y2="346" stroke="#3a2f25" stroke-width="3"/>
+<line x1="300" y1="308" x2="420" y2="308" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M300,308 l10,-5 v10 z M420,308 l-10,-5 v10 z" fill="#3a2f25"/>
+<rect x="236" y="172" width="248" height="20" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<rect x="243" y="192" width="14" height="228" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.6"/>
+<rect x="463" y="192" width="14" height="228" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.6"/>
+<rect x="235" y="192" width="6" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.3"/>
+<rect x="479" y="192" width="6" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.3"/>
+<rect x="208" y="378" width="35" height="8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="237" y1="386" x2="237" y2="420" stroke="#3a2f25" stroke-width="3"/>
+<line x1="214" y1="386" x2="214" y2="420" stroke="#3a2f25" stroke-width="3"/>
+<path d="M243,378 Q237,340 221,316" fill="none" stroke="#3a2f25" stroke-width="6" stroke-linecap="round"/>
+<path d="M243,378 Q237,340 221,316" fill="none" stroke="#e8dcc6" stroke-width="3" stroke-linecap="round"/>
+<rect x="477" y="378" width="35" height="8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="483" y1="386" x2="483" y2="420" stroke="#3a2f25" stroke-width="3"/>
+<line x1="506" y1="386" x2="506" y2="420" stroke="#3a2f25" stroke-width="3"/>
+<path d="M477,378 Q483,340 499,316" fill="none" stroke="#3a2f25" stroke-width="6" stroke-linecap="round"/>
+<path d="M477,378 Q483,340 499,316" fill="none" stroke="#e8dcc6" stroke-width="3" stroke-linecap="round"/>
+<text x="8" y="212" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">挂落</text>
+<text x="8" y="236" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">hanging fascia</text>
+<line x1="150" y1="232" x2="232" y2="212" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="232" cy="212" r="3" fill="#3a2f25"/>
+<text x="8" y="330" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">美人靠</text>
+<text x="8" y="354" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lean-back seat</text>
+<line x1="150" y1="348" x2="218" y2="345" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="218" cy="345" r="3" fill="#3a2f25"/>
+<text x="8" y="76" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">两面</text>
+<text x="8" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">two walks, one roof</text>
+<text x="712" y="116" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">瓦顶</text>
+<text x="712" y="140" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">tiled roof</text>
+<line x1="560" y1="112" x2="450" y2="128" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="450" cy="128" r="3" fill="#3a2f25"/>
+<text x="712" y="190" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">白粉墙</text>
+<text x="712" y="214" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">whitewashed wall</text>
+<line x1="540" y1="210" x2="376" y2="220" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="376" cy="220" r="3" fill="#3a2f25"/>
+<text x="712" y="276" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">漏窗</text>
+<text x="712" y="300" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">pierced window</text>
+<line x1="570" y1="296" x2="378" y2="306" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="378" cy="306" r="3" fill="#3a2f25"/>
+<text x="360" y="466" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">each walk sees the other garden through the window</text>
+</svg>

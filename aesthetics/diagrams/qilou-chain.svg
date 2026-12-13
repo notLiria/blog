@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 552" width="720" height="552">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="30" y="20" width="660" height="80" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="48" y="68" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1822</text>
+<text x="210" y="54" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">新加坡 五脚基</text>
+<text x="210" y="82" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Singapore: covered passage ordered</text>
+<line x1="360" y1="100" x2="360" y2="126" stroke="#3a2f25" stroke-width="2"/>
+<path d="M352,116 L360,128 L368,116 Z" fill="#3a2f25"/>
+<rect x="30" y="128" width="660" height="80" rx="6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="48" y="176" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1876-78</text>
+<text x="210" y="162" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">香港 阳台 verandah rule</text>
+<text x="210" y="190" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Hong Kong: building over verandah allowed</text>
+<line x1="360" y1="208" x2="360" y2="234" stroke="#3a2f25" stroke-width="2"/>
+<path d="M352,224 L360,236 L368,224 Z" fill="#3a2f25"/>
+<rect x="30" y="236" width="660" height="80" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="48" y="284" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1912</text>
+<text x="210" y="270" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">广州 有脚骑楼</text>
+<text x="210" y="298" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Guangzhou rules name the form</text>
+<line x1="360" y1="316" x2="360" y2="342" stroke="#3a2f25" stroke-width="2"/>
+<path d="M352,332 L360,344 L368,332 Z" fill="#3a2f25"/>
+<rect x="30" y="344" width="660" height="80" rx="6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="48" y="392" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1921</text>
+<text x="210" y="378" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">广州 骑楼地规程</text>
+<text x="210" y="406" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Guangzhou: land beside new roads kept for qilou</text>
+<line x1="360" y1="424" x2="360" y2="450" stroke="#3a2f25" stroke-width="2"/>
+<path d="M352,440 L360,452 L368,440 Z" fill="#3a2f25"/>
+<rect x="30" y="452" width="660" height="80" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="48" y="500" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1920s-30s</text>
+<text x="210" y="486" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">返乡华侨 大量建造</text>
+<text x="210" y="514" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">built in great numbers by returned emigrants</text>
+</svg>

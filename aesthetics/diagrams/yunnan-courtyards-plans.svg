@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">甲  三坊一照壁    A  Three ranges, one screen wall</text>
+<rect x="80" y="100" width="180" height="150" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="30" y="50" width="280" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="100" width="50" height="150" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="260" y="100" width="50" height="150" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="80" y="246" width="130" height="10" fill="#3a2f25" stroke="#3a2f25" stroke-width="1"/>
+<rect x="80" y="246" width="130" height="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M220,251 L255,251" stroke="#3a2f25" stroke-width="3" stroke-dasharray="2 5"/>
+<text x="360" y="72" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">正房</text>
+<text x="360" y="94" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">main range, tallest</text>
+<line x1="354" y1="67" x2="230" y2="75" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="230" cy="75" r="3" fill="#3a2f25"/>
+<text x="360" y="132" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">厢房 (坊)</text>
+<text x="360" y="154" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">wing, lower</text>
+<line x1="354" y1="127" x2="285" y2="150" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="285" cy="150" r="3" fill="#3a2f25"/>
+<text x="360" y="192" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">天井</text>
+<text x="360" y="214" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">yard, roofs drain in</text>
+<line x1="354" y1="187" x2="180" y2="175" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="180" cy="175" r="3" fill="#3a2f25"/>
+<text x="360" y="252" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">照壁</text>
+<text x="360" y="274" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">screen wall</text>
+<line x1="354" y1="247" x2="180" y2="251" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="180" cy="251" r="3" fill="#3a2f25"/>
+<text x="360" y="312" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">大门</text>
+<text x="360" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">gate, off the axis</text>
+<line x1="354" y1="307" x2="237" y2="251" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="237" cy="251" r="3" fill="#3a2f25"/>
+<text x="20" y="370" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">乙  四合五天井    B  Four ranges, five yards</text>
+<rect x="70" y="440" width="200" height="210" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="110" y="400" width="120" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="110" y="650" width="120" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="480" width="40" height="130" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="270" y="480" width="40" height="130" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="400" width="80" height="80" fill="#ece3cf" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="30" y="400" width="80" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="230" y="400" width="80" height="80" fill="#ece3cf" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="230" y="400" width="80" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="610" width="80" height="80" fill="#ece3cf" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="30" y="650" width="80" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="230" y="610" width="80" height="80" fill="#ece3cf" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="230" y="650" width="80" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="76" y="446" width="188" height="198" fill="none" stroke="#3a2f25" stroke-width="2.5" stroke-dasharray="2 5"/>
+<text x="360" y="422" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">耳房</text>
+<text x="360" y="444" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">corner wing</text>
+<line x1="354" y1="417" x2="270" y2="420" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="420" r="3" fill="#3a2f25"/>
+<text x="360" y="492" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">小天井</text>
+<text x="360" y="514" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">small yard (x4)</text>
+<line x1="354" y1="487" x2="270" y2="462" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="462" r="3" fill="#3a2f25"/>
+<text x="360" y="562" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">大天井</text>
+<text x="360" y="584" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">main yard</text>
+<line x1="354" y1="557" x2="170.0" y2="545.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="170.0" cy="545.0" r="3" fill="#3a2f25"/>
+<text x="360" y="632" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">走马转角楼</text>
+<text x="360" y="654" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">upper gallery loop</text>
+<line x1="354" y1="627" x2="264" y2="600" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="264" cy="600" r="3" fill="#3a2f25"/>
+</svg>

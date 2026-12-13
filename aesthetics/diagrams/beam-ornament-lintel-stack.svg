@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="520" y="246" width="70" height="194" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M395,246 L520,246 L520,308 Q475,306 440,268 Q410,256 395,246 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M423,251 L514,251 L514,300 Q472,298 447,270 Z" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="250" y="40" width="358" height="30" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M250,70 L600,70 Q628,74 626,92 Q614,100 624,114 Q666,110 664,136 Q656,162 624,154 Q612,158 606,160 L250,160 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="160" width="340" height="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="186" width="340" height="60" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="250" y1="32" x2="608" y2="32" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="250" y="26" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">carries the dou-gong</text>
+<text x="14" y="66" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">平板枋</text>
+<text x="14" y="88" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">flat plate</text>
+<polyline points="150,66 215,55 290,55" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="55" r="3" fill="#3a2f25"/>
+<text x="14" y="132" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">大额枋</text>
+<text x="14" y="154" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">upper lintel</text>
+<polyline points="150,132 215,115 290,115" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="115" r="3" fill="#3a2f25"/>
+<text x="14" y="192" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">由额垫板</text>
+<text x="14" y="214" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">filler board</text>
+<polyline points="150,192 215,173 290,173" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="173" r="3" fill="#3a2f25"/>
+<text x="14" y="262" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">小额枋</text>
+<text x="14" y="284" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">lower lintel</text>
+<polyline points="150,262 215,216 290,216" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="216" r="3" fill="#3a2f25"/>
+<text x="14" y="350" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">雀替</text>
+<text x="14" y="372" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">bracket wing</text>
+<polyline points="150,350 215,260 450,260" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="450" cy="260" r="3" fill="#3a2f25"/>
+<text x="600" y="376" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">角檐柱</text>
+<text x="600" y="398" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">corner</text>
+<text x="600" y="420" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">column</text>
+<text x="598" y="294" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">霸王拳</text>
+<text x="598" y="316" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">fist end</text>
+<polyline points="630,266 638,146" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="638" cy="146" r="3" fill="#3a2f25"/>
+</svg>

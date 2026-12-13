@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="28" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Two storeys stacked (section)</text>
+<rect x="110.0" y="350" width="240" height="90" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="80.0" y="304" width="300" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M101.0,350 L101.0,336 L94.0,336 L94.0,324 L126.0,324 L126.0,336 L119.0,336 L119.0,350 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M161.0,350 L161.0,336 L154.0,336 L154.0,324 L186.0,324 L186.0,336 L179.0,336 L179.0,350 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M221.0,350 L221.0,336 L214.0,336 L214.0,324 L246.0,324 L246.0,336 L239.0,336 L239.0,350 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M281.0,350 L281.0,336 L274.0,336 L274.0,324 L306.0,324 L306.0,336 L299.0,336 L299.0,350 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M341.0,350 L341.0,336 L334.0,336 L334.0,324 L366.0,324 L366.0,336 L359.0,336 L359.0,350 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="145.0" y="214" width="170" height="90" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="115.0" y="168" width="230" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M129.0,214 L129.0,200 L122.0,200 L122.0,188 L154.0,188 L154.0,200 L147.0,200 L147.0,214 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M175.0,214 L175.0,200 L168.0,200 L168.0,188 L200.0,188 L200.0,200 L193.0,200 L193.0,214 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M221.0,214 L221.0,200 L214.0,200 L214.0,188 L246.0,188 L246.0,200 L239.0,200 L239.0,214 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M267.0,214 L267.0,200 L260.0,200 L260.0,188 L292.0,188 L292.0,200 L285.0,200 L285.0,214 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M313.0,214 L313.0,200 L306.0,200 L306.0,188 L338.0,188 L338.0,200 L331.0,200 L331.0,214 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="350" y1="395" x2="460" y2="395" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="350" cy="395" r="2.5" fill="#3a2f25"/>
+<text x="470" y="402" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">帐身 post frame</text>
+<line x1="380" y1="333" x2="460" y2="333" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="380" cy="333" r="2.5" fill="#3a2f25"/>
+<text x="470" y="340" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">铺作 bracket band</text>
+<line x1="380" y1="310" x2="460" y2="310" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="380" cy="310" r="2.5" fill="#3a2f25"/>
+<text x="470" y="317" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">普拍方 plate</text>
+<line x1="320" y1="259" x2="460" y2="259" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="320" cy="259" r="2.5" fill="#3a2f25"/>
+<text x="470" y="266" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">upper storey set back</text>
+<text x="470" y="432" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">lower storey</text>
+</svg>

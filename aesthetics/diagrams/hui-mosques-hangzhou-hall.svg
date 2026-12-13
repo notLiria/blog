@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" width="720" height="700">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">凤凰寺 Hangzhou hall, 1281</text>
+<text x="20" y="62" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Outside, from the front</text>
+<rect x="60" y="330" width="600" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="108,330 232,330 202,265 170,225 138,265" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="138" y1="265" x2="202" y2="265" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="270,330 450,330 422,285 408,235 360,180 312,235 298,285" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="312" y1="235" x2="408" y2="235" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="298" y1="285" x2="422" y2="285" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="488,330 612,330 582,265 550,225 518,265" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="518" y1="265" x2="582" y2="265" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="30" y="110" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">双檐八角</text>
+<text x="30" y="132" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">double-eave octagon</text>
+<line x1="150" y1="160" x2="345" y2="250" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="345" cy="250" r="3" fill="#3a2f25"/>
+<text x="690" y="110" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">单檐六角</text>
+<text x="690" y="132" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">single-eave hexagon</text>
+<line x1="600" y1="160" x2="560" y2="250" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="560" cy="250" r="3" fill="#3a2f25"/>
+<text x="20" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Inside, in section</text>
+<rect x="60" y="480" width="600" height="140" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M112,620 L112,563.0 Q112,525 170,525 Q228,525 228,563.0 L228,620 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<path d="M280,620 L280,545.0 Q280,495 360,495 Q440,495 440,545.0 L440,620 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<path d="M492,620 L492,563.0 Q492,525 550,525 Q608,525 608,563.0 L608,620 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<line x1="282" y1="560" x2="438" y2="560" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="294" y1="540" x2="426" y2="540" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="314" y1="520" x2="406" y2="520" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="30" y="650" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">叠涩穹窿</text>
+<text x="30" y="672" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">corbelled dome</text>
+<line x1="180" y1="645" x2="330" y2="560" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="330" cy="560" r="3" fill="#3a2f25"/>
+<text x="690" y="650" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">砖石无梁殿</text>
+<text x="690" y="672" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">beamless brick-and-stone hall</text>
+<line x1="560" y1="645" x2="520" y2="590" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="520" cy="590" r="3" fill="#3a2f25"/>
+</svg>

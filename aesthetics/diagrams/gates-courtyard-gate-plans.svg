@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 730" width="720" height="730">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">Gate bay in plan: where the door stands</text>
+<text x="20" y="58" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">门的位置 · street on the left, courtyard on the right</text>
+<text x="290" y="102" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">前檐柱</text>
+<text x="290" y="124" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">front eave</text>
+<line x1="290" y1="132" x2="290" y2="670" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5,5"/>
+<text x="410" y="102" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">金柱</text>
+<text x="410" y="124" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">jin post</text>
+<line x1="410" y1="132" x2="410" y2="670" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5,5"/>
+<text x="530" y="102" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">中柱</text>
+<text x="530" y="124" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">middle post</text>
+<line x1="530" y1="132" x2="530" y2="670" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5,5"/>
+<rect x="250" y="150" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="238" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="174" width="280" height="64" fill="#e8dcc6" stroke="none"/>
+<rect x="283" y="165" width="14" height="14" fill="#3a2f25"/>
+<rect x="283" y="233" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="165" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="233" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="165" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="233" width="14" height="14" fill="#3a2f25"/>
+<line x1="530" y1="175" x2="530" y2="237" stroke="#3a2f25" stroke-width="6"/>
+<text x="20" y="202" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">广亮大门</text>
+<text x="20" y="228" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Guangliang</text>
+<rect x="250" y="278" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="366" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="302" width="160" height="64" fill="#e8dcc6" stroke="none"/>
+<rect x="283" y="293" width="14" height="14" fill="#3a2f25"/>
+<rect x="283" y="361" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="293" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="361" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="293" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="361" width="14" height="14" fill="#3a2f25"/>
+<line x1="410" y1="303" x2="410" y2="365" stroke="#3a2f25" stroke-width="6"/>
+<text x="20" y="330" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">金柱大门</text>
+<text x="20" y="356" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Jinzhu</text>
+<rect x="250" y="406" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="494" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="430" width="40" height="64" fill="#e8dcc6" stroke="none"/>
+<rect x="283" y="421" width="14" height="14" fill="#3a2f25"/>
+<rect x="283" y="489" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="421" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="489" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="421" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="489" width="14" height="14" fill="#3a2f25"/>
+<line x1="290" y1="431" x2="290" y2="493" stroke="#3a2f25" stroke-width="6"/>
+<text x="20" y="458" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">蛮子门</text>
+<text x="20" y="484" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Manzi</text>
+<rect x="250" y="534" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="622" width="450" height="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="250" y="558" width="40" height="64" fill="#e8dcc6" stroke="none"/>
+<rect x="283" y="549" width="14" height="14" fill="#3a2f25"/>
+<rect x="283" y="617" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="549" width="14" height="14" fill="#3a2f25"/>
+<rect x="403" y="617" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="549" width="14" height="14" fill="#3a2f25"/>
+<rect x="523" y="617" width="14" height="14" fill="#3a2f25"/>
+<rect x="281" y="558" width="18" height="64" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="290" y1="578" x2="290" y2="602" stroke="#3a2f25" stroke-width="5"/>
+<text x="20" y="586" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">如意门</text>
+<text x="20" y="612" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Ruyi</text>
+<rect x="250" y="686" width="30" height="20" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1"/>
+<text x="290" y="704" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">open porch in front of the door</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 690" width="720" height="690">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<circle cx="130" cy="115" r="85.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="130" cy="115" r="73.1" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="106.2" y="91.2" width="47.6" height="47.6" rx="3.4" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="400" y="60" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">方孔钱  single coin</text>
+<text x="400" y="85" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">ring width 0.07 D</text>
+<line x1="392" y1="52" x2="210.0" y2="97" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="210.0" cy="97" r="3" fill="#3a2f25"/>
+<text x="400" y="110" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">square hole 0.28 D</text>
+<line x1="392" y1="102" x2="153.8" y2="98.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="153.8" cy="98.0" r="3" fill="#3a2f25"/>
+<line x1="45.0" y1="214.0" x2="215.0" y2="214.0" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="130" y="236.0" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">D</text>
+<circle cx="85" cy="340" r="75.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="85" cy="340" r="64.5" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="64.0" y="319.0" width="42.00000000000001" height="42.00000000000001" rx="3.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="205.0" cy="340" r="75.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="205.0" cy="340" r="64.5" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="184.0" y="319.0" width="42.00000000000001" height="42.00000000000001" rx="3.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M145.0,295.0 A75.0,75.0 0 0 1 160.0,340" fill="none" stroke="#d4c2a0" stroke-width="9"/>
+<path d="M145.0,295.0 A75.0,75.0 0 0 1 160.0,340" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M130.0,340 A75.0,75.0 0 0 0 145.0,385.0" fill="none" stroke="#d4c2a0" stroke-width="9"/>
+<path d="M130.0,340 A75.0,75.0 0 0 0 145.0,385.0" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<text x="400" y="285" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">双钱  double coin</text>
+<text x="400" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">centres 0.8 D apart</text>
+<line x1="392" y1="277" x2="145.0" y2="295.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="145.0" cy="295.0" r="3" fill="#3a2f25"/>
+<text x="400" y="335" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">rims woven at the overlap</text>
+<line x1="85" y1="431.0" x2="205.0" y2="431.0" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="145.0" y="453.0" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">0.8 D</text>
+<circle cx="70.0" cy="515.0" r="55.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="70.0" cy="603.0" r="55.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="158.0" cy="515.0" r="55.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="158.0" cy="603.0" r="55.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="246.0" cy="515.0" r="55.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="246.0" cy="603.0" r="55.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="70.0" cy="515.0" r="55.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="70.0" cy="515.0" r="47.3" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="54.599999999999994" y="499.6" width="30.800000000000004" height="30.800000000000004" rx="2.2" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="70.0" cy="603.0" r="55.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="70.0" cy="603.0" r="47.3" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="54.599999999999994" y="587.6" width="30.800000000000004" height="30.800000000000004" rx="2.2" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="158.0" cy="515.0" r="55.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="158.0" cy="515.0" r="47.3" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="142.6" y="499.6" width="30.800000000000004" height="30.800000000000004" rx="2.2" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="158.0" cy="603.0" r="55.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="158.0" cy="603.0" r="47.3" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="142.6" y="587.6" width="30.800000000000004" height="30.800000000000004" rx="2.2" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="246.0" cy="515.0" r="55.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="246.0" cy="515.0" r="47.3" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="230.6" y="499.6" width="30.800000000000004" height="30.800000000000004" rx="2.2" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="246.0" cy="603.0" r="55.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="246.0" cy="603.0" r="47.3" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<rect x="230.6" y="587.6" width="30.800000000000004" height="30.800000000000004" rx="2.2" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="400" y="515" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">连钱  coin lattice</text>
+<text x="400" y="540" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">square grid, pitch 0.8 D</text>
+<line x1="392" y1="507" x2="213.0" y2="482.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="213.0" cy="482.0" r="3" fill="#3a2f25"/>
+<text x="400" y="566" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">gap = four-pointed star</text>
+<line x1="392" y1="558" x2="122.0" y2="561.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="122.0" cy="561.0" r="3" fill="#3a2f25"/>
+<text x="400" y="618" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">fused rim at least 2.5 mm</text>
+</svg>

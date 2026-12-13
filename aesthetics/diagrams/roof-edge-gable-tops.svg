@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 90 720 260" width="720" height="260">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<path d="M12,250 L12,190 Q72.0,90 132,190 L132,250 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="72.0" y="284" font-size="26" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">金</text>
+<text x="72.0" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Metal</text>
+<text x="72.0" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">one big arc</text>
+<path d="M154,250 L154,190 Q175.6,100 193.6,140 Q214.0,60 234.4,140 Q252.39999999999998,100 274,190 L274,250 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="214.0" y="284" font-size="26" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">木</text>
+<text x="214.0" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Wood</text>
+<text x="214.0" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">tall arcs</text>
+<path d="M296,250 L296,190 Q311.0,95 326.0,190 Q341.0,165 356.0,190 Q371.0,95 386.0,190 Q401.0,165 416.0,190 L416,250 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="356.0" y="284" font-size="26" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">水</text>
+<text x="356.0" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Water</text>
+<text x="356.0" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">a wave</text>
+<path d="M438,250 L438,190 L468.0,160 L498.0,100 L528.0,160 L558,190 L558,250 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="498.0" y="284" font-size="26" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">火</text>
+<text x="498.0" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Fire</text>
+<text x="498.0" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">sharp angles</text>
+<path d="M580,250 L580,190 L700,190 L700,250 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="640.0" y="284" font-size="26" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">土</text>
+<text x="640.0" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Earth</text>
+<text x="640.0" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">flat top</text>
+</svg>

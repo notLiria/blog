@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600">
+<text x="360" y="30" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25" font-weight="bold">三层戏楼 Three-storey stage, section</text>
+<rect x="60" y="90" width="14" height="340" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="366" y="90" width="14" height="340" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M20 90 L80 54 L360 54 L420 90 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M20 220 L80 184 L360 184 L420 220 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M20 350 L80 314 L360 314 L420 350 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="150" width="150" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="150" width="150" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="280" width="150" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="280" width="150" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="410" width="150" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="410" width="150" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="424" width="150" height="80" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="424" width="150" height="80" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="220" cy="70" r="9" fill="#3a2f25"/>
+<line x1="220" y1="79" x2="220" y2="440" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="380" y1="157" x2="450" y2="130" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="380" cy="157" r="3" fill="#3a2f25"/>
+<text x="450" y="126" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">福台 top</text>
+<text x="450" y="149" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">fu stage</text>
+<line x1="380" y1="287" x2="450" y2="260" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="380" cy="287" r="3" fill="#3a2f25"/>
+<text x="450" y="256" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">禄台 middle</text>
+<text x="450" y="279" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">lu stage</text>
+<line x1="380" y1="417" x2="450" y2="390" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="380" cy="417" r="3" fill="#3a2f25"/>
+<text x="450" y="386" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">寿台 main</text>
+<text x="450" y="409" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">shou stage</text>
+<line x1="250" y1="287" x2="450" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="250" cy="287" r="3" fill="#3a2f25"/>
+<text x="450" y="326" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">天井</text>
+<text x="450" y="349" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">ceiling well</text>
+<line x1="220" y1="470" x2="450" y2="540" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="220" cy="470" r="3" fill="#3a2f25"/>
+<text x="450" y="536" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">窨井 水井</text>
+<text x="450" y="559" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">cellar, water well</text>
+</svg>

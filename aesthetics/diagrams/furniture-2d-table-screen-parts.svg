@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">插屏 table screen, front view</text>
+<rect x="120" y="70" width="180" height="230" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="134" y="84" width="152" height="216" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M100,60 Q96,60 98,80 L98,300 L120,300 L120,80 Q122,60 118,60 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M302,60 Q298,60 300,80 L300,300 L322,300 L322,80 Q324,60 320,60 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="60" y="300" width="300" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="60" y="322" width="300" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="120" y="300" width="180" height="36" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="134" y="307" width="152" height="22" rx="10" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M98,230 Q98,290 64,300 L98,300 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M322,230 Q322,290 356,300 L322,300 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="372" y="90" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">屏框</text>
+<text x="372" y="114" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">screen frame</text>
+<line x1="364" y1="80" x2="292" y2="100" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="292" cy="100" r="3" fill="#3a2f25"/>
+<text x="372" y="190" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">立柱</text>
+<text x="372" y="214" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">upright</text>
+<line x1="364" y1="180" x2="314" y2="180" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="314" cy="180" r="3" fill="#3a2f25"/>
+<text x="372" y="280" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">站牙</text>
+<text x="372" y="304" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">standing brace</text>
+<line x1="364" y1="270" x2="340" y2="270" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="340" cy="270" r="3" fill="#3a2f25"/>
+<text x="372" y="380" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">绦环板</text>
+<text x="372" y="404" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">ring-edged panel</text>
+<line x1="364" y1="370" x2="270" y2="318" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="318" r="3" fill="#3a2f25"/>
+<text x="20" y="440" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">底座  base: the two foot rails with the 绦环板 between</text>
+<text x="430" y="30" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">side view</text>
+<rect x="538" y="60" width="44" height="240" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="490" y="300" width="140" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M490,322 L540,322 L540,340 Q500,334 468,340 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M630,322 L580,322 L580,340 Q620,334 652,340 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="560" y="450" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">披水牙</text>
+<text x="560" y="474" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">sloping aprons</text>
+<line x1="520" y1="430" x2="512" y2="332" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="512" cy="332" r="3" fill="#3a2f25"/>
+<line x1="600" y1="430" x2="608" y2="332" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="608" cy="332" r="3" fill="#3a2f25"/>
+</svg>

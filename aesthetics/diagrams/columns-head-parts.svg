@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 610" width="720" height="610">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">A  Han to Tang: block on a dish plate</text>
+<rect x="128.4" y="60.0" width="83.2" height="20.8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="128.4" y="80.8" width="83.2" height="10.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M128.4,91.2 L211.6,91.2 L201.2,112.0 L138.8,112.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="133.6" y="112.0" width="72.8" height="5.2" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M132,117.2 Q126,131.2 124,157.2 L124,197.2 L216,197.2 L216,157.2 Q214,131.2 208,117.2 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M124.0,197.2 l23.0,6 l23.0,-6 l23.0,6 l23.0,-6" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="380" y="62" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">栌斗</tspan> bearing block</text>
+<line x1="378" y1="57" x2="208.6" y2="63" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="208.6" cy="63" r="3" fill="#3a2f25"/>
+<text x="380" y="106" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">耳</tspan> ear, 8 fen</text>
+<line x1="378" y1="101" x2="205.6" y2="70.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="205.6" cy="70.4" r="3" fill="#3a2f25"/>
+<text x="380" y="150" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">平</tspan> flat, 4 fen</text>
+<line x1="378" y1="145" x2="201.6" y2="86.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="201.6" cy="86.0" r="3" fill="#3a2f25"/>
+<text x="380" y="194" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">欹</tspan> slope, 8 fen</text>
+<line x1="378" y1="189" x2="195.6" y2="101.60000000000001" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="195.6" cy="101.60000000000001" r="3" fill="#3a2f25"/>
+<text x="380" y="238" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">皿板</tspan> dish plate</text>
+<line x1="378" y1="233" x2="203.4" y2="114.6" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="203.4" cy="114.6" r="3" fill="#3a2f25"/>
+<text x="380" y="282" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">柱头卷杀</tspan> rounded shoulder</text>
+<line x1="378" y1="277" x2="213" y2="133.2" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="213" cy="133.2" r="3" fill="#3a2f25"/>
+<line x1="20" y1="312" x2="700" y2="312" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="20" y="344" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">B  Song-Liao: block on a plate over the tie</text>
+<rect x="128.4" y="374.0" width="83.2" height="20.8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="128.4" y="394.8" width="83.2" height="10.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M128.4,405.2 L211.6,405.2 L201.2,426.0 L138.8,426.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="20.0" y="426.0" width="300.0" height="31.2" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="20.0" y="457.2" width="300.0" height="78.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="124.0" y="535.2" width="92.0" height="40.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M124.0,575.2 l23.0,6 l23.0,-6 l23.0,6 l23.0,-6" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="380" y="388" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">栌斗</tspan> bearing block</text>
+<line x1="378" y1="383" x2="205.6" y2="400.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="205.6" cy="400.0" r="3" fill="#3a2f25"/>
+<text x="380" y="446" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">普拍方</tspan> plate on the tie</text>
+<line x1="378" y1="441" x2="290" y2="441.6" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="441.6" r="3" fill="#3a2f25"/>
+<text x="380" y="504" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">阑额</tspan> architrave tie</text>
+<line x1="378" y1="499" x2="290" y2="496.2" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="496.2" r="3" fill="#3a2f25"/>
+<text x="380" y="566" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">柱</tspan> column</text>
+<line x1="378" y1="561" x2="216" y2="565.2" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="216" cy="565.2" r="3" fill="#3a2f25"/>
+</svg>

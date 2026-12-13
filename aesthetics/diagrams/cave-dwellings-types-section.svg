@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" width="720" height="840">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">甲 靠崖窑  A  Cliff-side cave</text>
+<polygon points="20,215 20,70 330,70 330,215" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="70,215 70,153 330,153 330,215" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M70,153 L330,153" stroke="#3a2f25" stroke-width="3"/>
+<line x1="20" y1="215" x2="450" y2="215" stroke="#3a2f25" stroke-width="2.5"/>
+<text x="470" y="70" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">脑畔</text>
+<text x="470" y="92" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">roof: dries grain</text>
+<line x1="468" y1="84" x2="300" y2="70" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="300" cy="70" r="3" fill="#3a2f25"/>
+<text x="470" y="140" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">窑</text>
+<text x="470" y="162" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">cave dug in</text>
+<line x1="468" y1="154" x2="220" y2="175" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="220" cy="175" r="3" fill="#3a2f25"/>
+<text x="470" y="205" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">硷畔</text>
+<text x="470" y="227" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">yard: vegetables</text>
+<line x1="468" y1="219" x2="400" y2="215" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="400" cy="215" r="3" fill="#3a2f25"/>
+<line x1="20" y1="268" x2="700" y2="268" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 5"/>
+<text x="20" y="300" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">乙 箍窑  B  Hoop cave on open ground</text>
+<polygon points="40,455 90,340 300,340 300,455" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="95,455 95,385 300,385 300,455" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M95,385 L300,385" stroke="#3a2f25" stroke-width="3"/>
+<rect x="300" y="360" width="14" height="95" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="20" y1="455" x2="450" y2="455" stroke="#3a2f25" stroke-width="2.5"/>
+<text x="470" y="330" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">覆土</text>
+<text x="470" y="352" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">earth over the vault</text>
+<line x1="468" y1="344" x2="250" y2="360" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="250" cy="360" r="3" fill="#3a2f25"/>
+<text x="470" y="410" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">窑脸</text>
+<text x="470" y="432" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">built front</text>
+<line x1="468" y1="424" x2="316" y2="420" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="316" cy="420" r="3" fill="#3a2f25"/>
+<text x="60" y="495" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">砖石拱</text>
+<text x="60" y="517" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">brick or stone vault, built on a mould</text>
+<line x1="100" y1="478" x2="200" y2="385" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="200" cy="385" r="3" fill="#3a2f25"/>
+<line x1="20" y1="535" x2="700" y2="535" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 5"/>
+<text x="20" y="565" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">丙 地坑院  C  Sunken courtyard</text>
+<polygon points="20,640 20,830 700,830 700,640 600,640 600,770 300,770 300,640" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="20,640 170,770 300,770 300,640" fill="#fffdf8" stroke="#3a2f25" stroke-width="0" stroke-linejoin="round"/>
+<line x1="20" y1="640" x2="170" y2="770" stroke="#3a2f25" stroke-width="2.5"/>
+<polygon points="300,640 300,770 600,770 600,640" fill="#fffdf8" stroke="#3a2f25" stroke-width="0" stroke-linejoin="round"/>
+<line x1="600" y1="640" x2="600" y2="770" stroke="#3a2f25" stroke-width="2"/>
+<line x1="170" y1="770" x2="600" y2="770" stroke="#3a2f25" stroke-width="2.5"/>
+<rect x="610" y="714" width="80" height="56" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="594" y="626" width="12" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="340" y="770" width="26" height="34" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="440" y="585" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">拦马墙</text>
+<text x="440" y="607" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">rim wall</text>
+<line x1="560" y1="610" x2="598" y2="632" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="598" cy="632" r="3" fill="#3a2f25"/>
+<text x="120" y="690" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">门洞窑</text>
+<text x="120" y="712" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">gate ramp</text>
+<text x="330" y="690" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">窑</text>
+<text x="330" y="712" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">cave in pit wall</text>
+<line x1="460" y1="700" x2="612" y2="740" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="612" cy="740" r="3" fill="#3a2f25"/>
+<text x="385" y="800" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">渗井</text>
+<text x="385" y="822" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">soak-away</text>
+<line x1="383" y1="806" x2="368" y2="792" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="368" cy="792" r="3" fill="#3a2f25"/>
+</svg>

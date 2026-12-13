@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="40" y="372" width="360" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="100" y1="372" x2="100" y2="412" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="160" y1="372" x2="160" y2="412" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="220" y1="372" x2="220" y2="412" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="280" y1="372" x2="280" y2="412" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="340" y1="372" x2="340" y2="412" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="46" y="215" width="348" height="157" fill="#cfcac0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="76" y="250" width="288" height="85" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="92" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M89,270 L105,258 L121,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="129" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M126,270 L142,258 L158,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="166" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M163,270 L179,258 L195,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="203" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M200,270 L216,258 L232,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="240" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M237,270 L253,258 L269,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="277" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M274,270 L290,258 L306,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="314" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M311,270 L327,258 L343,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="351" y="270" width="26" height="45" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M348,270 L364,258 L380,270 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="34" y="190" width="372" height="25" fill="#e3c27a" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="54" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="76" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="98" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="120" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="142" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="164" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="186" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="208" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="230" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="252" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="274" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="296" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="318" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="340" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="362" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="384" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="406" cy="202" r="5" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M20,190 L50,146 L390,146 L420,190 Z" fill="#b9cdb0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="26" y1="190" x2="54" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="43" y1="190" x2="68" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="60" y1="190" x2="83" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="77" y1="190" x2="97" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="93" y1="190" x2="112" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="110" y1="190" x2="126" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="127" y1="190" x2="141" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="144" y1="190" x2="155" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="161" y1="190" x2="169" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="178" y1="190" x2="184" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="195" y1="190" x2="198" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="212" y1="190" x2="213" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="228" y1="190" x2="227" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="245" y1="190" x2="242" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="262" y1="190" x2="256" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="279" y1="190" x2="271" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="296" y1="190" x2="285" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="313" y1="190" x2="299" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="330" y1="190" x2="314" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="347" y1="190" x2="328" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="363" y1="190" x2="343" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="380" y1="190" x2="357" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="397" y1="190" x2="372" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<line x1="414" y1="190" x2="386" y2="146" stroke="#3a2f25" stroke-width="1"/>
+<rect x="44" y="126" width="352" height="20" fill="#f3efe6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="64" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="78" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M70,122 L74,103 L82,103 L86,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="102" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="116" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M108,122 L112,103 L120,103 L124,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="140" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="154" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M146,122 L150,103 L158,103 L162,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="178" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="192" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M184,122 L188,103 L196,103 L200,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="216" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="230" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M222,122 L226,103 L234,103 L238,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="254" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="268" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M260,122 L264,103 L272,103 L276,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="292" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="306" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M298,122 L302,103 L310,103 L314,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="330" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="344" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M336,122 L340,103 L348,103 L352,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="368" y="82" width="28" height="44" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="382" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M374,122 L378,103 L386,103 L390,122 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="44" y="76" width="352" height="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="220" cy="62" r="13" fill="#e3c27a" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M42,126 C42,96 48,70 70,56 C56,72 62,84 60,100 C60,112 56,120 60,126 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M398,126 C398,96 392,70 370,56 C384,72 378,84 380,100 C380,112 384,120 380,126 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="10" y1="412" x2="430" y2="412" stroke="#3a2f25" stroke-width="2.4"/>
+<line x1="370" y1="100" x2="448" y2="63" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="370" cy="100" r="3" fill="#3a2f25"/>
+<text x="456" y="55" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">陶塑瓦脊</text>
+<text x="456" y="79" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Shiwan ceramic ridge</text>
+<line x1="392" y1="136" x2="448" y2="128" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="392" cy="136" r="3" fill="#3a2f25"/>
+<text x="456" y="120" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">灰塑</text>
+<text x="456" y="144" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Lime-plaster base</text>
+<line x1="410" y1="168" x2="448" y2="193" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="410" cy="168" r="3" fill="#3a2f25"/>
+<text x="456" y="185" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">琉璃瓦</text>
+<text x="456" y="209" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Glazed eave tiles</text>
+<line x1="406" y1="202" x2="448" y2="258" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="406" cy="202" r="3" fill="#3a2f25"/>
+<text x="456" y="250" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">封檐板</text>
+<text x="456" y="274" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Gilt wood fascia</text>
+<line x1="370" y1="292" x2="448" y2="323" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="370" cy="292" r="3" fill="#3a2f25"/>
+<text x="456" y="315" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">砖雕</text>
+<text x="456" y="339" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Carved brick panel</text>
+<line x1="392" y1="392" x2="448" y2="393" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="392" cy="392" r="3" fill="#3a2f25"/>
+<text x="456" y="385" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">石雕</text>
+<text x="456" y="409" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Stone plinth</text>
+</svg>

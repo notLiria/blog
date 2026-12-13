@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="163.0" y="54" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">regular grid</text>
+<text x="163.0" y="302" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">inner columns in a dense forest</text>
+<rect x="30" y="70" width="266" height="192" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="30" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="30" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="30" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="30" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="30" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="68" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="68" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="68" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="68" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="68" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="106" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="106" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="106" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="106" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="106" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="144" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="144" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="144" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="144" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="144" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="182" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="182" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="182" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="182" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="182" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="220" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="220" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="220" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="220" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="220" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="258" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="258" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="258" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="258" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="258" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="296" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="296" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="296" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="296" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="296" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<text x="523.0" y="54" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">减柱造</text>
+<text x="523.0" y="302" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">reduced: only two inner columns</text>
+<rect x="390" y="70" width="266" height="192" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="390" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="390" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="390" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="390" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="390" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="428" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="428" cy="118" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="428" cy="166" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="428" cy="214" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="428" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="466" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="466" cy="118" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="466" cy="166" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="466" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="466" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="504" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="504" cy="118" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="504" cy="166" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="504" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="542" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="542" cy="118" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="542" cy="166" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="542" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="580" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="580" cy="118" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="580" cy="166" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="580" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="580" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="618" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="618" cy="118" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="618" cy="166" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="618" cy="214" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="618" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="656" cy="70" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="656" cy="118" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="656" cy="166" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="656" cy="214" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<circle cx="656" cy="262" r="7" fill="#3a2f25" stroke="#3a2f25"/>
+<line x1="466" y1="214" x2="580" y2="214" stroke="#3a2f25" stroke-width="7"/>
+<circle cx="60" cy="372" r="7" fill="#3a2f25"/><text x="78" y="379" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">柱 column kept</text>
+<circle cx="60" cy="406" r="7" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/><text x="78" y="413" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">减柱 column removed (right plan)</text>
+<line x1="44" y1="440" x2="76" y2="440" stroke="#3a2f25" stroke-width="7"/><text x="86" y="447" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">大额 deep architrave carrying the roof frame</text>
+<text x="700" y="372" font-size="18" text-anchor="end" font-family="Noto Serif SC, serif" fill="#3a2f25">schematic, 7 bays x 4 bays, not a survey</text>
+</svg>

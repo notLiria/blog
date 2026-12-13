@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="28" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Column sections, seen from above</text>
+<circle cx="90" cy="120" r="52" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="90" y="208" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">圆柱</text>
+<text x="90" y="234" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Round</text>
+<rect x="220" y="70" width="100" height="100" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="270" y="208" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">方柱</text>
+<text x="270" y="234" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Square</text>
+<path d="M422,70 L478,70 L500,92 L500,148 L478,170 L422,170 L400,148 L400,92 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="450" y="208" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">抹角方柱</text>
+<text x="450" y="234" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Chamfered</text>
+<polygon points="679.9,140.7 650.7,169.9 609.3,169.9 580.1,140.7 580.1,99.3 609.3,70.1 650.7,70.1 679.9,99.3" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="630" y="208" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">八角柱</text>
+<text x="630" y="234" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Octagonal</text>
+<path d="M136.2,354.1 A30,30 0 0 1 109.1,381.2 A30,30 0 0 1 70.9,381.2 A30,30 0 0 1 43.8,354.1 A30,30 0 0 1 43.8,315.9 A30,30 0 0 1 70.9,288.8 A30,30 0 0 1 109.1,288.8 A30,30 0 0 1 136.2,315.9 A30,30 0 0 1 136.2,354.1 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="90" y="423" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">瓜棱柱</text>
+<text x="90" y="449" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Lobed melon</text>
+<path d="M308.1,357.0 A26,26 0 0 1 270.0,379.0 A26,26 0 0 1 231.9,357.0 A26,26 0 0 1 231.9,313.0 A26,26 0 0 1 270.0,291.0 A26,26 0 0 1 308.1,313.0 A26,26 0 0 1 308.1,357.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="270" cy="335" r="14" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="270" y="423" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">束莲柱</text>
+<text x="270" y="449" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Bundled lotus</text>
+<circle cx="450" cy="335" r="52" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="398" y1="335" x2="502" y2="335" stroke="#3a2f25" stroke-width="1.5"/><line x1="450" y1="283" x2="450" y2="387" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="450" cy="335" r="58" fill="none" stroke="#3a2f25" stroke-width="3" stroke-dasharray="3 4"/>
+<text x="450" y="423" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">合柱</text>
+<text x="450" y="449" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Composite</text>
+<text x="630" y="329" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">梭柱 spindle:</text>
+<text x="630" y="355" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">a profile, not a plan</text>
+</svg>

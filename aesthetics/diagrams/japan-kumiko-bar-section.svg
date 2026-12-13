@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="180" y="34" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">营造法式 破子棂</text>
+<text x="180" y="60" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">Song bar, cut from a square</text>
+<rect x="120" y="100" width="120" height="120" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M120,220 L240,100 L240,220 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M120,100 L240,100 L120,220 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="180.0" y="256" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">方四分 square, cut corner to corner</text>
+<text x="180.0" y="280" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">two bars</text>
+<path d="M90,390 L260,390 L260,330 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="90" y1="390" x2="260" y2="390" stroke="#3a2f25" stroke-width="1"/>
+<text x="175" y="425" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">face 5.6 分 (flat side, indoors)</text>
+<text x="305" y="366" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">2.8 分</text>
+<line x1="280" y1="330" x2="280" y2="390" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="540" y="34" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">連子窓 renji</text>
+<text x="540" y="60" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">early Japanese bar, a whole square</text>
+<path d="M540,100 L610,170 L540,240 L470,170 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="540" y="276" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">square turned 45 degrees,</text>
+<text x="540" y="300" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">an edge faces out</text>
+<text x="540" y="380" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">diagonal = 1.41 x side</text>
+<line x1="360" y1="80" x2="360" y2="400" stroke="#3a2f25" stroke-width="1"/>
+<text x="360" y="456" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">same idea, different section</text>
+</svg>

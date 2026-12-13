@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620">
+<text x="360" y="30" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25" font-weight="bold">水乡戏台 Shaoxing riverside stages, plan</text>
+<text x="20" y="60" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">背水齐岸 back to the water, flush with the bank</text>
+<rect x="20" y="75" width="680" height="95" fill="#e8dcc6" stroke="none"/>
+<rect x="20" y="170" width="680" height="130" fill="#cfe0e6" stroke="none"/>
+<line x1="20" y1="170" x2="700" y2="170" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="110" width="130" height="60" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M480 220 q40 22 80 0 l-8 18 h-64 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M580 220 q40 22 80 0 l-8 18 h-64 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="315" y1="140" x2="420" y2="114" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="315" cy="140" r="3" fill="#3a2f25"/>
+<text x="420" y="110" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">戏台</text>
+<text x="420" y="133" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">stage</text>
+<text x="470" y="282" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">船 boats</text>
+<text x="30" y="120" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">岸 bank</text>
+<text x="20" y="330" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">屹立河中 standing in the river</text>
+<rect x="20" y="345" width="680" height="95" fill="#e8dcc6" stroke="none"/>
+<rect x="20" y="440" width="680" height="130" fill="#cfe0e6" stroke="none"/>
+<line x1="20" y1="440" x2="700" y2="440" stroke="#3a2f25" stroke-width="2"/>
+<rect x="250" y="440" width="130" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M480 490 q40 22 80 0 l-8 18 h-64 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M580 490 q40 22 80 0 l-8 18 h-64 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="315" y1="490" x2="420" y2="464" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="315" cy="490" r="3" fill="#3a2f25"/>
+<text x="420" y="460" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">戏台</text>
+<text x="420" y="483" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">stage, 3 sides in water</text>
+<text x="470" y="552" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">船 boats</text>
+<text x="30" y="390" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">岸 bank</text>
+<text x="640" y="480" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">河 river</text>
+<text x="640" y="210" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">河 river</text>
+</svg>

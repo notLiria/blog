@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">走马销  sliding-horse pin (plan view)</text>
+<rect x="20" y="60" width="320" height="120" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M80,90 A30,30 0 1 0 80,150 L280,131 L280,109 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="80" cy="120" r="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="80" cy="120" r="9" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="360" y="116" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1  放入</text>
+<text x="360" y="144" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">drop in</text>
+<rect x="20" y="230" width="320" height="120" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M80,260 A30,30 0 1 0 80,320 L280,301 L280,279 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="160" cy="290" r="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="160" cy="290" r="9" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M194,246 L244,246" stroke="#3a2f25" stroke-width="2"/>
+<path d="M244,246 l-10,-6 v12 z" fill="#3a2f25" stroke="#3a2f25" stroke-width="1"/>
+<path d="M194,246 l10,-6 v12 z" fill="none"/>
+<text x="360" y="286" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">2  推</text>
+<text x="360" y="314" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">slide</text>
+<rect x="20" y="400" width="320" height="120" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M80,430 A30,30 0 1 0 80,490 L280,471 L280,449 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="250" cy="460" r="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="250" cy="460" r="9" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="360" y="456" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">3  锁住</text>
+<text x="360" y="484" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">locked</text>
+<text x="20" y="552" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">宽口 wide mouth, left; 窄槽 narrow neck, right; dashed = head hidden under plate</text>
+</svg>

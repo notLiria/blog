@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="48" y="12" width="254" height="598" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="60" y="20" width="230" height="60" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="60" y="90" width="230" height="270" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="60" y="370" width="230" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="60" y="420" width="230" height="130" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="60" y="560" width="230" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<defs>
+<clipPath id="c20"><rect x="60" y="20" width="230" height="60"/></clipPath>
+<clipPath id="c90"><rect x="60" y="90" width="230" height="270"/></clipPath>
+</defs>
+<line x1="-30" y1="20" x2="30" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="30" y1="20" x2="-30" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="0" y1="20" x2="60" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="60" y1="20" x2="0" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="30" y1="20" x2="90" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="90" y1="20" x2="30" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="60" y1="20" x2="120" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="120" y1="20" x2="60" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="90" y1="20" x2="150" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="150" y1="20" x2="90" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="120" y1="20" x2="180" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="180" y1="20" x2="120" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="150" y1="20" x2="210" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="210" y1="20" x2="150" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="180" y1="20" x2="240" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="240" y1="20" x2="180" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="210" y1="20" x2="270" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="270" y1="20" x2="210" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="240" y1="20" x2="300" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="300" y1="20" x2="240" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="270" y1="20" x2="330" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="330" y1="20" x2="270" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="300" y1="20" x2="360" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="360" y1="20" x2="300" y2="80" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c20)"/>
+<line x1="-240" y1="90" x2="30" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="30" y1="90" x2="-240" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-210" y1="90" x2="60" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="60" y1="90" x2="-210" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-180" y1="90" x2="90" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="90" y1="90" x2="-180" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-150" y1="90" x2="120" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="120" y1="90" x2="-150" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-120" y1="90" x2="150" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="150" y1="90" x2="-120" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-90" y1="90" x2="180" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="180" y1="90" x2="-90" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-60" y1="90" x2="210" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="210" y1="90" x2="-60" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="-30" y1="90" x2="240" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="240" y1="90" x2="-30" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="0" y1="90" x2="270" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="270" y1="90" x2="0" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="30" y1="90" x2="300" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="300" y1="90" x2="30" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="60" y1="90" x2="330" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="330" y1="90" x2="60" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="90" y1="90" x2="360" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="360" y1="90" x2="90" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="120" y1="90" x2="390" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="390" y1="90" x2="120" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="150" y1="90" x2="420" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="420" y1="90" x2="150" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="180" y1="90" x2="450" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="450" y1="90" x2="180" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="210" y1="90" x2="480" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="480" y1="90" x2="210" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="240" y1="90" x2="510" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="510" y1="90" x2="240" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="270" y1="90" x2="540" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="540" y1="90" x2="270" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="300" y1="90" x2="570" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<line x1="570" y1="90" x2="300" y2="360" stroke="#3a2f25" stroke-width="1.5" clip-path="url(#c90)"/>
+<rect x="72" y="378" width="206" height="24" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M88,396 L88,384 L118,384 L118,394 L104,394" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M138,396 L138,384 L168,384 L168,394 L154,394" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M188,396 L188,384 L218,384 L218,394 L204,394" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M238,396 L238,384 L268,384 L268,394 L254,394" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="72" y="568" width="206" height="24" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M88,586 L88,574 L118,574 L118,584 L104,584" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M138,586 L138,574 L168,574 L168,584 L154,584" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M188,586 L188,574 L218,574 L218,584 L204,584" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M238,586 L238,574 L268,574 L268,584 L254,584" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="74" y="432" width="202" height="106" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="175.0" cy="485" r="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M149.0,499 Q165.0,463 179.0,487 Q189.0,475 201.0,497" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="90" cy="448" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="260" cy="448" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="90" cy="522" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="260" cy="522" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="306" y1="50" x2="370" y2="50" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="50" r="3" fill="#3a2f25"/>
+<line x1="276" y1="50" x2="306" y2="50" stroke="#3a2f25" stroke-width="1"/>
+<text x="380" y="48" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">横披  fixed upper sash</text>
+<text x="380" y="72" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">lattice, does not open</text>
+<line x1="306" y1="225" x2="370" y2="190" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="225" r="3" fill="#3a2f25"/>
+<line x1="276" y1="225" x2="306" y2="225" stroke="#3a2f25" stroke-width="1"/>
+<text x="380" y="188" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">格心  lattice core</text>
+<text x="380" y="212" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">pierced 透雕 or plain fret</text>
+<line x1="306" y1="390" x2="370" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="390" r="3" fill="#3a2f25"/>
+<line x1="276" y1="390" x2="306" y2="390" stroke="#3a2f25" stroke-width="1"/>
+<text x="380" y="328" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">绦环板  narrow band panel</text>
+<text x="380" y="352" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">small relief: flowers, 博古</text>
+<line x1="306" y1="485" x2="370" y2="450" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="485" r="3" fill="#3a2f25"/>
+<line x1="276" y1="485" x2="306" y2="485" stroke="#3a2f25" stroke-width="1"/>
+<text x="380" y="448" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">裙板  skirt board</text>
+<text x="380" y="472" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">the big panel: main relief</text>
+<line x1="306" y1="580" x2="370" y2="560" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="580" r="3" fill="#3a2f25"/>
+<line x1="276" y1="580" x2="306" y2="580" stroke="#3a2f25" stroke-width="1"/>
+<text x="380" y="558" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">绦环板  lower band</text>
+<text x="380" y="582" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">(Song: 腰华版 sits mid-leaf)</text>
+<text x="306" y="632" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" ></text>
+</svg>

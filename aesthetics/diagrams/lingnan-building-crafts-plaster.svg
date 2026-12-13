@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<path d="M150.0,60.0 L206.1,60.0 L206.2,66.0 L206.3,72.0 L206.5,78.0 L206.7,84.0 L207.1,90.0 L207.9,96.0 L209.2,102.0 L211.5,108.0 L215.4,114.0 L220.9,120.0 L227.7,126.0 L234.5,132.0 L239.8,138.0 L242.5,144.0 L243.0,150.0 L242.7,156.0 L243.0,162.0 L245.1,168.0 L249.1,174.0 L254.8,180.0 L261.4,186.0 L268.6,192.0 L275.8,198.0 L282.8,204.0 L289.2,210.0 L294.9,216.0 L299.6,222.0 L303.1,228.0 L305.3,234.0 L306.0,240.0 L305.3,246.0 L303.1,252.0 L299.6,258.0 L294.9,264.0 L289.2,270.0 L282.8,276.0 L275.8,282.0 L268.5,288.0 L261.2,294.0 L254.0,300.0 L247.1,306.0 L240.7,312.0 L234.9,318.0 L229.7,324.0 L225.1,330.0 L221.2,336.0 L218.0,342.0 L215.3,348.0 L213.0,354.0 L211.3,360.0 L209.9,366.0 L208.9,372.0 L208.1,378.0 L207.5,384.0 L207.0,390.0 L206.7,396.0 L206.5,402.0 L206.3,408.0 L206.2,414.0 L206.1,420.0 L150.0,420.0 Z" fill="#c9604a" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M150.0,60.0 L198.1,60.0 L198.2,66.0 L198.3,72.0 L198.5,78.0 L198.7,84.0 L199.1,90.0 L199.9,96.0 L201.2,102.0 L203.5,108.0 L207.4,114.0 L212.9,120.0 L219.7,126.0 L226.5,132.0 L231.8,138.0 L234.5,144.0 L235.0,150.0 L234.7,156.0 L235.0,162.0 L237.1,168.0 L241.1,174.0 L246.8,180.0 L253.4,186.0 L260.6,192.0 L267.8,198.0 L274.8,204.0 L281.2,210.0 L286.9,216.0 L291.6,222.0 L295.1,228.0 L297.3,234.0 L298.0,240.0 L297.3,246.0 L295.1,252.0 L291.6,258.0 L286.9,264.0 L281.2,270.0 L274.8,276.0 L267.8,282.0 L260.5,288.0 L253.2,294.0 L246.0,300.0 L239.1,306.0 L232.7,312.0 L226.9,318.0 L221.7,324.0 L217.1,330.0 L213.2,336.0 L210.0,342.0 L207.3,348.0 L205.0,354.0 L203.3,360.0 L201.9,366.0 L200.9,372.0 L200.1,378.0 L199.5,384.0 L199.0,390.0 L198.7,396.0 L198.5,402.0 L198.3,408.0 L198.2,414.0 L198.1,420.0 L150.0,420.0 Z" fill="#f3efe6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M150.0,60.0 L170.1,60.0 L170.2,66.0 L170.3,72.0 L170.5,78.0 L170.7,84.0 L171.1,90.0 L171.9,96.0 L173.2,102.0 L175.5,108.0 L179.4,114.0 L184.9,120.0 L191.7,126.0 L198.5,132.0 L203.8,138.0 L206.5,144.0 L207.0,150.0 L206.7,156.0 L207.0,162.0 L209.1,168.0 L213.1,174.0 L218.8,180.0 L225.4,186.0 L232.6,192.0 L239.8,198.0 L246.8,204.0 L253.2,210.0 L258.9,216.0 L263.6,222.0 L267.1,228.0 L269.3,234.0 L270.0,240.0 L269.3,246.0 L267.1,252.0 L263.6,258.0 L258.9,264.0 L253.2,270.0 L246.8,276.0 L239.8,282.0 L232.5,288.0 L225.2,294.0 L218.0,300.0 L211.1,306.0 L204.7,312.0 L198.9,318.0 L193.7,324.0 L189.1,330.0 L185.2,336.0 L182.0,342.0 L179.3,348.0 L177.0,354.0 L175.3,360.0 L173.9,366.0 L172.9,372.0 L172.1,378.0 L171.5,384.0 L171.0,390.0 L170.7,396.0 L170.5,402.0 L170.3,408.0 L170.2,414.0 L170.1,420.0 L150.0,420.0 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="20" y="60" width="130" height="360" fill="#cfcac0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="20" y1="90" x2="150" y2="90" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="130" x2="150" y2="130" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="170" x2="150" y2="170" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="210" x2="150" y2="210" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="250" x2="150" y2="250" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="290" x2="150" y2="290" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="330" x2="150" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="370" x2="150" y2="370" stroke="#3a2f25" stroke-width="1"/>
+<line x1="20" y1="410" x2="150" y2="410" stroke="#3a2f25" stroke-width="1"/>
+<line x1="120" y1="100" x2="158.63831290257488" y2="100" stroke="#3a2f25" stroke-width="3"/>
+<circle cx="158.63831290257488" cy="100" r="3" fill="#3a2f25"/>
+<line x1="120" y1="180" x2="204.77197589670592" y2="180" stroke="#3a2f25" stroke-width="3"/>
+<circle cx="204.77197589670592" cy="180" r="3" fill="#3a2f25"/>
+<line x1="120" y1="240" x2="256.0000000234097" y2="240" stroke="#3a2f25" stroke-width="3"/>
+<circle cx="256.0000000234097" cy="240" r="3" fill="#3a2f25"/>
+<line x1="120" y1="300" x2="203.96522688300445" y2="300" stroke="#3a2f25" stroke-width="3"/>
+<circle cx="203.96522688300445" cy="300" r="3" fill="#3a2f25"/>
+<line x1="120" y1="360" x2="161.2930501932709" y2="360" stroke="#3a2f25" stroke-width="3"/>
+<circle cx="161.2930501932709" cy="360" r="3" fill="#3a2f25"/>
+<path d="M143,100 L160,140 L194,180 L218,215 L210,240 L218,265 L190,300 L150,360" fill="none" stroke="#b8732f" stroke-width="2.6"/>
+<text x="86" y="40" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">砖墙 Wall</text>
+<line x1="159" y1="100" x2="470" y2="88" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="159" cy="100" r="3" fill="#3a2f25"/>
+<text x="478" y="80" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1 骨架</text>
+<text x="478" y="104" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Armature: nails, wire</text>
+<line x1="200" y1="255" x2="470" y2="198" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="255" r="3" fill="#3a2f25"/>
+<text x="478" y="190" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">2 批底 草筋灰</text>
+<text x="478" y="214" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Base coat: straw-lime</text>
+<line x1="211" y1="320" x2="470" y2="308" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="211" cy="320" r="3" fill="#3a2f25"/>
+<text x="478" y="300" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">3 批灰塑形 纸筋灰</text>
+<text x="478" y="324" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Finish: paper-fibre lime</text>
+<line x1="204" y1="380" x2="470" y2="408" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="204" cy="380" r="3" fill="#3a2f25"/>
+<text x="478" y="400" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">4 上色</text>
+<text x="478" y="424" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Mineral colour</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<line x1="150" y1="460" x2="570" y2="460" stroke="#3a2f25" stroke-width="2"/>
+<rect x="253" y="446" width="34" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="343" y="446" width="34" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="433" y="446" width="34" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="315" cy="434" rx="22" ry="12" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="335" cy="430" r="8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="408" cy="440" rx="10" ry="8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="418" cy="430" r="4" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="262" y="160" width="16" height="286" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="352" y="52" width="16" height="394" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="442" y="160" width="16" height="286" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="262" y="229" width="196" height="101" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1" opacity="0.55"/>
+<rect x="262" y="172" width="196" height="43" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1" opacity="0.55"/>
+<rect x="236" y="330" width="248" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="236" y="215" width="248" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="236" y="172" width="248" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="484" y="330" width="40" height="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="300" cy="201" rx="20" ry="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="400" cy="201" rx="20" ry="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M200,184 L360,40 L520,184" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M214,184 L360,56 L506,184" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<polyline points="590,460 590,443 581,443 581,426 572,426 572,409 563,409 563,391 553,391 553,374 544,374 544,357 535,357 535,340 526,340" fill="none" stroke="#3a2f25" stroke-width="2.5"/>
+<line x1="590" y1="460" x2="526" y2="340" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="205" y="78" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">悬山顶</text>
+<text x="205" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">hanging gable</text>
+<line x1="210" y1="98" x2="290" y2="92" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="290" cy="92" r="3" fill="#3a2f25"/>
+<text x="205" y="196" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">谷仓</text>
+<text x="205" y="218" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">grain loft</text>
+<line x1="210" y1="216" x2="300" y2="209" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="300" cy="209" r="3" fill="#3a2f25"/>
+<text x="205" y="296" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">居住层</text>
+<text x="205" y="318" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">living floor</text>
+<line x1="210" y1="316" x2="250" y2="337" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="250" cy="337" r="3" fill="#3a2f25"/>
+<text x="205" y="408" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">牲畜层</text>
+<text x="205" y="430" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">livestock</text>
+<line x1="210" y1="428" x2="296" y2="434" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="296" cy="434" r="3" fill="#3a2f25"/>
+<text x="560" y="130" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">穿斗</text>
+<text x="560" y="152" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">tie-beams</text>
+<line x1="556" y1="150" x2="470" y2="179" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="470" cy="179" r="3" fill="#3a2f25"/>
+<text x="610" y="300" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">外梯</text>
+<text x="610" y="322" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">outside stair</text>
+<line x1="606" y1="322" x2="560" y2="392" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="560" cy="392" r="3" fill="#3a2f25"/>
+<text x="545" y="482" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">石础</text>
+<text x="545" y="504" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">stone footing</text>
+<line x1="541" y1="492" x2="467" y2="454" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="467" cy="454" r="3" fill="#3a2f25"/>
+</svg>

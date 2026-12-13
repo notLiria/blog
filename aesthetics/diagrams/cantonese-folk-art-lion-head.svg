@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<ellipse cx="242" cy="170" rx="38" ry="52" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="478" cy="170" rx="38" ry="52" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M255,400 C225,300 230,170 290,120 C330,90 390,90 430,120 C490,170 495,300 465,400 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M350,112 C348,75 366,50 390,44 C376,62 374,90 372,112 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="360" cy="150" r="20" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="150" r="10" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M330,212 Q295,180 260,208" fill="none" stroke="#3a2f25" stroke-width="7" stroke-linecap="round"/>
+<path d="M390,212 Q425,180 460,208" fill="none" stroke="#3a2f25" stroke-width="7" stroke-linecap="round"/>
+<circle cx="295" cy="244" r="26" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="295" cy="246" r="11" fill="#3a2f25"/>
+<path d="M269,244 A26 26 0 0 1 321,244 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="425" cy="244" r="26" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="425" cy="246" r="11" fill="#3a2f25"/>
+<path d="M399,244 A26 26 0 0 1 451,244 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M248,290 Q274,330 260,380" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M472,290 Q446,330 460,380" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M275,320 Q360,345 445,320 L438,392 Q360,412 282,392 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<path d="M280,346 Q360,370 440,346" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M260,400 Q275,470 300,490 Q330,470 348,492 Q360,470 372,492 Q390,470 420,490 Q445,470 460,400 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="700" y="40" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">角</text>
+<text x="700" y="62" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">horn</text>
+<line x1="510" y1="46" x2="382" y2="70" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="382" cy="70" r="3.5" fill="#3a2f25"/>
+<text x="700" y="118" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">头镜</text>
+<text x="700" y="140" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">head mirror</text>
+<line x1="510" y1="124" x2="378" y2="150" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="378" cy="150" r="3.5" fill="#3a2f25"/>
+<text x="700" y="190" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">耳</text>
+<text x="700" y="212" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">ear (movable)</text>
+<line x1="510" y1="196" x2="496" y2="165" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="496" cy="165" r="3.5" fill="#3a2f25"/>
+<text x="700" y="275" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">眼  眼帘</text>
+<text x="700" y="297" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">eye, movable eyelid</text>
+<line x1="510" y1="281" x2="450" y2="244" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="450" cy="244" r="3.5" fill="#3a2f25"/>
+<text x="700" y="380" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">须</text>
+<text x="700" y="402" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">beard</text>
+<line x1="510" y1="386" x2="422" y2="462" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="422" cy="462" r="3.5" fill="#3a2f25"/>
+<text x="20" y="90" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">狮额</text>
+<text x="20" y="112" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">forehead</text>
+<line x1="210" y1="96" x2="300" y2="125" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="300" cy="125" r="3.5" fill="#3a2f25"/>
+<text x="20" y="180" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">眉</text>
+<text x="20" y="202" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">brow</text>
+<line x1="210" y1="186" x2="270" y2="198" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="198" r="3.5" fill="#3a2f25"/>
+<text x="20" y="290" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">腮</text>
+<text x="20" y="312" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">cheek (双龙腮)</text>
+<line x1="210" y1="296" x2="260" y2="340" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="260" cy="340" r="3.5" fill="#3a2f25"/>
+<text x="20" y="385" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">嘴</text>
+<text x="20" y="407" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">jaw, movable</text>
+<line x1="210" y1="391" x2="280" y2="372" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="280" cy="372" r="3.5" fill="#3a2f25"/>
+</svg>

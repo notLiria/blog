@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<path d="M20,30 L440,30 Q440,120 230.0,120 Q20,120 20,30 Z" fill="#d9e6ea" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="20" y="132" width="420" height="34" fill="#f3ecdd" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="178" width="70" height="52" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="55" y1="178" x2="55" y2="230" stroke="#3a2f25" stroke-width="1"/>
+<rect x="108" y="178" width="70" height="52" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="142" y1="178" x2="142" y2="230" stroke="#3a2f25" stroke-width="1"/>
+<rect x="195" y="178" width="70" height="52" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="230" y1="178" x2="230" y2="230" stroke="#3a2f25" stroke-width="1"/>
+<rect x="282" y="178" width="70" height="52" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="318" y1="178" x2="318" y2="230" stroke="#3a2f25" stroke-width="1"/>
+<rect x="370" y="178" width="70" height="52" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="405" y1="178" x2="405" y2="230" stroke="#3a2f25" stroke-width="1"/>
+<rect x="24" y="246" width="60" height="194" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="24" y1="274" x2="84" y2="274" stroke="#3a2f25" stroke-width="1"/>
+<line x1="24" y1="302" x2="84" y2="302" stroke="#3a2f25" stroke-width="1"/>
+<line x1="24" y1="330" x2="84" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<line x1="24" y1="358" x2="84" y2="358" stroke="#3a2f25" stroke-width="1"/>
+<line x1="24" y1="386" x2="84" y2="386" stroke="#3a2f25" stroke-width="1"/>
+<line x1="24" y1="414" x2="84" y2="414" stroke="#3a2f25" stroke-width="1"/>
+<rect x="112" y="246" width="60" height="194" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="112" y1="274" x2="172" y2="274" stroke="#3a2f25" stroke-width="1"/>
+<line x1="112" y1="302" x2="172" y2="302" stroke="#3a2f25" stroke-width="1"/>
+<line x1="112" y1="330" x2="172" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<line x1="112" y1="358" x2="172" y2="358" stroke="#3a2f25" stroke-width="1"/>
+<line x1="112" y1="386" x2="172" y2="386" stroke="#3a2f25" stroke-width="1"/>
+<line x1="112" y1="414" x2="172" y2="414" stroke="#3a2f25" stroke-width="1"/>
+<rect x="200" y="246" width="60" height="194" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="200" y1="274" x2="260" y2="274" stroke="#3a2f25" stroke-width="1"/>
+<line x1="200" y1="302" x2="260" y2="302" stroke="#3a2f25" stroke-width="1"/>
+<line x1="200" y1="330" x2="260" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<line x1="200" y1="358" x2="260" y2="358" stroke="#3a2f25" stroke-width="1"/>
+<line x1="200" y1="386" x2="260" y2="386" stroke="#3a2f25" stroke-width="1"/>
+<line x1="200" y1="414" x2="260" y2="414" stroke="#3a2f25" stroke-width="1"/>
+<rect x="288" y="246" width="60" height="194" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="288" y1="274" x2="348" y2="274" stroke="#3a2f25" stroke-width="1"/>
+<line x1="288" y1="302" x2="348" y2="302" stroke="#3a2f25" stroke-width="1"/>
+<line x1="288" y1="330" x2="348" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<line x1="288" y1="358" x2="348" y2="358" stroke="#3a2f25" stroke-width="1"/>
+<line x1="288" y1="386" x2="348" y2="386" stroke="#3a2f25" stroke-width="1"/>
+<line x1="288" y1="414" x2="348" y2="414" stroke="#3a2f25" stroke-width="1"/>
+<rect x="376" y="246" width="60" height="194" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="376" y1="274" x2="436" y2="274" stroke="#3a2f25" stroke-width="1"/>
+<line x1="376" y1="302" x2="436" y2="302" stroke="#3a2f25" stroke-width="1"/>
+<line x1="376" y1="330" x2="436" y2="330" stroke="#3a2f25" stroke-width="1"/>
+<line x1="376" y1="358" x2="436" y2="358" stroke="#3a2f25" stroke-width="1"/>
+<line x1="376" y1="386" x2="436" y2="386" stroke="#3a2f25" stroke-width="1"/>
+<line x1="376" y1="414" x2="436" y2="414" stroke="#3a2f25" stroke-width="1"/>
+<line x1="362" y1="246" x2="362" y2="440" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="480" y="62" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">风水塘</text>
+<text x="480" y="86" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">pond</text>
+<line x1="472" y1="56" x2="330" y2="70" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="330" cy="70" r="3" fill="#3a2f25"/>
+<text x="480" y="138" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">广场 禾坪</text>
+<text x="480" y="162" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plaza, drying floor</text>
+<line x1="472" y1="148" x2="430" y2="149" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="430" cy="149" r="3" fill="#3a2f25"/>
+<text x="480" y="202" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">祠堂 书室</text>
+<text x="480" y="226" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">halls and study rooms</text>
+<line x1="472" y1="208" x2="436" y2="204" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="436" cy="204" r="3" fill="#3a2f25"/>
+<text x="480" y="316" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">巷</text>
+<text x="480" y="340" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">lane (one house wide)</text>
+<line x1="472" y1="322" x2="362.0" y2="322" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="362.0" cy="322" r="3" fill="#3a2f25"/>
+<text x="480" y="392" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">住宅排</text>
+<text x="480" y="416" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">house row</text>
+<line x1="472" y1="398" x2="426.0" y2="398" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="426.0" cy="398" r="3" fill="#3a2f25"/>
+<text x="20" y="462" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plan, no scale: water at the top, lanes run away from it</text>
+</svg>

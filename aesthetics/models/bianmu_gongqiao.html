@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>编木拱桥 Woven-timber arch bridge</title>
+
+<meta name="claude:search" content="3D model of the Woven-timber arch bridge (编木拱桥): take it apart, cut a section through it and read each part&#x27;s name and role.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@600;700&display=swap">
+<link rel="stylesheet" href="../atlas.css"><script src="../lightbox.js" defer></script><script src="../filter.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span>中华</span>美学图谱</a><nav><a href="../index.html">Topics</a><a href="../models.html" class=on>3D models</a><a href="../patterns.html">Patterns</a><a href="../reading.html">All reading</a><a href="../eras.html">Eras</a></nav></div></header>
+<div class="disclaimer"><div class="wrap">For information and entertainment only, not for commercial use. The research may contain mistakes. <a href="#disclaimer">Disclaimer</a></div></div><main class="wrap">
+<h1>编木拱桥<span class="en">Woven-timber arch bridge · <i>biān mù gǒng qiáo</i></span></h1>
+<p class="lede">One span of the arch without its gallery house. Two systems of round logs are laid in alternate slots across the bridge: nine 三节苗 trapezoids and eight 五节苗 pentagons. Square cross-beams (牛头) pass through the logs of both and tie them into one frame. Load tightens the joints rather than pulling them apart. Pulled apart here, the first system goes one way and the second the other.</p>
+<p class="meta">Song to Qing; Zhejiang and Fujian covered bridges (e.g. Rulong, 1625). 85 pieces. <span class="meta">Model units: mm.</span></p><p class="eras"><a href="../eras/song.html">宋 Song</a><a href="../eras/liao-jin.html">辽金西夏 Liao, Jin and Xi Xia</a><a href="../eras/yuan.html">元 Yuan</a><a href="../eras/ming.html">明 Ming</a><a href="../eras/qing.html">清 Qing</a></p>
+<div class="plate" id="viewer"><p class="muted" style="padding:20px">Loading the 3D model…</p></div>
+
+<div class="cols"><div><h2>Notes</h2><p><b>Numbers.</b> 20 m clear span, about 6.7 m rise (rise to span about 0.35 as at Rulong Bridge, 19.5 m / 6.8 m), width about 6 m, 9 three-section sets alternating with 8 five-section sets (Xidong and the usual count). Inclined three-section logs run at about 45 degrees, 9.5 m long, with the 平苗 about a third of the span.</p><p><b>Estimates (not given in the sources).</b> Log diameter 300 mm, the exact node positions of the five-section knees and crowns, tenon shapes (round here, square in the originals), cross-beam sizes, the pad-stone steps, and the placement of the posts and braces. The real arch is fixed by geometry from span and rise.</p><p><b>Not modelled.</b> The 马腿 struts, 桥板苗 deck beams (one ghost slab), the iron hoop of the 剪刀苗, and the gallery house (四柱九檩 frame, shrine, wind-boards).</p><p>The four locking crafts: 穿 (pass through), 插 (insert), 别 (wedge), 压 (press).</p></div>
+<div>
+<h3>Read more</h3><ul><li><a href="../sections/bridges.html">62 - 桥 Bridges: from stone arches to woven-timber covered bridges</a></li></ul><h3>Sources</h3><ul class="src"><li>sections/62-bridges.md, sections 9-11 (olachina, sohu 315097763, chinanews, zh Wikipedia Beijian Bridge)</li><li>Chinese Wooden Arch Bridges: Woven Timber, Rebuilt by Villagers (OLA China) — <a href="https://olachina.org/chinese-wooden-arch-bridges/">https://olachina.org/chinese-wooden-arch-bridges/</a></li></ul></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
+<script type="module">
+import {mountViewer} from '../atlas.js';
+const el = document.getElementById('viewer');
+// the model is fetched, not inlined: the page stays small and the browser caches the model between visits
+fetch('../data/bianmu_gongqiao.json').then(r => r.json()).then(d => mountViewer(el, d))
+  .catch(e => { el.innerHTML = '<p style="padding:20px">The 3D viewer could not start: ' + String(e).replace(/[<&]/g, '') + '</p>'; });
+</script></main>
+<footer><div class="wrap">Hua Sheng Studio reference atlas. Research gathered December 2026 from the sources listed on each page; items marked unverified, (M) or (?) still need checking against the primary texts. Models are built in code from those numbers.<p id="disclaimer" class="disc"><b>Disclaimer.</b> Everything on this site is provided for general information and entertainment only, as is, with no warranty of any kind. It is not professional, historical, engineering or legal advice: facts, dates, measurements and models may be wrong, incomplete or out of date, and many are marked as unverified. Do not rely on it for any decision, building work or product. Use is for personal, non-commercial purposes only; the text, drawings and models may not be sold or used commercially. Pictures belong to their owners and are credited on each page; ask them before reusing one. No affiliation with or endorsement by any museum, publisher or source cited is implied.</p></div></footer>
+</body></html>

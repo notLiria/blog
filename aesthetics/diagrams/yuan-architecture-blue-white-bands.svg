@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<path d="M84,30 L216,30 L220,62 L80,62 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="218.0" y1="46.0" x2="340" y2="46" stroke="#3a2f25" stroke-width="1"/><circle cx="218.0" cy="46.0" r="3" fill="#3a2f25"/>
+<text x="350" y="52" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1  回纹</text>
+<text x="376" y="77" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">key-fret</text>
+<path d="M80,62 L220,62 L226,106 L74,106 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<line x1="223.0" y1="84.0" x2="340" y2="122" stroke="#3a2f25" stroke-width="1"/><circle cx="223.0" cy="84.0" r="3" fill="#3a2f25"/>
+<text x="350" y="128" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">2  海水</text>
+<text x="376" y="153" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">breaking waves</text>
+<path d="M74,106 L226,106 L262,170 L38,170 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="244.0" y1="138.0" x2="340" y2="198" stroke="#3a2f25" stroke-width="1"/><circle cx="244.0" cy="138.0" r="3" fill="#3a2f25"/>
+<text x="350" y="204" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">3  缠枝莲</text>
+<text x="376" y="229" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">lotus scroll</text>
+<path d="M38,170 L262,170 L274,300 L26,300 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<line x1="268.0" y1="235.0" x2="340" y2="274" stroke="#3a2f25" stroke-width="1"/><circle cx="268.0" cy="235.0" r="3" fill="#3a2f25"/>
+<text x="350" y="280" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">4  云肩</text>
+<text x="376" y="305" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">cloud-collar panels</text>
+<path d="M26,300 L274,300 L256,380 L44,380 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="265.0" y1="340.0" x2="340" y2="350" stroke="#3a2f25" stroke-width="1"/><circle cx="265.0" cy="340.0" r="3" fill="#3a2f25"/>
+<text x="350" y="356" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">5  缠枝牡丹</text>
+<text x="376" y="381" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">peony scroll</text>
+<path d="M44,380 L256,380 L250,410 L50,410 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<line x1="253.0" y1="395.0" x2="340" y2="426" stroke="#3a2f25" stroke-width="1"/><circle cx="253.0" cy="395.0" r="3" fill="#3a2f25"/>
+<text x="350" y="432" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">6  卷草</text>
+<text x="376" y="457" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">small scroll</text>
+<path d="M50,410 L250,410 L238,490 L62,490 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="244.0" y1="450.0" x2="340" y2="502" stroke="#3a2f25" stroke-width="1"/><circle cx="244.0" cy="450.0" r="3" fill="#3a2f25"/>
+<text x="350" y="508" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">7  莲瓣 + 杂宝</text>
+<text x="376" y="533" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">petal panels + treasures</text>
+<text x="20" y="585" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">read from the mouth down; outline only, not the vessel profile</text>
+</svg>

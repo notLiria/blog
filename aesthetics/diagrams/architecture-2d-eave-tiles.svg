@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">Eave tile ends, seen from the front</text>
+<rect x="60" y="52" width="400" height="96" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="122" y="52" width="56" height="48" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="150" cy="100" r="34" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="150" cy="100" r="25" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="150" cy="100" r="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="242" y="52" width="56" height="48" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="270" cy="100" r="34" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="270" cy="100" r="25" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="270" cy="100" r="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="362" y="52" width="56" height="48" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="390" cy="100" r="34" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="390" cy="100" r="25" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="390" cy="100" r="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M56,148 L124,148 L124,168 Q90,210 56,168 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M90,158 q-9,12 0,26 q9,-14 0,-26" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M176,148 L244,148 L244,168 Q210,210 176,168 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M210,158 q-9,12 0,26 q9,-14 0,-26" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M296,148 L364,148 L364,168 Q330,210 296,168 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M330,158 q-9,12 0,26 q9,-14 0,-26" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M416,148 L484,148 L484,168 Q450,210 416,168 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M450,158 q-9,12 0,26 q9,-14 0,-26" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="500" y="80" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">瓦当 wǎdāng</text>
+<text x="500" y="104" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">eave tile disc</text>
+<line x1="496" y1="96" x2="424" y2="100" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="424" cy="100" r="3" fill="#3a2f25"/>
+<text x="500" y="190" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">滴水 dīshuǐ</text>
+<text x="500" y="214" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">drip tile</text>
+<line x1="496" y1="196" x2="480" y2="170" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="480" cy="170" r="3" fill="#3a2f25"/>
+<text x="500" y="52" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">筒瓦 cover tile</text>
+<line x1="496" y1="48" x2="412" y2="58" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="412" cy="58" r="3" fill="#3a2f25"/>
+<text x="20" y="256" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">disc on the cover tile; drip tile under the flat tile</text>
+<circle cx="190" cy="410" r="120" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="190" cy="410" r="106" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="84" y1="410" x2="296" y2="410" stroke="#3a2f25" stroke-width="3"/>
+<line x1="190" y1="304" x2="190" y2="516" stroke="#3a2f25" stroke-width="3"/>
+<circle cx="190" cy="410" r="24" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="179" cy="399" r="2.3" fill="#3a2f25"/>
+<circle cx="179" cy="410" r="2.3" fill="#3a2f25"/>
+<circle cx="179" cy="421" r="2.3" fill="#3a2f25"/>
+<circle cx="190" cy="399" r="2.3" fill="#3a2f25"/>
+<circle cx="190" cy="410" r="2.3" fill="#3a2f25"/>
+<circle cx="190" cy="421" r="2.3" fill="#3a2f25"/>
+<circle cx="201" cy="399" r="2.3" fill="#3a2f25"/>
+<circle cx="201" cy="410" r="2.3" fill="#3a2f25"/>
+<circle cx="201" cy="421" r="2.3" fill="#3a2f25"/>
+<polyline points="143.0,360.0 143.4,359.2 143.6,358.3 143.6,357.2 143.2,356.1 142.5,355.1 141.5,354.2 140.2,353.5 138.7,353.1 137.0,353.1 135.3,353.5 133.6,354.4 132.1,355.7 130.9,357.4 130.0,359.4 129.6,361.7 129.8,364.1 130.5,366.5 131.8,368.8 133.7,370.8 136.0,372.4 138.8,373.4 141.8,373.9 144.9,373.6 148.1,372.6 151.0,370.9 153.5,368.5 155.5,365.6 156.9,362.1 157.4,358.3 157.1,354.4 155.9,350.5 153.8,347.0 150.9,343.8 147.3,341.4 143.1,339.7 138.6,339.0 133.9,339.4 129.3,340.8 125.1,343.2 121.3,346.5 118.4,350.7 116.4,355.6 115.5,360.9 115.8,366.3 117.3,371.7" fill="none" stroke="#3a2f25" stroke-width="2.4"/>
+<polyline points="143.0,460.0 143.4,460.8 143.6,461.7 143.6,462.8 143.2,463.9 142.5,464.9 141.5,465.8 140.2,466.5 138.7,466.9 137.0,466.9 135.3,466.5 133.6,465.6 132.1,464.3 130.9,462.6 130.0,460.6 129.6,458.3 129.8,455.9 130.5,453.5 131.8,451.2 133.7,449.2 136.0,447.6 138.8,446.6 141.8,446.1 144.9,446.4 148.1,447.4 151.0,449.1 153.5,451.5 155.5,454.4 156.9,457.9 157.4,461.7 157.1,465.6 155.9,469.5 153.8,473.0 150.9,476.2 147.3,478.6 143.1,480.3 138.6,481.0 133.9,480.6 129.3,479.2 125.1,476.8 121.3,473.5 118.4,469.3 116.4,464.4 115.5,459.1 115.8,453.7 117.3,448.3" fill="none" stroke="#3a2f25" stroke-width="2.4"/>
+<polyline points="243.0,360.0 243.4,359.2 243.6,358.3 243.6,357.2 243.2,356.1 242.5,355.1 241.5,354.2 240.2,353.5 238.7,353.1 237.0,353.1 235.3,353.5 233.6,354.4 232.1,355.7 230.9,357.4 230.0,359.4 229.6,361.7 229.8,364.1 230.5,366.5 231.8,368.8 233.7,370.8 236.0,372.4 238.8,373.4 241.8,373.9 244.9,373.6 248.1,372.6 251.0,370.9 253.5,368.5 255.5,365.6 256.9,362.1 257.4,358.3 257.1,354.4 255.9,350.5 253.8,347.0 250.9,343.8 247.3,341.4 243.1,339.7 238.6,339.0 233.9,339.4 229.3,340.8 225.1,343.2 221.3,346.5 218.4,350.7 216.4,355.6 215.5,360.9 215.8,366.3 217.3,371.7" fill="none" stroke="#3a2f25" stroke-width="2.4"/>
+<polyline points="243.0,460.0 243.4,460.8 243.6,461.7 243.6,462.8 243.2,463.9 242.5,464.9 241.5,465.8 240.2,466.5 238.7,466.9 237.0,466.9 235.3,466.5 233.6,465.6 232.1,464.3 230.9,462.6 230.0,460.6 229.6,458.3 229.8,455.9 230.5,453.5 231.8,451.2 233.7,449.2 236.0,447.6 238.8,446.6 241.8,446.1 244.9,446.4 248.1,447.4 251.0,449.1 253.5,451.5 255.5,454.4 256.9,457.9 257.4,461.7 257.1,465.6 255.9,469.5 253.8,473.0 250.9,476.2 247.3,478.6 243.1,480.3 238.6,481.0 233.9,480.6 229.3,479.2 225.1,476.8 221.3,473.5 218.4,469.3 216.4,464.4 215.5,459.1 215.8,453.7 217.3,448.3" fill="none" stroke="#3a2f25" stroke-width="2.4"/>
+<circle cx="520" cy="410" r="120" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="632.0" cy="410.0" r="3.2" fill="#3a2f25"/>
+<circle cx="630.3" cy="429.4" r="3.2" fill="#3a2f25"/>
+<circle cx="625.2" cy="448.3" r="3.2" fill="#3a2f25"/>
+<circle cx="617.0" cy="466.0" r="3.2" fill="#3a2f25"/>
+<circle cx="605.8" cy="482.0" r="3.2" fill="#3a2f25"/>
+<circle cx="592.0" cy="495.8" r="3.2" fill="#3a2f25"/>
+<circle cx="576.0" cy="507.0" r="3.2" fill="#3a2f25"/>
+<circle cx="558.3" cy="515.2" r="3.2" fill="#3a2f25"/>
+<circle cx="539.4" cy="520.3" r="3.2" fill="#3a2f25"/>
+<circle cx="520.0" cy="522.0" r="3.2" fill="#3a2f25"/>
+<circle cx="500.6" cy="520.3" r="3.2" fill="#3a2f25"/>
+<circle cx="481.7" cy="515.2" r="3.2" fill="#3a2f25"/>
+<circle cx="464.0" cy="507.0" r="3.2" fill="#3a2f25"/>
+<circle cx="448.0" cy="495.8" r="3.2" fill="#3a2f25"/>
+<circle cx="434.2" cy="482.0" r="3.2" fill="#3a2f25"/>
+<circle cx="423.0" cy="466.0" r="3.2" fill="#3a2f25"/>
+<circle cx="414.8" cy="448.3" r="3.2" fill="#3a2f25"/>
+<circle cx="409.7" cy="429.4" r="3.2" fill="#3a2f25"/>
+<circle cx="408.0" cy="410.0" r="3.2" fill="#3a2f25"/>
+<circle cx="409.7" cy="390.6" r="3.2" fill="#3a2f25"/>
+<circle cx="414.8" cy="371.7" r="3.2" fill="#3a2f25"/>
+<circle cx="423.0" cy="354.0" r="3.2" fill="#3a2f25"/>
+<circle cx="434.2" cy="338.0" r="3.2" fill="#3a2f25"/>
+<circle cx="448.0" cy="324.2" r="3.2" fill="#3a2f25"/>
+<circle cx="464.0" cy="313.0" r="3.2" fill="#3a2f25"/>
+<circle cx="481.7" cy="304.8" r="3.2" fill="#3a2f25"/>
+<circle cx="500.6" cy="299.7" r="3.2" fill="#3a2f25"/>
+<circle cx="520.0" cy="298.0" r="3.2" fill="#3a2f25"/>
+<circle cx="539.4" cy="299.7" r="3.2" fill="#3a2f25"/>
+<circle cx="558.3" cy="304.8" r="3.2" fill="#3a2f25"/>
+<circle cx="576.0" cy="313.0" r="3.2" fill="#3a2f25"/>
+<circle cx="592.0" cy="324.2" r="3.2" fill="#3a2f25"/>
+<circle cx="605.8" cy="338.0" r="3.2" fill="#3a2f25"/>
+<circle cx="617.0" cy="354.0" r="3.2" fill="#3a2f25"/>
+<circle cx="625.2" cy="371.7" r="3.2" fill="#3a2f25"/>
+<circle cx="630.3" cy="390.6" r="3.2" fill="#3a2f25"/>
+<path d="M550.0,410.0 Q570.8,438.8 602.0,410.0 Q570.8,381.2 550.0,410.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M541.2,431.2 Q535.6,466.3 578.0,468.0 Q576.3,425.6 541.2,431.2 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M520.0,440.0 Q491.2,460.8 520.0,492.0 Q548.8,460.8 520.0,440.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M498.8,431.2 Q463.7,425.6 462.0,468.0 Q504.4,466.3 498.8,431.2 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M490.0,410.0 Q469.2,381.2 438.0,410.0 Q469.2,438.8 490.0,410.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M498.8,388.8 Q504.4,353.7 462.0,352.0 Q463.7,394.4 498.8,388.8 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M520.0,380.0 Q548.8,359.2 520.0,328.0 Q491.2,359.2 520.0,380.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<path d="M541.2,388.8 Q576.3,394.4 578.0,352.0 Q535.6,353.7 541.2,388.8 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.6"/>
+<circle cx="520" cy="410" r="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="533.9" cy="415.7" r="2.6" fill="#3a2f25"/>
+<circle cx="525.8" cy="423.8" r="2.6" fill="#3a2f25"/>
+<circle cx="514.3" cy="423.9" r="2.6" fill="#3a2f25"/>
+<circle cx="506.2" cy="415.8" r="2.6" fill="#3a2f25"/>
+<circle cx="506.1" cy="404.3" r="2.6" fill="#3a2f25"/>
+<circle cx="514.2" cy="396.2" r="2.6" fill="#3a2f25"/>
+<circle cx="525.7" cy="396.1" r="2.6" fill="#3a2f25"/>
+<circle cx="533.8" cy="404.2" r="2.6" fill="#3a2f25"/>
+<text x="190" y="560" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">汉 Han: cloud-scroll disc</text>
+<text x="190" y="586" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">cross, boss, scroll per quarter</text>
+<text x="520" y="560" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">唐 Tang: lotus disc</text>
+<text x="520" y="586" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">petals, seed dots, bead ring</text>
+</svg>

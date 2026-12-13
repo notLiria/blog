@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="30" y="22" width="10" height="308" fill="#3a2f25" stroke="#3a2f25" stroke-width="1"/>
+<rect x="340" y="22" width="10" height="308" fill="#3a2f25" stroke="#3a2f25" stroke-width="1"/>
+<rect x="40" y="30" width="100.0" height="150" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="140.0" y="30" width="100.0" height="150" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="240.0" y="30" width="100.0" height="150" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="40" y="180" width="70" height="130" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="270" y="180" width="70" height="130" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="110" y="180" width="160" height="130" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="30" y1="310" x2="168.0" y2="310" stroke="#3a2f25" stroke-width="5"/>
+<line x1="212.0" y1="310" x2="350" y2="310" stroke="#3a2f25" stroke-width="5"/>
+<line x1="168.0" y1="310" x2="212.0" y2="310" stroke="#3a2f25" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="392" y="50" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">房</text>
+<text x="392" y="74" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">bedroom (one each side)</text>
+<line x1="384" y1="58" x2="290.0" y2="70" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="290.0" cy="70" r="3" fill="#3a2f25"/>
+<text x="392" y="112" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">厅</text>
+<text x="392" y="136" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">living room</text>
+<line x1="384" y1="120" x2="206.0" y2="130" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="206.0" cy="130" r="3" fill="#3a2f25"/>
+<text x="392" y="186" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">天井</text>
+<text x="392" y="210" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">open courtyard</text>
+<line x1="384" y1="194" x2="220.0" y2="245" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="220.0" cy="245" r="3" fill="#3a2f25"/>
+<text x="392" y="262" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">廊</text>
+<text x="392" y="286" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">corridor room: kitchen, store</text>
+<line x1="384" y1="270" x2="316" y2="270" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="316" cy="270" r="3" fill="#3a2f25"/>
+<text x="392" y="336" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">大门</text>
+<text x="392" y="360" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">front door</text>
+<line x1="384" y1="342" x2="210.0" y2="310" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="210.0" cy="310" r="3" fill="#3a2f25"/>
+<text x="20" y="380" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plan, no scale: front at the bottom; side walls shared</text>
+<text x="20" y="404" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">with the next house (no measured sizes found)</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">木版年画 several blocks, one sheet</text>
+<g transform="translate(9,56)">
+<rect width="110" height="100" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="25" y="42" width="60" height="38" fill="#e6c15a"/>
+</g>
+<text x="64.0" y="188" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">套色版</text>
+<text x="64.0" y="214" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">yellow</text>
+<g transform="translate(157,56)">
+<rect width="110" height="100" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="10,42 55,10 100,42" fill="#d98a8a"/>
+</g>
+<text x="212.0" y="188" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">套色版</text>
+<text x="212.0" y="214" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">pink</text>
+<g transform="translate(305,56)">
+<rect width="110" height="100" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="47" y="56" width="16" height="24" fill="#7fa37a"/>
+<rect x="8" y="80" width="94" height="10" fill="#7fa37a"/>
+</g>
+<text x="360.0" y="188" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">套色版</text>
+<text x="360.0" y="214" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">green</text>
+<g transform="translate(453,56)">
+<rect width="110" height="100" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="10,42 55,10 100,42" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="25" y="42" width="60" height="38" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="47" y="56" width="16" height="24" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="8" y="80" width="94" height="10" fill="none" stroke="#3a2f25" stroke-width="3"/>
+</g>
+<text x="508.0" y="188" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">墨线版</text>
+<text x="508.0" y="214" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">key-line</text>
+<g transform="translate(601,56)">
+<rect width="110" height="100" fill="#fffdf8" stroke="#3a2f25" stroke-width="3"/>
+<rect x="25" y="42" width="60" height="38" fill="#e6c15a"/>
+<polygon points="10,42 55,10 100,42" fill="#d98a8a"/>
+<rect x="47" y="56" width="16" height="24" fill="#7fa37a"/>
+<rect x="8" y="80" width="94" height="10" fill="#7fa37a"/>
+<polygon points="10,42 55,10 100,42" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="25" y="42" width="60" height="38" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="47" y="56" width="16" height="24" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="8" y="80" width="94" height="10" fill="none" stroke="#3a2f25" stroke-width="3"/>
+</g>
+<text x="656.0" y="188" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">年画</text>
+<text x="656.0" y="214" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">one sheet</text>
+<text x="138.0" y="114.0" font-size="26" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">+</text>
+<text x="286.0" y="114.0" font-size="26" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">+</text>
+<text x="434.0" y="114.0" font-size="26" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">+</text>
+<text x="582.0" y="114.0" font-size="26" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">=</text>
+</svg>

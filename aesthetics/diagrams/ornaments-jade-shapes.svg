@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<path fill-rule="evenodd" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" d="M63,95 a62,62 0 1 0 124,0 a62,62 0 1 0 -124,0 M104,95 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0"/>
+<text x="125" y="191" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">璧 bì</text>
+<text x="125" y="217" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">disc</text>
+<path fill-rule="evenodd" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" d="M298,95 a62,62 0 1 0 124,0 a62,62 0 1 0 -124,0 M320,95 a40,40 0 1 0 80,0 a40,40 0 1 0 -80,0"/>
+<text x="360" y="191" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">环 huán</text>
+<text x="360" y="217" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">ring</text>
+<path fill-rule="evenodd" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" d="M533,95 a62,62 0 1 0 124,0 a62,62 0 1 0 -124,0 M555,95 a40,40 0 1 0 80,0 a40,40 0 1 0 -80,0"/>
+<line x1="616.2" y1="73.8" x2="645.9" y2="44.1" stroke="#fffdf8" stroke-width="9"/>
+<line x1="613.0" y1="70.6" x2="642.7" y2="40.9" stroke="#3a2f25" stroke-width="2"/>
+<line x1="619.4" y1="77.0" x2="649.1" y2="47.3" stroke="#3a2f25" stroke-width="2"/>
+<line x1="631.7695526217004" y1="58.23044737829952" x2="673" y2="15" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="631.7695526217004" cy="58.23044737829952" r="2.5" fill="#3a2f25"/>
+<text x="673" y="21" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">slit</text>
+<text x="595" y="191" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">玦 jué</text>
+<text x="595" y="217" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">slit ring</text>
+<path d="M184.0,306.3 A72,72 0 0 1 66.0,306.3 L92.2,287.9 A40,40 0 0 0 157.8,287.9 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="167.3" cy="301.7" r="5" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="82.7" cy="301.7" r="5" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="125" y="391" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">璜 huáng</text>
+<text x="125" y="417" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">half-ring</text>
+<path d="M447.4,341.4 A215,215 0 0 1 272.6,341.4 L282.7,318.6 A190,190 0 0 0 437.3,318.6 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="430.7" cy="334.2" r="4.5" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="289.3" cy="334.2" r="4.5" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="360" y1="337" x2="428" y2="287" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="360" cy="337" r="2.5" fill="#3a2f25"/>
+<text x="428" y="293" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">flatter bar</text>
+<text x="360" y="391" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">珩 héng</text>
+<text x="360" y="417" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">curved bar</text>
+<path fill-rule="evenodd" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round" d="M539,239 h112 v112 h-112 Z M565,295 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0"/>
+<circle cx="595" cy="295" r="44" fill="none" stroke="#3a2f25" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="595" y="391" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">琮 cóng</text>
+<text x="595" y="417" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">tube, top view</text>
+</svg>

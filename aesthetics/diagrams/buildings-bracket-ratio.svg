@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<rect x="75" y="200" width="40" height="240" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="51" y="87.2" width="88" height="112.8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="51" y1="125" x2="139" y2="125" stroke="#3a2f25" stroke-width="1"/>
+<line x1="51" y1="162" x2="139" y2="162" stroke="#3a2f25" stroke-width="1"/>
+<text x="95" y="73.2" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">about 1/2</text>
+<text x="95" y="474" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">唐</text>
+<text x="95" y="500" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Tang</text>
+<rect x="250" y="200" width="40" height="240" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="226" y="99.2" width="88" height="100.8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="226" y1="133" x2="314" y2="133" stroke="#3a2f25" stroke-width="1"/>
+<line x1="226" y1="166" x2="314" y2="166" stroke="#3a2f25" stroke-width="1"/>
+<text x="270" y="85.2" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">1/2 to 1/3</text>
+<text x="270" y="474" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">辽</text>
+<text x="270" y="500" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Liao</text>
+<rect x="425" y="200" width="40" height="240" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="401" y="130.4" width="88" height="69.6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="401" y1="165" x2="489" y2="165" stroke="#3a2f25" stroke-width="1"/>
+<text x="445" y="116.4" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">1/3 to 1/4</text>
+<text x="445" y="474" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">宋金</text>
+<text x="445" y="500" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Song / Jin</text>
+<rect x="600" y="200" width="40" height="240" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="576" y="156.8" width="88" height="43.199999999999996" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="620" y="142.8" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">1/5 to 1/6</text>
+<text x="620" y="474" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">明清</text>
+<text x="620" y="500" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Ming / Qing</text>
+<line x1="20" y1="440" x2="700" y2="440" stroke="#3a2f25" stroke-width="2.5"/>
+<text x="20" y="34" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">斗栱高 ÷ 柱高  bracket height ÷ column height</text>
+<text x="20" y="530" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">same column height in each; Tang row measured, later rows from memory</text>
+</svg>

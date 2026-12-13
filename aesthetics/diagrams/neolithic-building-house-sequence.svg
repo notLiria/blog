@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 790" width="720" height="790">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="14" y="28" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">1  半地穴  semi-pit house</text>
+<polygon points="10,135 330,135 330,210 10,210" fill="#c9b48a" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="80,135 260,135 260,180 80,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="60,135 170,70 280,135" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="95" y="97" width="10" height="83" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="235" y="97" width="10" height="83" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="150,180 190,180 180,170 160,170" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="260,135 300,135 300,150 280,150 280,165 260,165" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="170" y1="85" x2="434" y2="56" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="170" cy="85" r="3" fill="#3a2f25"/>
+<text x="440" y="62" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">茅草屋顶</text>
+<text x="440" y="84" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">thatched roof</text>
+<line x1="244" y1="120" x2="434" y2="111" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="244" cy="120" r="3" fill="#3a2f25"/>
+<text x="440" y="117" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">柱</text>
+<text x="440" y="139" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">post</text>
+<line x1="170" y1="173" x2="434" y2="166" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="170" cy="173" r="3" fill="#3a2f25"/>
+<text x="440" y="172" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">火塘</text>
+<text x="440" y="194" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">hearth</text>
+<line x1="280" y1="157" x2="434" y2="221" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="280" cy="157" r="3" fill="#3a2f25"/>
+<text x="440" y="227" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">台阶</text>
+<text x="440" y="249" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">stepped entry</text>
+<text x="14" y="298" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">2  地面建筑  ground-level house</text>
+<polygon points="10,445 330,445 330,490 10,490" fill="#c9b48a" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="60" y="437" width="220" height="8" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="55,437 65,437 65,375 55,375" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="275,437 285,437 285,375 275,375" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="45,375 170,330 295,375" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="64" y="375" width="6" height="62" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="270" y="375" width="6" height="62" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="70" y1="390" x2="270" y2="390" stroke="#3a2f25" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="70" y1="405" x2="270" y2="405" stroke="#3a2f25" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="70" y1="420" x2="270" y2="420" stroke="#3a2f25" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="170" y1="350" x2="434" y2="339" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="170" cy="350" r="3" fill="#3a2f25"/>
+<text x="440" y="345" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">屋顶</text>
+<text x="440" y="367" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">roof</text>
+<line x1="280" y1="405" x2="434" y2="394" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="280" cy="405" r="3" fill="#3a2f25"/>
+<text x="440" y="400" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">木骨泥墙</text>
+<text x="440" y="422" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">timber, wattle and daub wall</text>
+<line x1="220" y1="441" x2="434" y2="449" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="220" cy="441" r="3" fill="#3a2f25"/>
+<text x="440" y="455" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">白灰面</text>
+<text x="440" y="477" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">lime-plaster floor</text>
+<text x="14" y="548" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">3  干栏  raised pile dwelling (Hemudu)</text>
+<polygon points="10,715 330,715 330,740 10,740" fill="#c9b48a" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="54" y="655" width="12" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="134" y="655" width="12" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="214" y="655" width="12" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="294" y="655" width="12" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="641" width="280" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="629" width="280" height="12" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="30,629 180,580 330,629" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="180" y1="600" x2="434" y2="582" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="180" cy="600" r="3" fill="#3a2f25"/>
+<text x="440" y="588" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">茅草屋顶</text>
+<text x="440" y="610" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">thatch (probably)</text>
+<line x1="320" y1="635" x2="434" y2="634" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="320" cy="635" r="3" fill="#3a2f25"/>
+<text x="440" y="640" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">企口板</text>
+<text x="440" y="662" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">tongue-and-groove floor</text>
+<line x1="250" y1="648" x2="434" y2="686" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="250" cy="648" r="3" fill="#3a2f25"/>
+<text x="440" y="692" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">地栿</text>
+<text x="440" y="714" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">sill timber</text>
+<line x1="220" y1="690" x2="434" y2="738" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="220" cy="690" r="3" fill="#3a2f25"/>
+<text x="440" y="744" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">柱</text>
+<text x="440" y="766" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">post, floor lifted clear</text>
+</svg>

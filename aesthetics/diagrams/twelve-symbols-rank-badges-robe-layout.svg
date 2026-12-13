@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="360" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">龙袍 Qing dragon robe: where the Twelve sit</text>
+<path d="M270,110 L150,125 L150,185 L270,175 L270,500 Q270,520 290,520 L430,520 Q450,520 450,500 L450,175 L570,185 L570,125 L450,110 Q360,150 270,110 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M270,440 L450,440 L450,500 Q450,520 430,520 L290,520 Q270,520 270,500 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M285,500 Q295,470 305,500" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M317,500 Q327,470 337,500" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M349,500 Q359,470 369,500" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M381,500 Q391,470 401,500" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M413,500 Q423,470 433,500" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M335,440 L350,395 L360,415 L372,385 L385,415 L395,440 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="190" cy="155" r="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="530" cy="155" r="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M318,215 L328,205 L338,215 L338,235 L318,235 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M382,208 h14 v8 h-14 z M382,224 h14 v8 h-14 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="300" cy="300" r="5" fill="#3a2f25" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="312" cy="288" r="5" fill="#3a2f25" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="324" cy="300" r="5" fill="#3a2f25" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="410" cy="300" r="7" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="292" y="350" width="12" height="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/><rect x="310" y="350" width="12" height="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="420" cy="358" r="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M290,420 l5,-18 l5,12 l5,-14 l5,20 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="425" cy="415" r="10" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="20" y="80" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start"><tspan font-weight="bold">日</tspan> sun</text>
+<line x1="90" y1="76" x2="184" y2="150" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="20" y="235" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start"><tspan font-weight="bold">黼 黻</tspan> axe, paired 己</text>
+<line x1="208" y1="228" x2="316" y2="226" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="20" y="360" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start"><tspan font-weight="bold">宗彝</tspan> paired cups</text>
+<line x1="180" y1="354" x2="290" y2="359" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="20" y="430" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start"><tspan font-weight="bold">火</tspan> flame</text>
+<line x1="108" y1="424" x2="289" y2="418" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="20" y="290" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">星辰</tspan> stars</text>
+<line x1="118" y1="284" x2="297" y2="296" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="700" y="80" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold">月</tspan> moon</text>
+<line x1="640" y1="76" x2="536" y2="150" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="700" y="170" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold"></tspan> </text>
+<text x="700" y="300" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold">华虫</tspan> pheasant</text>
+<line x1="588" y1="294" x2="418" y2="299" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="700" y="360" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold">藻</tspan> waterweed</text>
+<line x1="590" y1="354" x2="430" y2="358" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="700" y="425" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold">粉米</tspan> grain</text>
+<line x1="618" y1="419" x2="435" y2="415" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="700" y="385" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold"></tspan> </text>
+<text x="700" y="475" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold">山</tspan> mountain</text>
+<line x1="600" y1="469" x2="392" y2="430" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="700" y="512" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end"><tspan font-weight="bold">海水江崖</tspan> sea hem</text>
+<line x1="540" y1="506" x2="440" y2="490" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="360" y="570" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Schematic, front and back drawn together: the layout is read</text>
+<text x="360" y="595" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">from photos 03 and 04, not from the 1759 rules.</text>
+</svg>

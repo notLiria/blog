@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="235" y="30" width="250" height="330" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="245" y="40" width="105.0" height="310" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="370.0" y="40" width="105.0" height="310" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M247,360 H473 V382 Q425,394 382.0,386 Q360.0,406 338.0,386 Q295,394 247,382 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="235" y="360" width="12" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="473" y="360" width="12" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="239" y="100" width="22" height="42" rx="3" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="459" y="100" width="22" height="42" rx="3" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="239" y="250" width="22" height="42" rx="3" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="459" y="250" width="22" height="42" rx="3" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M245,40 h36 v8 h-28 v28 h-8 Z" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M475,40 h-36 v8 h28 v28 h8 Z" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="360.0" cy="200" r="30" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="360.0" cy="200" r="19" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="360.0" cy="200" r="4" fill="#3a2f25"/>
+<path d="M360.0,230 C338.0,244 338.0,284 360.0,296 C382.0,284 382.0,244 360.0,230 Z" fill="#c9a24a" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="360.0" cy="240" r="4" fill="#3a2f25"/>
+<text x="20" y="62" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">包角</text>
+<text x="20" y="86" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">corner plate</text>
+<line x1="150" y1="70" x2="257" y2="52" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="257" cy="52" r="3" fill="#3a2f25"/>
+<text x="20" y="150" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">合页</text>
+<text x="20" y="174" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">hinge plate</text>
+<line x1="150" y1="160" x2="251" y2="120" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="251" cy="120" r="3" fill="#3a2f25"/>
+<text x="515" y="200" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">面叶</text>
+<text x="515" y="224" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">lock plate</text>
+<line x1="510" y1="196" x2="390.0" y2="200" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="390.0" cy="200" r="3" fill="#3a2f25"/>
+<text x="515" y="290" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">吊牌</text>
+<text x="515" y="314" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">hanging tab</text>
+<line x1="510" y1="288" x2="376.0" y2="270" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="376.0" cy="270" r="3" fill="#3a2f25"/>
+<text x="20" y="440" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">Ming 铜活 are plain 白铜 plates; the shapes here are</text>
+<text x="20" y="466" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">the round and clipped forms the sources list</text>
+</svg>

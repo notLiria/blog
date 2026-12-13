@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="360" y="34" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">窑前雕 vs 窑后雕</text>
+<text x="180" y="72" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Before firing (热砖雕)</text>
+<text x="540" y="72" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">After firing (冷砖雕)</text>
+<rect x="40" y="90" width="280" height="76" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="180.0" y="126.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">软泥坯</text>
+<text x="180.0" y="150.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">soft clay blank</text>
+<rect x="40" y="206" width="280" height="76" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="180.0" y="242.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">捏 / 压模 / 雕</text>
+<text x="180.0" y="266.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">model, mould or carve</text>
+<rect x="40" y="322" width="280" height="76" rx="6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="180.0" y="358.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">阴干 7-14 天</text>
+<text x="180.0" y="382.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">air-dry 7-14 days</text>
+<rect x="40" y="438" width="280" height="76" rx="6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="180.0" y="474.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">烧窑 约2天</text>
+<text x="180.0" y="498.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">fire about 2 days</text>
+<rect x="400" y="90" width="280" height="76" rx="6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="540.0" y="126.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">烧成青砖</text>
+<text x="540.0" y="150.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">fired grey brick</text>
+<rect x="400" y="206" width="280" height="76" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="540.0" y="242.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">磨平找正</text>
+<text x="540.0" y="266.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">grind and level</text>
+<rect x="400" y="322" width="280" height="76" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="540.0" y="358.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">渡稿</text>
+<text x="540.0" y="382.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">transfer the design</text>
+<rect x="400" y="438" width="280" height="76" rx="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="540.0" y="474.0" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">斧刨锯凿</text>
+<text x="540.0" y="498.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">axe, plane, saw, chisel</text>
+<line x1="180" y1="166" x2="180" y2="206" stroke="#3a2f25" stroke-width="2"/>
+<path d="M173,195 L180,206 L187,195" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<line x1="180" y1="282" x2="180" y2="322" stroke="#3a2f25" stroke-width="2"/>
+<path d="M173,311 L180,322 L187,311" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<line x1="180" y1="398" x2="180" y2="438" stroke="#3a2f25" stroke-width="2"/>
+<path d="M173,427 L180,438 L187,427" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<line x1="540" y1="166" x2="540" y2="206" stroke="#3a2f25" stroke-width="2"/>
+<path d="M533,195 L540,206 L547,195" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<line x1="540" y1="282" x2="540" y2="322" stroke="#3a2f25" stroke-width="2"/>
+<path d="M533,311 L540,322 L547,311" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<line x1="540" y1="398" x2="540" y2="438" stroke="#3a2f25" stroke-width="2"/>
+<path d="M533,427 L540,438 L547,427" fill="none" stroke="#3a2f25" stroke-width="2"/>
+</svg>

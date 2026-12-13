@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<line x1="150" y1="800" x2="570" y2="800" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M290,800 L290,860 L296,872 L302,860 L302,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M314,800 L314,860 L320,872 L326,860 L326,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M338,800 L338,860 L344,872 L350,860 L350,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M362,800 L362,860 L368,872 L374,860 L374,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M386,800 L386,860 L392,872 L398,860 L398,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M410,800 L410,860 L416,872 L422,860 L422,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M434,800 L434,860 L440,872 L446,860 L446,800" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="300" y="330" width="120" height="470" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="300" y1="475" x2="420" y2="475" stroke="#3a2f25" stroke-width="1"/>
+<path d="M334,434 L334,406 Q345,392 356,406 L356,434 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="341" y1="410" x2="341" y2="434" stroke="#3a2f25" stroke-width="1"/><line x1="349" y1="410" x2="349" y2="434" stroke="#3a2f25" stroke-width="1"/>
+<rect x="358" y="408" width="10" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="300" y1="575" x2="420" y2="575" stroke="#3a2f25" stroke-width="1"/>
+<path d="M334,534 L334,506 Q345,492 356,506 L356,534 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="341" y1="510" x2="341" y2="534" stroke="#3a2f25" stroke-width="1"/><line x1="349" y1="510" x2="349" y2="534" stroke="#3a2f25" stroke-width="1"/>
+<rect x="358" y="508" width="10" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="300" y1="675" x2="420" y2="675" stroke="#3a2f25" stroke-width="1"/>
+<path d="M334,634 L334,606 Q345,592 356,606 L356,634 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="341" y1="610" x2="341" y2="634" stroke="#3a2f25" stroke-width="1"/><line x1="349" y1="610" x2="349" y2="634" stroke="#3a2f25" stroke-width="1"/>
+<rect x="358" y="608" width="10" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="300" y1="775" x2="420" y2="775" stroke="#3a2f25" stroke-width="1"/>
+<path d="M334,734 L334,706 Q345,692 356,706 L356,734 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="341" y1="710" x2="341" y2="734" stroke="#3a2f25" stroke-width="1"/><line x1="349" y1="710" x2="349" y2="734" stroke="#3a2f25" stroke-width="1"/>
+<rect x="358" y="708" width="10" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="394" y="400" width="5" height="28" fill="#3a2f25"/><rect x="389" y="424" width="15" height="4" fill="#3a2f25"/>
+<rect x="394" y="600" width="5" height="28" fill="#3a2f25"/><rect x="389" y="624" width="15" height="4" fill="#3a2f25"/>
+<rect x="338" y="750" width="44" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="349" y1="750" x2="349" y2="800" stroke="#3a2f25" stroke-width="1"/>
+<line x1="360" y1="750" x2="360" y2="800" stroke="#3a2f25" stroke-width="1"/>
+<line x1="371" y1="750" x2="371" y2="800" stroke="#3a2f25" stroke-width="1"/>
+<rect x="284" y="316" width="152" height="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M284,316 L250,316 L250,276 L284,276 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M284,316 L250,316 L262,334 L284,334 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="267" y="288" width="6" height="14" fill="#3a2f25"/>
+<path d="M436,316 L470,316 L470,276 L436,276 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M436,316 L470,316 L458,334 L436,334 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="447" y="288" width="6" height="14" fill="#3a2f25"/>
+<rect x="300" y="196" width="120" height="120" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M308,316 L308,248 Q322,226 336,248 L336,316 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M343,316 L343,248 Q357,226 371,248 L371,316 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M378,316 L378,248 Q392,226 406,248 L406,316 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="290" y="176" width="140" height="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="296" y1="184" x2="296" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="308" y1="184" x2="308" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="320" y1="184" x2="320" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="332" y1="184" x2="332" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="344" y1="184" x2="344" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="356" y1="184" x2="356" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="368" y1="184" x2="368" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="380" y1="184" x2="380" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="392" y1="184" x2="392" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="404" y1="184" x2="404" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="416" y1="184" x2="416" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="428" y1="184" x2="428" y2="196" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="290" y="196" width="140" height="6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="326" y="128" width="68" height="48" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M334,176 L334,150 Q342,138 350,150 L350,176 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M352,176 L352,150 Q360,138 368,150 L368,176 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M370,176 L370,150 Q378,138 386,150 L386,176 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M316,128 L360,92 L404,128 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="360" y1="92" x2="360" y2="62" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="360" cy="60" r="4" fill="#3a2f25"/>
+<text x="250" y="100" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">六角亭</text>
+<text x="250" y="122" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">hexagonal pavilion</text>
+<line x1="254" y1="92" x2="330" y2="112" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="330" cy="112" r="3" fill="#3a2f25"/>
+<text x="250" y="190" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">柱廊 / 栏杆</text>
+<text x="250" y="212" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">loggia and balustrade</text>
+<line x1="254" y1="182" x2="296" y2="190" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="296" cy="190" r="3" fill="#3a2f25"/>
+<text x="230" y="262" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">燕子窝</text>
+<text x="230" y="284" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">corner bay</text>
+<line x1="234" y1="280" x2="286" y2="296" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="286" cy="296" r="3" fill="#3a2f25"/>
+<text x="250" y="470" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">铁窗, 百叶</text>
+<text x="250" y="492" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">iron bars, shutter</text>
+<line x1="254" y1="462" x2="334" y2="440" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="334" cy="440" r="3" fill="#3a2f25"/>
+<text x="250" y="700" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">铁门</text>
+<text x="250" y="722" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">iron door</text>
+<line x1="254" y1="692" x2="338" y2="780" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="338" cy="780" r="3" fill="#3a2f25"/>
+<text x="470" y="210" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">拱廊</text>
+<text x="470" y="232" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">arcade of round arches</text>
+<line x1="466" y1="220" x2="408" y2="250" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="408" cy="250" r="3" fill="#3a2f25"/>
+<text x="480" y="360" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">挑台 / 檐口</text>
+<text x="480" y="382" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">balcony, cornice</text>
+<line x1="476" y1="358" x2="436" y2="330" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="436" cy="330" r="3" fill="#3a2f25"/>
+<text x="470" y="520" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">射击孔</text>
+<text x="470" y="542" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">loophole</text>
+<line x1="466" y1="512" x2="400" y2="412" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="400" cy="412" r="3" fill="#3a2f25"/>
+<text x="470" y="640" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">钢筋混凝土塔身</text>
+<text x="470" y="662" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">concrete shaft, 4-6 storeys</text>
+<line x1="466" y1="650" x2="420" y2="650" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="420" cy="650" r="3" fill="#3a2f25"/>
+<text x="470" y="840" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">木桩基础</text>
+<text x="470" y="862" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">timber-pile foundation</text>
+<line x1="466" y1="850" x2="418" y2="840" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="418" cy="840" r="3" fill="#3a2f25"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<rect x="300" y="110" width="120" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M290,110 L360,64 L430,110" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="90" y="430" width="540" height="16" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="130" y1="446" x2="130" y2="486" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="121" y="224" width="18" height="206" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="590" y1="446" x2="590" y2="486" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="581" y="224" width="18" height="206" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="321" y="136" width="18" height="280" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="381" y="136" width="18" height="280" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="50" y="250" width="289" height="16" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="381" y="250" width="289" height="16" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="22" y1="244" x2="150" y2="186" stroke="#3a2f25" stroke-width="8" stroke-linecap="round"/>
+<line x1="698" y1="244" x2="570" y2="186" stroke="#3a2f25" stroke-width="8" stroke-linecap="round"/>
+<path d="M117,282 L130,266 L143,282 Z" fill="#3a2f25"/>
+<path d="M577,282 L590,266 L603,282 Z" fill="#3a2f25"/>
+<line x1="70" y1="206" x2="70" y2="242" stroke="#3a2f25" stroke-width="3"/>
+<path d="M62,232 L70,242 L78,232 Z" fill="#3a2f25"/>
+<line x1="650" y1="206" x2="650" y2="242" stroke="#3a2f25" stroke-width="3"/>
+<path d="M642,232 L650,242 L658,232 Z" fill="#3a2f25"/>
+<line x1="300" y1="380" x2="300" y2="300" stroke="#3a2f25" stroke-width="3"/>
+<path d="M292,310 L300,300 L308,310 Z" fill="#3a2f25"/>
+<line x1="420" y1="380" x2="420" y2="300" stroke="#3a2f25" stroke-width="3"/>
+<path d="M412,310 L420,300 L428,310 Z" fill="#3a2f25"/>
+<line x1="404" y1="416" x2="404" y2="430" stroke="#3a2f25" stroke-width="2"/>
+<text x="360" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">屋架</text>
+<text x="360" y="52" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">roof frame</text>
+<text x="20" y="90" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">檐</text>
+<text x="20" y="112" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">eave</text>
+<line x1="80" y1="96" x2="62" y2="216" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="62" cy="216" r="3" fill="#3a2f25"/>
+<text x="700" y="92" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">悬柱</text>
+<text x="700" y="114" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">hanging column</text>
+<line x1="560" y1="112" x2="399" y2="170" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="399" cy="170" r="3" fill="#3a2f25"/>
+<text x="150" y="345" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">杠杆枋</text>
+<text x="150" y="367" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lever beam</text>
+<line x1="190" y1="322" x2="200" y2="266" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="200" cy="266" r="3" fill="#3a2f25"/>
+<text x="446" y="340" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">空隙</text>
+<text x="446" y="362" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">gap ~3 cm</text>
+<line x1="446" y1="362" x2="404" y2="424" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="404" cy="424" r="3" fill="#3a2f25"/>
+<text x="700" y="495" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">檐柱 (支点)</text>
+<text x="700" y="517" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">eave column (fulcrum)</text>
+<line x1="640" y1="474" x2="596" y2="418" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="596" cy="418" r="3" fill="#3a2f25"/>
+</svg>

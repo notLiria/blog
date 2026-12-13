@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">三种榫 Three joints of the early beds</text>
+<text x="120" y="80" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">十字扣榫</text>
+<text x="120" y="104" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">cross-lap corner</text>
+<path d="M30,170 h140 v40 h-140 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M130,150 h40 v150 h-40 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M130,170 h40 v40 h-40 Z" fill="#b89c6e" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M130,170 l40,40 M130,190 l20,20 M150,170 l20,20" stroke="#3a2f25" stroke-width="1"/>
+<text x="120" y="340" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">两木各去一半</text>
+<text x="120" y="364" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">each half cut</text>
+<text x="360" y="80" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">开口榫</text>
+<text x="360" y="104" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">open mortise and tenon</text>
+<path d="M320,230 h22 v50 h24 v-50 h22 v120 h-68 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M300,140 h120 v30 h-52 v36 h-24 v-36 h-44 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="360" y1="212" x2="360" y2="252" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="360" y1="252" x2="365.2" y2="241.2" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="360" y1="252" x2="354.8" y2="241.2" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="360" y="400" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">榫头落入开口</text>
+<text x="360" y="424" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">tab drops into the open slot</text>
+<text x="600" y="80" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">透眼榫</text>
+<text x="600" y="104" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">through tenon</text>
+<path d="M560,160 h60 v160 h-60 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M575,225 h30 v30 h-30 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M660,205 h50 v70 h-50 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M545,225 h115 v30 h-115 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="700" y1="290" x2="640" y2="290" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="640" y1="290" x2="650.8" y2="295.2" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="640" y1="290" x2="650.8" y2="284.8" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="600" y="360" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">榫头穿过柱</text>
+<text x="600" y="384" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">tenon runs through</text>
+<text x="600" y="408" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">and pokes out</text>
+</svg>

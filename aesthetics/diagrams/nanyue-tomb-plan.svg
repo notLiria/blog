@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">南越文王墓 plan (schematic)</text>
+<rect x="335" y="380" width="50" height="75" fill="#f3ecdd" stroke="#3a2f25" stroke-width="2"/>
+<rect x="310" y="90" width="100" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="290" y="160" width="140" height="130" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="220" y="175" width="70" height="100" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="430" y="175" width="70" height="100" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="300" y="290" width="120" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="230" y="300" width="70" height="60" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="420" y="300" width="70" height="60" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<text x="20" y="215" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">西侧室</text>
+<text x="20" y="238" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">West side room</text>
+<line x1="190" y1="222" x2="235" y2="225" stroke="#3a2f25" stroke-width="1"/><circle cx="235" cy="225" r="3" fill="#3a2f25"/>
+<text x="20" y="330" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">西耳室</text>
+<text x="20" y="353" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">West side chamber</text>
+<line x1="195" y1="337" x2="245" y2="335" stroke="#3a2f25" stroke-width="1"/><circle cx="245" cy="335" r="3" fill="#3a2f25"/>
+<text x="20" y="130" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">主棺室</text>
+<text x="20" y="153" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Main coffin chamber</text>
+<line x1="200" y1="125" x2="305" y2="195" stroke="#3a2f25" stroke-width="1"/><circle cx="305" cy="195" r="3" fill="#3a2f25"/>
+<text x="520" y="215" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">东侧室</text>
+<text x="520" y="238" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">East side room</text>
+<line x1="510" y1="222" x2="485" y2="225" stroke="#3a2f25" stroke-width="1"/><circle cx="485" cy="225" r="3" fill="#3a2f25"/>
+<text x="520" y="330" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">东耳室</text>
+<text x="520" y="353" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">East side chamber</text>
+<line x1="510" y1="337" x2="475" y2="335" stroke="#3a2f25" stroke-width="1"/><circle cx="475" cy="335" r="3" fill="#3a2f25"/>
+<text x="520" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">后藏室</text>
+<text x="520" y="123" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Back store</text>
+<line x1="515" y1="95" x2="400" y2="125" stroke="#3a2f25" stroke-width="1"/><circle cx="400" cy="125" r="3" fill="#3a2f25"/>
+<text x="520" y="415" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">前室</text>
+<text x="520" y="438" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Front hall</text>
+<line x1="515" y1="415" x2="415" y2="355" stroke="#3a2f25" stroke-width="1"/><circle cx="415" cy="355" r="3" fill="#3a2f25"/>
+<text x="360" y="485" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">南 S: entrance, facing south</text>
+<text x="620" y="40" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">北 N</text>
+<line x1="620" y1="75" x2="620" y2="50" stroke="#3a2f25" stroke-width="2"/><path d="M613,58 L620,46 L627,58 Z" fill="#3a2f25"/>
+</svg>

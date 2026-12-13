@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800">
+<text x="360" y="30" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25" font-weight="bold">四柱戏台 The four-post stage (Jin-Yuan)</text>
+<text x="360" y="62" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">Front view, section / 正面</text>
+<rect x="170" y="370" width="380" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="150" y="190" width="30" height="180" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="540" y="190" width="30" height="180" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="180" y="220" width="360" height="150" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="190" y="210" width="12" height="160" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="520" y="210" width="12" height="160" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="180" y="190" width="360" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="200" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="248" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="296" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="344" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="392" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="440" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="488" y="166" width="30" height="24" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="180" y="158" width="360" height="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M250 158 L290 120 L430 120 L470 158 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M120 158 L250 80 L470 80 L600 158 L560 158 L470 104 L250 104 L160 158 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="470" y1="92" x2="500" y2="56" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="470" cy="92" r="3" fill="#3a2f25"/>
+<text x="500" y="52" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">歇山顶</text>
+<text x="500" y="75" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">hip-and-gable roof</text>
+<line x1="430" y1="138" x2="590" y2="120" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="430" cy="138" r="3" fill="#3a2f25"/>
+<text x="590" y="116" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">藻井</text>
+<text x="590" y="139" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">caisson</text>
+<line x1="455" y1="178" x2="590" y2="188" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="455" cy="178" r="3" fill="#3a2f25"/>
+<text x="590" y="184" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">斗拱</text>
+<text x="590" y="207" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">brackets</text>
+<line x1="520" y1="201" x2="590" y2="244" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="520" cy="201" r="3" fill="#3a2f25"/>
+<text x="590" y="240" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">大额</text>
+<text x="590" y="263" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">architrave</text>
+<line x1="196" y1="300" x2="20" y2="270" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="196" cy="300" r="3" fill="#3a2f25"/>
+<text x="20" y="266" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">角柱</text>
+<text x="20" y="289" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">corner post</text>
+<line x1="450" y1="300" x2="590" y2="320" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="450" cy="300" r="3" fill="#3a2f25"/>
+<text x="590" y="316" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">土墙</text>
+<text x="590" y="339" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">back wall</text>
+<line x1="500" y1="395" x2="590" y2="405" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="500" cy="395" r="3" fill="#3a2f25"/>
+<text x="590" y="401" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">台基</text>
+<text x="590" y="424" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">platform</text>
+<text x="360" y="470" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">Plan / 平面 (about 5 m square)</text>
+<rect x="250" y="520" width="220" height="220" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="236" y="520" width="14" height="220" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="470" y="520" width="14" height="220" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="236" y="506" width="248" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="250" cy="520" r="11" fill="#3a2f25"/>
+<circle cx="470" cy="520" r="11" fill="#3a2f25"/>
+<circle cx="250" cy="740" r="11" fill="#3a2f25"/>
+<circle cx="470" cy="740" r="11" fill="#3a2f25"/>
+<text x="360.0" y="636.0" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">台 floor</text>
+<path d="M360 785 L360 760" stroke="#3a2f25" stroke-width="2"/><path d="M350 770 L360 758 L370 770" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<text x="385" y="782" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">观众 audience</text>
+<line x1="477" y1="630" x2="510" y2="580" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="477" cy="630" r="3" fill="#3a2f25"/>
+<text x="510" y="576" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">三面墙</text>
+<text x="510" y="599" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">three walls</text>
+<line x1="470" y1="740" x2="510" y2="730" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="470" cy="740" r="3" fill="#3a2f25"/>
+<text x="510" y="726" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">柱</text>
+<text x="510" y="749" text-anchor="start" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25">post</text>
+<text x="360" y="800" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="21" fill="#3a2f25" opacity="0"></text>
+</svg>

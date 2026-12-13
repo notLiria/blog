@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="240" y="50" width="240" height="240" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="248" y="58" width="224" height="224" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M246,94 Q242,68 270,70 Q298,68 294,94 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M262,84 a8,8 0 1 1 8,8" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M306,94 Q302,68 330,70 Q358,68 354,94 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M322,84 a8,8 0 1 1 8,8" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M366,94 Q362,68 390,70 Q418,68 414,94 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M382,84 a8,8 0 1 1 8,8" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M426,94 Q422,68 450,70 Q478,68 474,94 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M442,84 a8,8 0 1 1 8,8" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<circle cx="290" cy="138" r="14" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M300.0,222 L300.0,184 Q300.0,158 324.0,158 L332.0,144 L346.0,158 Q370.0,164 400.0,166 Q428.0,162 420.0,192 L420.0,222 L406.0,222 L404.0,198 L340.0,198 L338.0,222 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="283.0" cy="200.0" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="276.8" cy="208.6" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="266.7" cy="205.3" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="266.7" cy="194.7" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="276.8" cy="191.4" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="274" cy="200" r="4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="455.0" cy="146.0" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="448.8" cy="154.6" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="438.7" cy="151.3" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="438.7" cy="140.7" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="448.8" cy="137.4" r="6.5" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="446" cy="146" r="4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M280,256 L296,224 L312,256 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M344,256 L360,224 L376,256 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M408,256 L424,224 L440,256 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M249,278 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M287,278 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M325,278 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M363,278 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M401,278 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M439,278 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M268,266 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M306,266 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M344,266 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M382,266 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M420,266 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M458,266 a15,15 0 0 1 30,0" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="240" y1="312" x2="480" y2="312" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="240" y1="306" x2="240" y2="318" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="480" y1="306" x2="480" y2="318" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="360.0" y="342" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">about 40 cm (Ming)</text>
+<text x="10" y="62" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">云头</text>
+<text x="10" y="85" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">cloud-head band</text>
+<line x1="150" y1="60" x2="276" y2="84" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="276" cy="84" r="3" fill="#3a2f25"/>
+<text x="10" y="150" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">日</text>
+<text x="10" y="173" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">sun, mostly Qing</text>
+<line x1="110" y1="148" x2="276" y2="138" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="276" cy="138" r="3" fill="#3a2f25"/>
+<text x="10" y="235" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">花</text>
+<text x="10" y="258" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">flowers</text>
+<line x1="70" y1="232" x2="270" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="270" cy="200" r="3" fill="#3a2f25"/>
+<text x="490" y="62" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">边框</text>
+<text x="490" y="85" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">border</text>
+<line x1="490" y1="60" x2="476" y2="90" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="476" cy="90" r="3" fill="#3a2f25"/>
+<text x="490" y="150" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">禽 / 兽</text>
+<text x="490" y="173" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">bird or beast</text>
+<line x1="490" y1="150" x2="416.0" y2="188" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="416.0" cy="188" r="3" fill="#3a2f25"/>
+<text x="490" y="245" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">海水江崖</text>
+<text x="490" y="268" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">sea and rocks</text>
+<line x1="490" y1="245" x2="424" y2="250" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="424" cy="250" r="3" fill="#3a2f25"/>
+</svg>

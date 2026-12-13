@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="50" y="90" width="160" height="160" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="130" cy="170" r="49.0" fill="none" stroke="#fffdf8" stroke-width="26"/>
+<circle cx="130" cy="170" r="62" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="130" cy="170" r="36" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="130" cy="170" r="34" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="130" y="280" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">No ties</text>
+<text x="130" y="306" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">centre falls out</text>
+<text x="130" y="332" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">floating island 孤岛</text>
+<rect x="280" y="90" width="160" height="160" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="170" r="49.0" fill="none" stroke="#fffdf8" stroke-width="26"/>
+<circle cx="360" cy="170" r="62" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="360" cy="170" r="36" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="385.5" y1="195.5" x2="403.8" y2="213.8" stroke="#d4c2a0" stroke-width="10"/>
+<line x1="385.5" y1="195.5" x2="403.8" y2="213.8" stroke="#3a2f25" stroke-width="0.01"/>
+<line x1="334.5" y1="195.5" x2="316.2" y2="213.8" stroke="#d4c2a0" stroke-width="10"/>
+<line x1="334.5" y1="195.5" x2="316.2" y2="213.8" stroke="#3a2f25" stroke-width="0.01"/>
+<line x1="334.5" y1="144.5" x2="316.2" y2="126.2" stroke="#d4c2a0" stroke-width="10"/>
+<line x1="334.5" y1="144.5" x2="316.2" y2="126.2" stroke="#3a2f25" stroke-width="0.01"/>
+<line x1="385.5" y1="144.5" x2="403.8" y2="126.2" stroke="#d4c2a0" stroke-width="10"/>
+<line x1="385.5" y1="144.5" x2="403.8" y2="126.2" stroke="#3a2f25" stroke-width="0.01"/>
+<line x1="389.0" y1="191.9" x2="407.4" y2="210.3" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="381.9" y1="199.0" x2="400.3" y2="217.4" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="338.1" y1="199.0" x2="319.7" y2="217.4" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="331.0" y1="191.9" x2="312.6" y2="210.3" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="331.0" y1="148.1" x2="312.6" y2="129.7" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="338.1" y1="141.0" x2="319.7" y2="122.6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="381.9" y1="141.0" x2="400.3" y2="122.6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="389.0" y1="148.1" x2="407.4" y2="129.7" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="360" y="280" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">With bridges</text>
+<text x="360" y="306" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">桥 keeps the centre</text>
+<text x="360" y="332" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">bridge at least 1.5 mm</text>
+<rect x="510" y="90" width="160" height="160" fill="#2f4a78" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="590" cy="170" r="49.0" fill="none" stroke="#f4f1ea" stroke-width="26"/>
+<line x1="615.5" y1="195.5" x2="633.8" y2="213.8" stroke="#2f4a78" stroke-width="10"/>
+<line x1="564.5" y1="195.5" x2="546.2" y2="213.8" stroke="#2f4a78" stroke-width="10"/>
+<line x1="564.5" y1="144.5" x2="546.2" y2="126.2" stroke="#2f4a78" stroke-width="10"/>
+<line x1="615.5" y1="144.5" x2="633.8" y2="126.2" stroke="#2f4a78" stroke-width="10"/>
+<circle cx="590" cy="170" r="34" fill="#2f4a78"/>
+<text x="590" y="280" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Printed cloth</text>
+<text x="590" y="306" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">白 on 蓝: ties show</text>
+<text x="590" y="332" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">as small dark gaps</text>
+<text x="130" y="52" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1 cut sheet</text>
+<text x="360" y="52" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">2 cut sheet</text>
+<text x="590" y="52" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">3 after dyeing</text>
+<text x="360" y="28" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">蓝印花布 花版 stencil logic</text>
+<text x="360" y="376" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">white = cut away, brown = paper</text>
+</svg>

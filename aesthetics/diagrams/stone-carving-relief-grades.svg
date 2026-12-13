@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">四种雕镌 four grades, seen from the side</text>
+<rect x="20" y="80" width="310" height="58" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="352" y="90" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1 素平 sùpíng</text>
+<text x="352" y="116" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plain, polished flat</text>
+<line x1="20" y1="180" x2="330" y2="180" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M20,238 L20,194 L59,194 L59,180 L111,180 L111,194 L149,194 L149,180 L201,180 L201,194 L239,194 L239,180 L291,180 L291,194 L330,194 L330,238 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M71,180 L75,190 L79,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M89,180 L93,190 L97,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M161,180 L165,190 L169,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M179,180 L183,190 L187,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M251,180 L255,190 L259,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M269,180 L273,190 L277,180" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="352" y="190" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">2 减地平钑 jiǎndì píngsà</text>
+<text x="352" y="216" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">ground cut back, line detail</text>
+<line x1="20" y1="280" x2="330" y2="280" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M20,338 L20,306 L57,306 Q57,280 85,280 Q113,280 113,306 L147,306 Q147,280 175,280 Q203,280 203,306 L237,306 Q237,280 265,280 Q293,280 293,306 L330,306 L330,338 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<text x="352" y="290" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">3 压地隐起华 yādì yǐnqǐ huā</text>
+<text x="352" y="316" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">low relief, soft edges</text>
+<line x1="20" y1="380" x2="330" y2="380" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M20,438 L20,426 L77,426 L77,402 L55,402 Q51,376 85,374 Q119,376 115,402 L93,402 L93,426 L167,426 L167,402 L145,402 Q141,376 175,374 Q209,376 205,402 L183,402 L183,426 L257,426 L257,402 L235,402 Q231,376 265,374 Q299,376 295,402 L273,402 L273,426 L330,426 L330,438 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="85" cy="390" r="4" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="175" cy="390" r="4" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="265" cy="390" r="4" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="352" y="390" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">4 剔地起突 tīdì qǐtū</text>
+<text x="352" y="416" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">high relief, undercut, pierced</text>
+<text x="20" y="458" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">dashed line = the original face of the block</text>
+</svg>

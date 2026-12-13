@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<circle cx="220.0" cy="190.0" r="100" fill="none" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="90.0" cy="240.0" r="60.0" fill="none" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="350.0" cy="240.0" r="60.0" fill="none" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 5"/>
+<path d="M90.0,300.0 A60.0,60.0 0 1 1 120.0,188.0 A100,100 0 1 1 320.0,188.0 A60.0,60.0 0 1 1 350.0,300.0 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2.5" stroke-linejoin="round"/>
+<g transform="translate(220,200.0) scale(0.68) translate(-220,-200.0)"><path d="M90.0,300.0 A60.0,60.0 0 1 1 120.0,188.0 A100,100 0 1 1 320.0,188.0 A60.0,60.0 0 1 1 350.0,300.0 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5" stroke-linejoin="round"/></g>
+<circle cx="220.0" cy="190.0" r="3.5" fill="#3a2f25"/>
+<circle cx="90.0" cy="240.0" r="3.5" fill="#3a2f25"/>
+<circle cx="350.0" cy="240.0" r="3.5" fill="#3a2f25"/>
+<text x="450" y="60" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">中瓣 centre lobe, radius r</text>
+<line x1="444" y1="54" x2="290.0" y2="120.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="290.0" cy="120.0" r="3" fill="#3a2f25"/>
+<text x="450" y="150" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">尖 cusp, about 40° open</text>
+<line x1="444" y1="144" x2="319.98097524398855" y2="188.04946436562977" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="319.98097524398855" cy="188.04946436562977" r="3" fill="#3a2f25"/>
+<text x="450" y="262" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">侧瓣 side lobe, 0.6 r</text>
+<line x1="444" y1="256" x2="398.0" y2="276.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="398.0" cy="276.0" r="3" fill="#3a2f25"/>
+<text x="450" y="330" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">底线 base line, 1.1 r below</text>
+<line x1="444" y1="324" x2="260" y2="300.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="260" cy="300.0" r="3" fill="#3a2f25"/>
+<text x="20" y="372" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">里线 inner contour: the same shape at 0.7</text>
+</svg>

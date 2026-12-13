@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<rect x="12" y="230" width="216" height="22" rx="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="12" y="252" width="14" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="214" y="252" width="14" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M20,230 L120,120 L220,230" fill="none" stroke="#3a2f25" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,230 L120,120 L220,230" fill="none" stroke="#d4c2a0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="330" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">人字 Renzi</text>
+<text x="120" y="356" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">straight, early</text>
+<rect x="252" y="230" width="216" height="22" rx="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="252" y="252" width="14" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="454" y="252" width="14" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M260,230 Q360,40 460,230" fill="none" stroke="#3a2f25" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260,230 Q360,40 460,230" fill="none" stroke="#d4c2a0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="330" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">船篷 Chuanpeng</text>
+<text x="360" y="356" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">arched, after mid-Ming</text>
+<rect x="492" y="230" width="216" height="22" rx="10" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="492" y="252" width="14" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="694" y="252" width="14" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M500,230 C510,170 570,190 600,120 C630,190 690,170 700,230" fill="none" stroke="#3a2f25" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,230 C510,170 570,190 600,120 C630,190 690,170 700,230" fill="none" stroke="#d4c2a0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="330" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">鹤颈 Hejing</text>
+<text x="600" y="356" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">S-shaped, rarest</text>
+<text x="360" y="34" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">轩 rafter shapes (the roof over one beam)</text>
+</svg>

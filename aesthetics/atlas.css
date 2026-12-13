@@ -222,3 +222,23 @@ p.eras a:hover{color:var(--zhu);border-color:var(--zhu)}
 .examples .citebox{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--bg,#faf8f4);border-bottom:1px dashed var(--line);padding:16px;text-align:center}
 .examples .citebox .reftag{position:absolute}
 .examples .citelink{font-size:14px;font-weight:600}
+.lb-full{margin-top:8px;color:#e0a08f;font-size:14px;font-weight:600}.lb-full[hidden]{display:none}
+.examples.inl{grid-template-columns:repeat(auto-fill,minmax(220px,300px));margin:6px 0 22px}
+.examples.inl figcaption .where{font-weight:600}
+sup.fn{font-size:.68em;line-height:0;margin-left:1px}
+sup.fn a{text-decoration:none;color:var(--muted,#888)}
+ol.fns{font-size:.86em;color:var(--muted,#888);columns:2 28em;column-gap:2.5em}
+ol.fns li{break-inside:avoid;margin-bottom:.35em}
+ol.fns li:target{color:inherit;background:rgba(200,160,80,.15)}
+.fnabout{font-size:.86em;color:var(--muted,#888);margin-bottom:1em}
+.fn-h{font-size:1em;margin:1.4em 0 .4em}
+.fnsrc{font-size:.84em;color:var(--muted,#888)}
+.fnsrc ul{padding-left:1.2em}
+.fnsrc p{margin:.4em 0}
+figure.diagram{margin:10px 0 24px;max-width:720px}
+figure.diagram img{width:100%;height:auto;background:#fbf8f1;border:1px solid var(--line);border-radius:4px}
+figure.diagram figcaption{font-size:.88em;color:var(--muted,#888);margin-top:6px}
+.pc a{color:var(--muted,#888)}
+.disclaimer{background:#f6f1e7;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.disclaimer .wrap{padding-block:6px}
+footer .disc{margin-top:10px;font-size:12.5px;line-height:1.5}

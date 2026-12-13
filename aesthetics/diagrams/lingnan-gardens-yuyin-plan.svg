@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" width="720" height="760">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">余荫山房 Yuyin Shanfang: schematic plan</text>
+<text x="20" y="54" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">not to scale; north is up, the garden faces south</text>
+<rect x="150" y="90" width="370" height="470" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2.5"/>
+<rect x="165" y="250" width="150" height="150" fill="#cfe0e4" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="506.5,352.6 467.6,391.5 412.4,391.5 373.5,352.6 373.5,297.4 412.4,258.5 467.6,258.5 506.5,297.4" fill="#cfe0e4" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="467.7,336.5 451.5,352.7 428.5,352.7 412.3,336.5 412.3,313.5 428.5,297.3 451.5,297.3 467.7,313.5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="315" y="312" width="53" height="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="315" y1="325" x2="368" y2="325" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="315" y="300" width="53" height="12" fill="#cfe0e4" stroke="none"/>
+<rect x="315" y="338" width="53" height="12" fill="#cfe0e4" stroke="none"/>
+<rect x="185" y="175" width="110" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="190" y="425" width="100" height="36" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="170" y="100" width="90" height="34" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="445" y="120" width="40" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="485" y="170" width="28" height="28" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M390,470 q20,-30 45,-10 q25,-25 50,5 q10,30 -10,45 l-80,0 z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="150" y="600" width="260" height="70" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="215" y="620" width="40" height="30" fill="#cfe0e4" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="150" y="592" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">garden gate side (south)</text>
+<text x="20" y="140" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">深柳堂</text>
+<text x="20" y="162" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">main hall</text>
+<text x="20" y="190" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">(north of pond)</text>
+<line x1="130" y1="150" x2="195" y2="195" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="195" cy="195" r="3" fill="#3a2f25"/>
+<text x="8" y="270" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">莲池</text>
+<text x="8" y="292" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lotus pond</text>
+<line x1="100" y1="295" x2="165" y2="320" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="165" cy="320" r="3" fill="#3a2f25"/>
+<text x="8" y="420" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">临池别馆</text>
+<text x="8" y="442" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">waterside villa</text>
+<line x1="140" y1="460" x2="190" y2="440" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="190" cy="440" r="3" fill="#3a2f25"/>
+<text x="545" y="80" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">卧瓢庐</text>
+<text x="545" y="102" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">north end</text>
+<line x1="540" y1="100" x2="260" y2="117" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="260" cy="117" r="3" fill="#3a2f25"/>
+<text x="545" y="150" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">来薰亭</text>
+<text x="545" y="172" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">half-pavilion</text>
+<line x1="540" y1="155" x2="485" y2="140" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="485" cy="140" r="3" fill="#3a2f25"/>
+<text x="545" y="225" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">孔雀亭</text>
+<text x="545" y="247" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">peacock pavilion</text>
+<line x1="540" y1="235" x2="513" y2="190" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="513" cy="190" r="3" fill="#3a2f25"/>
+<text x="545" y="320" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">玲珑水榭</text>
+<text x="545" y="342" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">octagonal pavilion</text>
+<line x1="540" y1="330" x2="470" y2="325" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="470" cy="325" r="3" fill="#3a2f25"/>
+<text x="545" y="430" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">石山</text>
+<text x="545" y="452" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">rockery</text>
+<line x1="540" y1="450" x2="485" y2="485" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="485" cy="485" r="3" fill="#3a2f25"/>
+<text x="165" y="490" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">浣红跨绿桥</text>
+<text x="165" y="512" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">covered bridge, 20 m</text>
+<line x1="337" y1="470" x2="337" y2="338" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="337" cy="338" r="3" fill="#3a2f25"/>
+<text x="420" y="645" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">瑜园</text>
+<text x="420" y="667" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Yu Garden / 小姐楼</text>
+<text x="420" y="700" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">boat hall + small pool, 1922</text>
+<line x1="415" y1="650" x2="410" y2="640" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="410" cy="640" r="3" fill="#3a2f25"/>
+</svg>

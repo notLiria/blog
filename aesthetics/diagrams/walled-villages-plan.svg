@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="150" y="40" width="400" height="500" rx="14" fill="#cfe0e6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="180" y="70" width="340" height="440" fill="#fffdf8" stroke="#3a2f25" stroke-width="7"/>
+<rect x="162" y="52" width="36" height="36" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="502" y="52" width="36" height="36" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="162" y="492" width="36" height="36" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="502" y="492" width="36" height="36" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="334" y="505" width="32" height="10" fill="#fffdf8"/>
+<rect x="334" y="507" width="32" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="204" y="170" width="64" height="270" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="204" y1="190" x2="268" y2="190" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="212" x2="268" y2="212" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="234" x2="268" y2="234" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="256" x2="268" y2="256" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="278" x2="268" y2="278" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="300" x2="268" y2="300" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="322" x2="268" y2="322" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="344" x2="268" y2="344" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="366" x2="268" y2="366" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="388" x2="268" y2="388" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="410" x2="268" y2="410" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="204" y1="432" x2="268" y2="432" stroke="#3a2f25" stroke-width="0.8"/>
+<rect x="278" y="170" width="64" height="270" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="278" y1="190" x2="342" y2="190" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="212" x2="342" y2="212" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="234" x2="342" y2="234" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="256" x2="342" y2="256" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="278" x2="342" y2="278" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="300" x2="342" y2="300" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="322" x2="342" y2="322" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="344" x2="342" y2="344" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="366" x2="342" y2="366" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="388" x2="342" y2="388" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="410" x2="342" y2="410" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="278" y1="432" x2="342" y2="432" stroke="#3a2f25" stroke-width="0.8"/>
+<rect x="358" y="170" width="64" height="270" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="358" y1="190" x2="422" y2="190" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="212" x2="422" y2="212" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="234" x2="422" y2="234" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="256" x2="422" y2="256" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="278" x2="422" y2="278" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="300" x2="422" y2="300" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="322" x2="422" y2="322" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="344" x2="422" y2="344" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="366" x2="422" y2="366" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="388" x2="422" y2="388" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="410" x2="422" y2="410" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="358" y1="432" x2="422" y2="432" stroke="#3a2f25" stroke-width="0.8"/>
+<rect x="432" y="170" width="64" height="270" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="432" y1="190" x2="496" y2="190" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="212" x2="496" y2="212" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="234" x2="496" y2="234" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="256" x2="496" y2="256" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="278" x2="496" y2="278" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="300" x2="496" y2="300" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="322" x2="496" y2="322" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="344" x2="496" y2="344" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="366" x2="496" y2="366" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="388" x2="496" y2="388" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="410" x2="496" y2="410" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="432" y1="432" x2="496" y2="432" stroke="#3a2f25" stroke-width="0.8"/>
+<rect x="338" y="100" width="24" height="410" fill="#fffdf8"/>
+<line x1="350" y1="108" x2="350" y2="500" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="270" y="100" width="160" height="56" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="338" y="100" width="24" height="56" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="22" y="110" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">祠堂</text>
+<text x="22" y="133" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Ancestral hall</text>
+<line x1="150" y1="116" x2="270" y2="128" stroke="#3a2f25" stroke-width="1.2"/><circle cx="270" cy="128" r="3.5" fill="#3a2f25"/>
+<text x="560" y="64" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">炮楼 / 更楼</text>
+<text x="560" y="87" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Corner tower</text>
+<line x1="556" y1="70" x2="534" y2="76" stroke="#3a2f25" stroke-width="1.2"/><circle cx="534" cy="76" r="3.5" fill="#3a2f25"/>
+<text x="560" y="200" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">围墙</text>
+<text x="560" y="223" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Enclosing wall</text>
+<line x1="556" y1="206" x2="520" y2="206" stroke="#3a2f25" stroke-width="1.2"/><circle cx="520" cy="206" r="3.5" fill="#3a2f25"/>
+<text x="560" y="372" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">排屋</text>
+<text x="560" y="395" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Row houses</text>
+<line x1="556" y1="378" x2="472" y2="330" stroke="#3a2f25" stroke-width="1.2"/><circle cx="472" cy="330" r="3.5" fill="#3a2f25"/>
+<text x="560" y="470" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">护城河</text>
+<text x="560" y="493" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Moat</text>
+<line x1="556" y1="476" x2="540" y2="470" stroke="#3a2f25" stroke-width="1.2"/><circle cx="540" cy="470" r="3.5" fill="#3a2f25"/>
+<text x="22" y="440" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">中轴街</text>
+<text x="22" y="463" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Main street</text>
+<line x1="120" y1="446" x2="350" y2="470" stroke="#3a2f25" stroke-width="1.2"/><circle cx="350" cy="470" r="3.5" fill="#3a2f25"/>
+<text x="22" y="570" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">围门</text>
+<text x="22" y="593" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">One gate</text>
+<line x1="104" y1="572" x2="334" y2="525" stroke="#3a2f25" stroke-width="1.2"/><circle cx="334" cy="525" r="3.5" fill="#3a2f25"/>
+</svg>

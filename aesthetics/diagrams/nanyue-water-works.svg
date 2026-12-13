@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Palace garden water, in order (schematic, not a site plan)</text>
+<ellipse cx="130" cy="150" rx="95" ry="60" fill="#cfe0e4" stroke="#3a2f25" stroke-width="2"/>
+<text x="130" y="148" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">石构水池</text>
+<text x="130" y="171" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Stone pool</text>
+<path d="M225,140 C300,140 300,80 370,80 C440,80 440,180 510,180 C560,180 560,110 600,110" fill="none" stroke="#3a2f25" stroke-width="16" stroke-linecap="round"/>
+<path d="M225,140 C300,140 300,80 370,80 C440,80 440,180 510,180 C560,180 560,110 600,110" fill="none" stroke="#cfe0e4" stroke-width="10" stroke-linecap="round"/>
+<path d="M321,86 Q336,100 321,114" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M446,136 Q461,150 446,164" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<text x="270" y="240" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">曲流石渠</text>
+<text x="270" y="263" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Winding stone channel</text>
+<line x1="370" y1="215" x2="385" y2="120" stroke="#3a2f25" stroke-width="1"/><circle cx="385" cy="120" r="3" fill="#3a2f25"/>
+<path d="M620,70 C680,95 680,155 620,185 C650,150 650,105 620,70 Z" fill="#cfe0e4" stroke="#3a2f25" stroke-width="2"/>
+<text x="540" y="285" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">弯月形水池</text>
+<text x="540" y="308" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Crescent pond</text>
+<line x1="650" y1="260" x2="652" y2="150" stroke="#3a2f25" stroke-width="1"/><circle cx="652" cy="150" r="3" fill="#3a2f25"/>
+<rect x="108" y="212" width="44" height="20" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="120" y1="212" x2="120" y2="232" stroke="#3a2f25" stroke-width="1.5"/><line x1="130" y1="212" x2="130" y2="232" stroke="#3a2f25" stroke-width="1.5"/><line x1="140" y1="212" x2="140" y2="232" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M130,232 L130,330 L330,330" fill="none" stroke="#3a2f25" stroke-width="12"/>
+<path d="M130,232 L130,330 L330,330" fill="none" stroke="#d4c2a0" stroke-width="6" stroke-dasharray="14 6"/>
+<text x="165" y="262" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">水闸</text>
+<text x="165" y="285" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Sluice</text>
+<line x1="200" y1="248" x2="152" y2="226" stroke="#3a2f25" stroke-width="1"/><circle cx="108" cy="225" r="3" fill="#3a2f25"/>
+<text x="200" y="370" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">木质暗槽</text>
+<text x="200" y="393" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Wooden hidden channel</text>
+<line x1="240" y1="352" x2="240" y2="335" stroke="#3a2f25" stroke-width="1"/><circle cx="240" cy="335" r="3" fill="#3a2f25"/>
+<path d="M330,330 C370,310 400,350 440,330 C480,310 510,350 550,330 C590,310 620,350 700,330" fill="none" stroke="#7fa6b4" stroke-width="5"/>
+<text x="480" y="400" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">河</text>
+<text x="480" y="423" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">River</text>
+<line x1="520" y1="378" x2="520" y2="345" stroke="#3a2f25" stroke-width="1"/>
+</svg>

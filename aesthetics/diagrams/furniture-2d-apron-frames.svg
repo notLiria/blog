@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="15" y="80" width="20" height="210" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="185" y="80" width="20" height="210" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="35" y="80" width="150" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="75" y="102" width="70" height="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M35,102 L75,102 Q73,136 35,160 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M185,102 L145,102 Q147,136 185,160 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="100.0" y="40" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">牙头</text>
+<line x1="80.0" y1="48" x2="49" y2="124" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="49" cy="124" r="3" fill="#3a2f25"/>
+<text x="120.0" y="205" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">牙条</text>
+<line x1="120.0" y1="186" x2="110.0" y2="124" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="110.0" cy="124" r="3" fill="#3a2f25"/>
+<rect x="265" y="80" width="20" height="210" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="435" y="80" width="20" height="210" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="285" y="80" width="150" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M285,102 H435 V290 H413 V182 Q413,152 370.0,146 Q360.0,132 350.0,146 Q307,152 307,182 V290 H285 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="360.0" y="40" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">framed on 3 sides</text>
+<rect x="515" y="80" width="20" height="210" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="685" y="80" width="20" height="210" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="535" y="80" width="150" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M535,102 H685 V290 H535 Z M557,264 V182 Q557,152 600.0,146 Q610.0,132 620.0,146 Q663,152 663,182 V264 Z" fill="#e8dcc6" fill-rule="evenodd" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="610.0" y="40" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">framed on 4 sides</text>
+<text x="110.0" y="345" font-size="24" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">牙条 + 牙头</text>
+<text x="110.0" y="375" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">apron + spandrels</text>
+<text x="360.0" y="345" font-size="24" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">券口</text>
+<text x="360.0" y="375" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">arch frame (3 sides)</text>
+<text x="610.0" y="345" font-size="24" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">圈口</text>
+<text x="610.0" y="375" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">ring frame (4 sides)</text>
+<text x="360" y="425" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">front elevation of a table, stool or chair base; legs in the darker tone</text>
+</svg>

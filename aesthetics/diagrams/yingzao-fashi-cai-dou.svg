@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">材分 module: 1 分 = 材 height / 15</text>
+<rect x="80" y="90" width="80" height="120" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="120" y="157.0" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">15 × 10</text>
+<rect x="104" y="210" width="32" height="48" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M72,90 L66,90 L66,258 L72,258" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="56" y="214.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" transform="rotate(-90 56 214.0)">足材 21</text>
+<text x="76" y="244.0" font-size="1" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start"></text>
+<line x1="160" y1="122" x2="200" y2="122" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="122" r="2.5" fill="#3a2f25"/>
+<text x="206" y="129" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">材 cai</text>
+<line x1="136" y1="234" x2="200" y2="234" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="234" r="2.5" fill="#3a2f25"/>
+<text x="206" y="230" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">栔 qi</text>
+<text x="206" y="252" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">6 × 4</text>
+<text x="40" y="298" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">足材 = 材 + 栔 = 15 + 6</text>
+<path d="M342.0,110 L430.0,110 L430.0,174 L510.0,174 L510.0,110 L598.0,110 L598.0,206 L566.0,270 L374.0,270 L342.0,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="342.0" y1="174" x2="598.0" y2="174" stroke="#3a2f25" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="342.0" y1="206" x2="598.0" y2="206" stroke="#3a2f25" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="470" y="260" font-size="1" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start"></text>
+<line x1="470" y1="86" x2="470" y2="170" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="470" cy="170" r="2.5" fill="#3a2f25"/>
+<text x="470" y="78" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">口 slot: 10 wide, 8 deep</text>
+<line x1="604.0" y1="142" x2="618.0" y2="142" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="618.0" cy="142" r="2.5" fill="#3a2f25"/>
+<text x="622.0" y="149" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">耳 ear 8</text>
+<line x1="598.0" y1="190" x2="618.0" y2="196" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="618.0" cy="196" r="2.5" fill="#3a2f25"/>
+<text x="622.0" y="203" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">平 neck 4</text>
+<line x1="584.0" y1="238" x2="618.0" y2="246" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="618.0" cy="246" r="2.5" fill="#3a2f25"/>
+<text x="622.0" y="253" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">欹 slope 8</text>
+<text x="470" y="304" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">栌斗 lúdǒu: 32 wide × 20 high</text>
+<text x="470" y="330" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">foot 24 wide (4 shaved each side)</text>
+<path d="M330.0,110 L324.0,110 L324.0,270 L330.0,270" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="318.0" y="196" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">20 high</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="32" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">插肩榫 inserted-shoulder joint</text>
+<rect x="40" y="90" width="290" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M40,90 L125,90 L80,130 L80,250 L40,250 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="30" y="73" width="310" height="17" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="370" y="70" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">桌面</text>
+<text x="370" y="92" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">table top</text>
+<line x1="362" y1="78" x2="338" y2="81" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="338" cy="81" r="3" fill="#3a2f25"/>
+<text x="370" y="120" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">牙板</text>
+<text x="370" y="142" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">apron</text>
+<line x1="362" y1="130" x2="300" y2="110" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="300" cy="110" r="3" fill="#3a2f25"/>
+<text x="370" y="175" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">斜肩线</text>
+<text x="370" y="197" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">diagonal shoulder line</text>
+<line x1="362" y1="180" x2="102" y2="110" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="102" cy="110" r="3" fill="#3a2f25"/>
+<text x="370" y="225" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">腿</text>
+<text x="370" y="247" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">leg, in the apron's plane</text>
+<line x1="362" y1="230" x2="60" y2="230" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="60" cy="230" r="3" fill="#3a2f25"/>
+<text x="20" y="312" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">夹头榫 bridle joint</text>
+<rect x="75" y="383" width="255" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="40" y="370" width="35" height="197" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M75,423 L120,423 L75,463 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="30" y="353" width="310" height="17" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="370" y="350" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">桌面</text>
+<text x="370" y="372" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">table top</text>
+<line x1="362" y1="358" x2="338" y2="361" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="338" cy="361" r="3" fill="#3a2f25"/>
+<text x="370" y="400" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">牙板</text>
+<text x="370" y="422" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">apron</text>
+<line x1="362" y1="410" x2="300" y2="405" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="300" cy="405" r="3" fill="#3a2f25"/>
+<text x="370" y="455" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">牙头</text>
+<text x="370" y="477" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">spandrel</text>
+<line x1="362" y1="460" x2="100" y2="440" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="100" cy="440" r="3" fill="#3a2f25"/>
+<text x="370" y="505" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">腿</text>
+<text x="370" y="527" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">leg runs up to the top</text>
+<line x1="362" y1="510" x2="58" y2="510" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="58" cy="510" r="3" fill="#3a2f25"/>
+</svg>

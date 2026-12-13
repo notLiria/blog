@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="180" y="36" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">街 street</text>
+<line x1="180" y1="42" x2="180" y2="66" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M174,58 L180,67 L186,58" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="70" y="70" width="28" height="434" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="262" y="70" width="28" height="434" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="98" y="70" width="164" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="98" y="120" width="164" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="98" y="170" width="164" height="44" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="98" y1="170" x2="262" y2="214" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="262" y1="170" x2="98" y2="214" stroke="#3a2f25" stroke-width="0.8"/>
+<rect x="98" y="214" width="34" height="90" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="228" y="214" width="34" height="90" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="132" y="214" width="96" height="90" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="98" y="304" width="164" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="98" y="354" width="164" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="98" y="404" width="164" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="98" y="454" width="164" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="70" y="70" width="220" height="434" fill="none" stroke="#3a2f25" stroke-width="2.5"/>
+<text x="345" y="102" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">门厅</tspan> door hall</text>
+<line x1="292" y1="95" x2="339" y2="95" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="95" r="0" />
+<text x="345" y="152" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">轿厅</tspan> sedan hall</text>
+<line x1="292" y1="145" x2="339" y2="145" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="145" r="0" />
+<text x="345" y="199" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">天井</tspan> small court</text>
+<line x1="292" y1="192" x2="339" y2="192" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="192" r="0" />
+<text x="345" y="253" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">正厅</tspan> main hall (shrine)</text>
+<line x1="292" y1="259" x2="339" y2="259" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="245" cy="259" r="0" />
+<text x="345" y="336" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">头房</tspan> senior bedroom</text>
+<line x1="292" y1="329" x2="339" y2="329" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="329" r="0" />
+<text x="345" y="386" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">二厅</tspan> second hall</text>
+<line x1="292" y1="379" x2="339" y2="379" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="379" r="0" />
+<text x="345" y="436" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">二房</tspan> rear bedroom</text>
+<line x1="292" y1="429" x2="339" y2="429" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="429" r="0" />
+<text x="345" y="486" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">厨房</tspan> kitchen</text>
+<line x1="292" y1="479" x2="339" y2="479" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="200" cy="479" r="0" />
+<text x="345" y="281" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">书房</tspan> studies, guest rooms</text>
+<line x1="245" y1="275" x2="339" y2="275" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="245" cy="275" r="2.5" fill="#3a2f25"/>
+<text x="345" y="538" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25"><tspan font-weight="bold">青云巷</tspan> lane, down each side</text>
+<line x1="84.0" y1="496" x2="84.0" y2="534" stroke="#3a2f25" stroke-width="1"/>
+<line x1="84.0" y1="534" x2="339" y2="534" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="84.0" cy="496" r="2.5" fill="#3a2f25"/>
+<line x1="40" y1="70" x2="40" y2="504" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="34" y1="70" x2="46" y2="70" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="34" y1="504" x2="46" y2="504" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="30" y="287" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" transform="rotate(-90 30 287)">depth over 25 m</text>
+<text x="20" y="586" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Schematic, not to scale; some houses reach 30 to 40 m.</text>
+</svg>

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<circle cx="250" cy="260" r="225" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="250" cy="260" r="190" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="450.0" cy="260.0" r="1.8" fill="#3a2f25"/>
+<circle cx="448.4" cy="285.1" r="1.8" fill="#3a2f25"/>
+<circle cx="443.7" cy="309.7" r="1.8" fill="#3a2f25"/>
+<circle cx="436.0" cy="333.6" r="1.8" fill="#3a2f25"/>
+<circle cx="425.3" cy="356.4" r="1.8" fill="#3a2f25"/>
+<circle cx="411.8" cy="377.6" r="1.8" fill="#3a2f25"/>
+<circle cx="395.8" cy="396.9" r="1.8" fill="#3a2f25"/>
+<circle cx="377.5" cy="414.1" r="1.8" fill="#3a2f25"/>
+<circle cx="357.2" cy="428.9" r="1.8" fill="#3a2f25"/>
+<circle cx="335.2" cy="441.0" r="1.8" fill="#3a2f25"/>
+<circle cx="311.8" cy="450.2" r="1.8" fill="#3a2f25"/>
+<circle cx="287.5" cy="456.5" r="1.8" fill="#3a2f25"/>
+<circle cx="262.6" cy="459.6" r="1.8" fill="#3a2f25"/>
+<circle cx="237.4" cy="459.6" r="1.8" fill="#3a2f25"/>
+<circle cx="212.5" cy="456.5" r="1.8" fill="#3a2f25"/>
+<circle cx="188.2" cy="450.2" r="1.8" fill="#3a2f25"/>
+<circle cx="164.8" cy="441.0" r="1.8" fill="#3a2f25"/>
+<circle cx="142.8" cy="428.9" r="1.8" fill="#3a2f25"/>
+<circle cx="122.5" cy="414.1" r="1.8" fill="#3a2f25"/>
+<circle cx="104.2" cy="396.9" r="1.8" fill="#3a2f25"/>
+<circle cx="88.2" cy="377.6" r="1.8" fill="#3a2f25"/>
+<circle cx="74.7" cy="356.4" r="1.8" fill="#3a2f25"/>
+<circle cx="64.0" cy="333.6" r="1.8" fill="#3a2f25"/>
+<circle cx="56.3" cy="309.7" r="1.8" fill="#3a2f25"/>
+<circle cx="51.6" cy="285.1" r="1.8" fill="#3a2f25"/>
+<circle cx="50.0" cy="260.0" r="1.8" fill="#3a2f25"/>
+<circle cx="51.6" cy="234.9" r="1.8" fill="#3a2f25"/>
+<circle cx="56.3" cy="210.3" r="1.8" fill="#3a2f25"/>
+<circle cx="64.0" cy="186.4" r="1.8" fill="#3a2f25"/>
+<circle cx="74.7" cy="163.6" r="1.8" fill="#3a2f25"/>
+<circle cx="88.2" cy="142.4" r="1.8" fill="#3a2f25"/>
+<circle cx="104.2" cy="123.1" r="1.8" fill="#3a2f25"/>
+<circle cx="122.5" cy="105.9" r="1.8" fill="#3a2f25"/>
+<circle cx="142.8" cy="91.1" r="1.8" fill="#3a2f25"/>
+<circle cx="164.8" cy="79.0" r="1.8" fill="#3a2f25"/>
+<circle cx="188.2" cy="69.8" r="1.8" fill="#3a2f25"/>
+<circle cx="212.5" cy="63.5" r="1.8" fill="#3a2f25"/>
+<circle cx="237.4" cy="60.4" r="1.8" fill="#3a2f25"/>
+<circle cx="262.6" cy="60.4" r="1.8" fill="#3a2f25"/>
+<circle cx="287.5" cy="63.5" r="1.8" fill="#3a2f25"/>
+<circle cx="311.8" cy="69.8" r="1.8" fill="#3a2f25"/>
+<circle cx="335.2" cy="79.0" r="1.8" fill="#3a2f25"/>
+<circle cx="357.2" cy="91.1" r="1.8" fill="#3a2f25"/>
+<circle cx="377.5" cy="105.9" r="1.8" fill="#3a2f25"/>
+<circle cx="395.8" cy="123.1" r="1.8" fill="#3a2f25"/>
+<circle cx="411.8" cy="142.4" r="1.8" fill="#3a2f25"/>
+<circle cx="425.3" cy="163.6" r="1.8" fill="#3a2f25"/>
+<circle cx="436.0" cy="186.4" r="1.8" fill="#3a2f25"/>
+<circle cx="443.7" cy="210.3" r="1.8" fill="#3a2f25"/>
+<circle cx="448.4" cy="234.9" r="1.8" fill="#3a2f25"/>
+<circle cx="460.0" cy="260.0" r="1.8" fill="#3a2f25"/>
+<circle cx="458.5" cy="285.3" r="1.8" fill="#3a2f25"/>
+<circle cx="453.9" cy="310.3" r="1.8" fill="#3a2f25"/>
+<circle cx="446.4" cy="334.5" r="1.8" fill="#3a2f25"/>
+<circle cx="435.9" cy="357.6" r="1.8" fill="#3a2f25"/>
+<circle cx="422.8" cy="379.3" r="1.8" fill="#3a2f25"/>
+<circle cx="407.2" cy="399.3" r="1.8" fill="#3a2f25"/>
+<circle cx="389.3" cy="417.2" r="1.8" fill="#3a2f25"/>
+<circle cx="369.3" cy="432.8" r="1.8" fill="#3a2f25"/>
+<circle cx="347.6" cy="445.9" r="1.8" fill="#3a2f25"/>
+<circle cx="324.5" cy="456.4" r="1.8" fill="#3a2f25"/>
+<circle cx="300.3" cy="463.9" r="1.8" fill="#3a2f25"/>
+<circle cx="275.3" cy="468.5" r="1.8" fill="#3a2f25"/>
+<circle cx="250.0" cy="470.0" r="1.8" fill="#3a2f25"/>
+<circle cx="224.7" cy="468.5" r="1.8" fill="#3a2f25"/>
+<circle cx="199.7" cy="463.9" r="1.8" fill="#3a2f25"/>
+<circle cx="175.5" cy="456.4" r="1.8" fill="#3a2f25"/>
+<circle cx="152.4" cy="445.9" r="1.8" fill="#3a2f25"/>
+<circle cx="130.7" cy="432.8" r="1.8" fill="#3a2f25"/>
+<circle cx="110.7" cy="417.2" r="1.8" fill="#3a2f25"/>
+<circle cx="92.8" cy="399.3" r="1.8" fill="#3a2f25"/>
+<circle cx="77.2" cy="379.3" r="1.8" fill="#3a2f25"/>
+<circle cx="64.1" cy="357.6" r="1.8" fill="#3a2f25"/>
+<circle cx="53.6" cy="334.5" r="1.8" fill="#3a2f25"/>
+<circle cx="46.1" cy="310.3" r="1.8" fill="#3a2f25"/>
+<circle cx="41.5" cy="285.3" r="1.8" fill="#3a2f25"/>
+<circle cx="40.0" cy="260.0" r="1.8" fill="#3a2f25"/>
+<circle cx="41.5" cy="234.7" r="1.8" fill="#3a2f25"/>
+<circle cx="46.1" cy="209.7" r="1.8" fill="#3a2f25"/>
+<circle cx="53.6" cy="185.5" r="1.8" fill="#3a2f25"/>
+<circle cx="64.1" cy="162.4" r="1.8" fill="#3a2f25"/>
+<circle cx="77.2" cy="140.7" r="1.8" fill="#3a2f25"/>
+<circle cx="92.8" cy="120.7" r="1.8" fill="#3a2f25"/>
+<circle cx="110.7" cy="102.8" r="1.8" fill="#3a2f25"/>
+<circle cx="130.7" cy="87.2" r="1.8" fill="#3a2f25"/>
+<circle cx="152.4" cy="74.1" r="1.8" fill="#3a2f25"/>
+<circle cx="175.5" cy="63.6" r="1.8" fill="#3a2f25"/>
+<circle cx="199.7" cy="56.1" r="1.8" fill="#3a2f25"/>
+<circle cx="224.7" cy="51.5" r="1.8" fill="#3a2f25"/>
+<circle cx="250.0" cy="50.0" r="1.8" fill="#3a2f25"/>
+<circle cx="275.3" cy="51.5" r="1.8" fill="#3a2f25"/>
+<circle cx="300.3" cy="56.1" r="1.8" fill="#3a2f25"/>
+<circle cx="324.5" cy="63.6" r="1.8" fill="#3a2f25"/>
+<circle cx="347.6" cy="74.1" r="1.8" fill="#3a2f25"/>
+<circle cx="369.3" cy="87.2" r="1.8" fill="#3a2f25"/>
+<circle cx="389.3" cy="102.8" r="1.8" fill="#3a2f25"/>
+<circle cx="407.2" cy="120.7" r="1.8" fill="#3a2f25"/>
+<circle cx="422.8" cy="140.7" r="1.8" fill="#3a2f25"/>
+<circle cx="435.9" cy="162.4" r="1.8" fill="#3a2f25"/>
+<circle cx="446.4" cy="185.5" r="1.8" fill="#3a2f25"/>
+<circle cx="453.9" cy="209.7" r="1.8" fill="#3a2f25"/>
+<circle cx="458.5" cy="234.7" r="1.8" fill="#3a2f25"/>
+<circle cx="400.0" cy="260.0" r="1.8" fill="#3a2f25"/>
+<circle cx="397.8" cy="285.4" r="1.8" fill="#3a2f25"/>
+<circle cx="391.4" cy="310.0" r="1.8" fill="#3a2f25"/>
+<circle cx="381.0" cy="333.2" r="1.8" fill="#3a2f25"/>
+<circle cx="366.7" cy="354.2" r="1.8" fill="#3a2f25"/>
+<circle cx="349.1" cy="372.6" r="1.8" fill="#3a2f25"/>
+<circle cx="328.6" cy="387.7" r="1.8" fill="#3a2f25"/>
+<circle cx="305.9" cy="399.2" r="1.8" fill="#3a2f25"/>
+<circle cx="281.6" cy="406.6" r="1.8" fill="#3a2f25"/>
+<circle cx="256.4" cy="409.9" r="1.8" fill="#3a2f25"/>
+<circle cx="230.9" cy="408.8" r="1.8" fill="#3a2f25"/>
+<circle cx="206.1" cy="403.4" r="1.8" fill="#3a2f25"/>
+<circle cx="182.5" cy="393.9" r="1.8" fill="#3a2f25"/>
+<circle cx="160.8" cy="380.6" r="1.8" fill="#3a2f25"/>
+<circle cx="141.7" cy="363.8" r="1.8" fill="#3a2f25"/>
+<circle cx="125.7" cy="344.0" r="1.8" fill="#3a2f25"/>
+<circle cx="113.3" cy="321.8" r="1.8" fill="#3a2f25"/>
+<circle cx="104.8" cy="297.8" r="1.8" fill="#3a2f25"/>
+<circle cx="100.5" cy="272.7" r="1.8" fill="#3a2f25"/>
+<circle cx="100.5" cy="247.3" r="1.8" fill="#3a2f25"/>
+<circle cx="104.8" cy="222.2" r="1.8" fill="#3a2f25"/>
+<circle cx="113.3" cy="198.2" r="1.8" fill="#3a2f25"/>
+<circle cx="125.7" cy="176.0" r="1.8" fill="#3a2f25"/>
+<circle cx="141.7" cy="156.2" r="1.8" fill="#3a2f25"/>
+<circle cx="160.8" cy="139.4" r="1.8" fill="#3a2f25"/>
+<circle cx="182.5" cy="126.1" r="1.8" fill="#3a2f25"/>
+<circle cx="206.1" cy="116.6" r="1.8" fill="#3a2f25"/>
+<circle cx="230.9" cy="111.2" r="1.8" fill="#3a2f25"/>
+<circle cx="256.4" cy="110.1" r="1.8" fill="#3a2f25"/>
+<circle cx="281.6" cy="113.4" r="1.8" fill="#3a2f25"/>
+<circle cx="305.9" cy="120.8" r="1.8" fill="#3a2f25"/>
+<circle cx="328.6" cy="132.3" r="1.8" fill="#3a2f25"/>
+<circle cx="349.1" cy="147.4" r="1.8" fill="#3a2f25"/>
+<circle cx="366.7" cy="165.8" r="1.8" fill="#3a2f25"/>
+<circle cx="381.0" cy="186.8" r="1.8" fill="#3a2f25"/>
+<circle cx="391.4" cy="210.0" r="1.8" fill="#3a2f25"/>
+<circle cx="397.8" cy="234.6" r="1.8" fill="#3a2f25"/>
+<ellipse cx="388.6" cy="317.4" rx="36" ry="26" transform="rotate(112.5 388.6 317.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="307.4" cy="398.6" rx="36" ry="26" transform="rotate(157.5 307.4 398.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="192.6" cy="398.6" rx="36" ry="26" transform="rotate(202.5 192.6 398.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="111.4" cy="317.4" rx="36" ry="26" transform="rotate(247.5 111.4 317.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="111.4" cy="202.6" rx="36" ry="26" transform="rotate(292.5 111.4 202.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="192.6" cy="121.4" rx="36" ry="26" transform="rotate(337.5 192.6 121.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="307.4" cy="121.4" rx="36" ry="26" transform="rotate(382.5 307.4 121.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="388.6" cy="202.6" rx="36" ry="26" transform="rotate(427.5 388.6 202.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="250" cy="260" r="85" fill="#fffdf8" stroke="#3a2f25" stroke-width="2.5"/>
+<circle cx="250" cy="260" r="60" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M220,275 Q250,225 280,275 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="500" y="70" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">织金边 border</text>
+<text x="500" y="92" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">gold brocade ground</text>
+<line x1="498" y1="85" x2="410" y2="95" stroke="#3a2f25" stroke-width="1.2"/><circle cx="410" cy="95" r="3.5" fill="#3a2f25"/>
+<text x="500" y="190" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">开光 panels</text>
+<text x="500" y="212" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">ring of small pictures</text>
+<line x1="498" y1="205" x2="388.581929876693" y2="206.59748514523645" stroke="#3a2f25" stroke-width="1.2"/><circle cx="388.581929876693" cy="206.59748514523645" r="3.5" fill="#3a2f25"/>
+<text x="500" y="330" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">主画面 centre</text>
+<text x="500" y="352" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">scene, arms or figures</text>
+<line x1="498" y1="345" x2="310" y2="268" stroke="#3a2f25" stroke-width="1.2"/><circle cx="310" cy="268" r="3.5" fill="#3a2f25"/>
+<text x="480" y="440" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">满地开光 layout</text>
+<text x="480" y="462" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">斗方 in the factories</text>
+</svg>

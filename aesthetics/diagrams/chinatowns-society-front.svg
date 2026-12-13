@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="40" y="60" width="250" height="400" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="34" y="56" width="262" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="105" y="66" width="120" height="30" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="165" y="89" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">會館</text>
+<rect x="40" y="106" width="250" height="94" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="95" y="118" width="150" height="76" fill="#a58f6a" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="150" y="150" width="40" height="44" fill="#b5483a" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="85" y1="168" x2="255" y2="168" stroke="#3a2f25" stroke-width="2"/>
+<line x1="90" y1="168" x2="90" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="107" y1="168" x2="107" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="124" y1="168" x2="124" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="141" y1="168" x2="141" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="158" y1="168" x2="158" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="175" y1="168" x2="175" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="192" y1="168" x2="192" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="209" y1="168" x2="209" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="226" y1="168" x2="226" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="243" y1="168" x2="243" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="40" y="200" width="250" height="100" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="80" y="214" width="180" height="86" fill="#a58f6a" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="70" y1="270" x2="270" y2="270" stroke="#3a2f25" stroke-width="2"/>
+<line x1="75" y1="270" x2="75" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="92" y1="270" x2="92" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="109" y1="270" x2="109" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="126" y1="270" x2="126" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="143" y1="270" x2="143" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="160" y1="270" x2="160" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="177" y1="270" x2="177" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="194" y1="270" x2="194" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="211" y1="270" x2="211" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="228" y1="270" x2="228" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="245" y1="270" x2="245" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="262" y1="270" x2="262" y2="300" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="110" y="224" width="24" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="160" y="224" width="24" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="210" y="224" width="24" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="40" y="300" width="250" height="36" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="60" y="310" width="30" height="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="110" y="310" width="30" height="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="160" y="310" width="30" height="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="210" y="310" width="30" height="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="260" y="310" width="30" height="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="40" y="336" width="250" height="124" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="55" y="350" width="160" height="100" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="135" y1="350" x2="135" y2="450" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="232" y="352" width="42" height="108" fill="#a58f6a" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="253" y1="352" x2="253" y2="460" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="0" y1="460" x2="720" y2="460" stroke="#3a2f25" stroke-width="2"/>
+<text x="330" y="76" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">铭文女儿墙</text>
+<text x="330" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">inscribed parapet</text>
+<line x1="322" y1="84" x2="226" y2="82" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="226" cy="82" r="3" fill="#3a2f25"/>
+<text x="330" y="146" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">顶层神庙</text>
+<text x="330" y="170" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">top-floor temple</text>
+<line x1="322" y1="154" x2="246" y2="150" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="246" cy="150" r="3" fill="#3a2f25"/>
+<text x="330" y="236" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">凹阳台</text>
+<text x="330" y="260" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">recessed balcony (hall)</text>
+<line x1="322" y1="244" x2="262" y2="250" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="262" cy="250" r="3" fill="#3a2f25"/>
+<text x="330" y="306" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">夹层</text>
+<text x="330" y="330" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">cheater storey</text>
+<line x1="322" y1="320" x2="292" y2="318" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="292" cy="318" r="3" fill="#3a2f25"/>
+<text x="330" y="366" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">铺面</text>
+<text x="330" y="390" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">shop</text>
+<line x1="322" y1="374" x2="216" y2="392" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="216" cy="392" r="3" fill="#3a2f25"/>
+<text x="330" y="420" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">楼梯门</text>
+<text x="330" y="444" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">separate stair door</text>
+<line x1="322" y1="428" x2="276" y2="432" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="432" r="3" fill="#3a2f25"/>
+<text x="20" y="500" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Front of a Siyi society building: shop, hall, shrine, going up.</text>
+<text x="20" y="526" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">A drawn composite, not one real building.</text>
+</svg>

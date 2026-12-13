@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<path d="M50,208 L200,120 L520,120 L670,208 Q630,266 540,270 L180,270 Q90,266 50,208 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="200" y1="150" x2="520" y2="150" stroke="#3a2f25" stroke-width="1" opacity="0.5"/>
+<rect x="200" y="110" width="320" height="12" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M200,110 q-14,-6 -10,-26 q16,6 10,26 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M520,110 q14,-6 10,-26 q-16,6 -10,26 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M50,250 Q90,266 180,270 L540,270 Q630,266 670,250" fill="none" stroke="#3a2f25" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path d="M50,250 L50,208" stroke="none"/>
+<rect x="120" y="276" width="480" height="110" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="114" y="276" width="12" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="210" y="276" width="12" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="306" y="276" width="12" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="402" y="276" width="12" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="498" y="276" width="12" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="594" y="276" width="12" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="90" y1="386" x2="630" y2="386" stroke="#3a2f25" stroke-width="2.5"/>
+<line x1="38" y1="208" x2="38" y2="270" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="30" y1="208" x2="46" y2="208" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="30" y1="270" x2="46" y2="270" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M540,400 L540,410 L670,410 L670,400" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="605" y="438" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">末间</text>
+<text x="605" y="462" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">end bay: the lift</text>
+<path d="M180,400 L180,410 L540,410 L540,400" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="360" y="438" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">平直</text>
+<text x="360" y="462" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">straight run</text>
+<text x="360" y="62" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">正脊</text>
+<text x="360" y="86" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">ridge</text>
+<line x1="360" y1="90" x2="360" y2="111" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="360" cy="111" r="3.5" fill="#3a2f25"/>
+<text x="8" y="305" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">起翘</text>
+<text x="8" y="329" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lift</text>
+<text x="8" y="130" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">江南</text>
+<text x="8" y="154" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Jiangnan: sharp</text>
+<line x1="40" y1="158" x2="54" y2="212" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="54" cy="212" r="3.5" fill="#3a2f25"/>
+<text x="712" y="305" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end" font-weight="bold">北方官式</text>
+<text x="712" y="329" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">north: flat</text>
+<line x1="690" y1="298" x2="650" y2="258" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="650" cy="258" r="3.5" fill="#3a2f25"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">五铺作, two 跳: side section (schematic)</text>
+<line x1="215" y1="20.0" x2="215" y2="430.0" stroke="#3a2f25" stroke-width="1" stroke-dasharray="8 4 2 4"/>
+<rect x="154.2" y="404" width="121.6" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M169.4,400.0 L260.6,400.0 L275.8,369.6 L275.8,324.0 L154.2,324.0 L154.2,369.6 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="196.0" y="297.4" width="155.8" height="57.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="184.6" y="259.4" width="60.8" height="38.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="294.8" y="259.4" width="68.4" height="38.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="196.0" y="217.6" width="269.8" height="57.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="196.0" y="202.4" width="38.0" height="57.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="412.6" y="179.6" width="60.8" height="38.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="215.0" y="115.0" width="323.0" height="79.8" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="424.0" y="137.8" width="38.0" height="57.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="412.6" y="80.8" width="60.8" height="57.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="552" y="103.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">橑檐方 eave rail</text>
+<line x1="546" y1="97.0" x2="473.4" y2="96.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="473.4" cy="96.0" r="3" fill="#3a2f25"/>
+<text x="552" y="133.40000000000003" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">耍头 top arm</text>
+<line x1="546" y1="127.40000000000003" x2="538.0" y2="126.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="538.0" cy="126.4" r="3" fill="#3a2f25"/>
+<text x="552" y="171.4" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">令拱 outer arm</text>
+<line x1="546" y1="165.4" x2="462.0" y2="164.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="462.0" cy="164.4" r="3" fill="#3a2f25"/>
+<text x="552" y="205.60000000000002" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">散斗 end block</text>
+<line x1="546" y1="199.60000000000002" x2="473.4" y2="198.6" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="473.4" cy="198.6" r="3" fill="#3a2f25"/>
+<text x="552" y="247.4" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">华拱 arm, 2nd 跳</text>
+<line x1="546" y1="241.4" x2="465.8" y2="240.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="465.8" cy="240.4" r="3" fill="#3a2f25"/>
+<text x="552" y="285.4" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">交互斗 seat block</text>
+<line x1="546" y1="279.4" x2="363.2" y2="278.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="363.2" cy="278.4" r="3" fill="#3a2f25"/>
+<text x="552" y="331.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">华拱 arm, 1st 跳</text>
+<line x1="546" y1="325.0" x2="351.8" y2="324.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="351.8" cy="324.0" r="3" fill="#3a2f25"/>
+<text x="20" y="236.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">柱头方</text>
+<text x="20" y="258.0" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">rail, end-on</text>
+<line x1="118" y1="230.0" x2="196.0" y2="229.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="196.0" cy="229.0" r="3" fill="#3a2f25"/>
+<text x="20" y="308.4" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">齐心斗</text>
+<text x="20" y="330.4" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">centre block</text>
+<line x1="118" y1="302.4" x2="184.6" y2="278.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="184.6" cy="278.4" r="3" fill="#3a2f25"/>
+<text x="20" y="382.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">栌斗</text>
+<text x="20" y="404.0" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">base block</text>
+<line x1="118" y1="376.0" x2="154.2" y2="362.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="154.2" cy="362.0" r="3" fill="#3a2f25"/>
+<text x="330" y="422" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">column head 柱头</text>
+<text x="20" y="462" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">units 分°; tiers 21 apart; each 跳 30</text>
+</svg>

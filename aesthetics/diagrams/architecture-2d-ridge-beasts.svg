@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 630" width="720" height="630">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">Roof end, schematic side view</text>
+<path d="M40,150 L330,150 L560,230 Q640,250 680,205" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M40,150 L330,150 L560,230 L560,270 L40,270 Z" fill="#e8dcc6" stroke="none"/>
+<path d="M40,150 L330,150 L560,230 Q640,250 680,205" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<rect x="40" y="136" width="290" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M330,136 L334,96 Q350,82 346,108 Q362,96 356,124 L352,150 L330,150 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M376,150 L380,122 Q394,112 398,126 L402,166 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="410" cy="167" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="424" cy="172" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="438" cy="177" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="452" cy="181" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="466" cy="186" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="480" cy="191" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="494" cy="196" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="508" cy="201" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="522" cy="206" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<ellipse cx="536" cy="211" rx="5" ry="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="40" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">正脊 main ridge</text>
+<line x1="120" y1="108" x2="120" y2="140" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="120" cy="140" r="3" fill="#3a2f25"/>
+<text x="210" y="70" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">吻兽</text>
+<text x="210" y="94" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">end beast</text>
+<line x1="280" y1="90" x2="340" y2="104" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="340" cy="104" r="3" fill="#3a2f25"/>
+<text x="400" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">垂兽</text>
+<text x="400" y="124" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">hip beast</text>
+<line x1="430" y1="130" x2="392" y2="138" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="392" cy="138" r="3" fill="#3a2f25"/>
+<text x="500" y="175" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">仙人走兽 row</text>
+<line x1="540" y1="184" x2="520" y2="212" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="520" cy="212" r="3" fill="#3a2f25"/>
+<text x="60" y="215" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">垂脊 / 戗脊: hip and corner ridges carry</text>
+<text x="60" y="239" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">垂兽 and 戗兽, then the row</text>
+<text x="20" y="330" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">The row straightened, front beast first (rider = 仙人)</text>
+<circle cx="70" cy="395" r="18" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="70" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">·</text>
+<text x="70" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">仙</text>
+<text x="70" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">人</text>
+<circle cx="128" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="128" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">1</text>
+<text x="128" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">龙</text>
+<circle cx="186" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="186" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">2</text>
+<text x="186" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">凤</text>
+<circle cx="244" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="244" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">3</text>
+<text x="244" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">狮</text>
+<text x="244" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">子</text>
+<circle cx="302" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="302" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">4</text>
+<text x="302" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">天</text>
+<text x="302" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">马</text>
+<circle cx="360" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="360" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">5</text>
+<text x="360" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">海</text>
+<text x="360" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">马</text>
+<circle cx="418" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="418" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">6</text>
+<text x="418" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">狻</text>
+<text x="418" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">猊</text>
+<circle cx="476" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="476" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">7</text>
+<text x="476" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">押</text>
+<text x="476" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">鱼</text>
+<circle cx="534" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="534" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">8</text>
+<text x="534" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">獬</text>
+<text x="534" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">豸</text>
+<circle cx="592" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="592" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">9</text>
+<text x="592" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">斗</text>
+<text x="592" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">牛</text>
+<circle cx="650" cy="395" r="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="650" y="401" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">10</text>
+<text x="650" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">行</text>
+<text x="650" y="464" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">什</text>
+<line x1="70" y1="395" x2="650" y2="395" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 4" opacity="0.0"/>
+<line x1="106" y1="520" x2="672" y2="520" stroke="#3a2f25" stroke-width="2.4"/>
+<text x="106" y="512" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Taihe Hall: 10</text>
+<line x1="106" y1="566" x2="614" y2="566" stroke="#3a2f25" stroke-width="2.4"/>
+<text x="106" y="558" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Qianqing Palace, Dacheng Hall: 9</text>
+<line x1="106" y1="612" x2="498" y2="612" stroke="#3a2f25" stroke-width="2.4"/>
+<text x="106" y="604" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Kunning Palace: 7</text>
+</svg>

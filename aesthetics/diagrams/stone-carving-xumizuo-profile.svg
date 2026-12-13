@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">须弥座 Qing profile, cut through the middle</text>
+<path d="M310,450 L310,390 L310,332 L302,332 Q278,332 278,274 L276,274 L276,178 L278,178 Q302,178 302,120 L306,120 L306,62 L114,62 " fill="none"/>
+<path d="M110,450 L310,450 L310,332 L302,332 Q278,332 278,274 L276,274 L276,178 L278,178 Q302,178 302,120 L306,120 L306,62 L114,62 L114,120 L118,120 Q118,178 142,178 L144,178 L144,274 L142,274 Q142,332 118,332 L110,332 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="110" y1="390" x2="310" y2="390" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="110" y1="332" x2="310" y2="332" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="110" y1="274" x2="310" y2="274" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="110" y1="178" x2="310" y2="178" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="110" y1="120" x2="310" y2="120" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M118,450 L126,436 L134,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M146,450 L154,436 L162,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M174,450 L182,436 L190,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M202,450 L210,436 L218,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M230,450 L238,436 L246,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M258,450 L266,436 L274,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M286,450 L294,436 L302,450 Z" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="153" y="184" width="10" height="84" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="179" y="184" width="10" height="84" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="205" y="184" width="10" height="84" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="231" y="184" width="10" height="84" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="257" y="184" width="10" height="84" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M130,326 Q142,310 154,326" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M130,170 Q142,156 154,170" fill="none" stroke="#3a2f25" stroke-width="1.3" transform="rotate(0)"/>
+<path d="M164,326 Q176,310 188,326" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M164,170 Q176,156 188,170" fill="none" stroke="#3a2f25" stroke-width="1.3" transform="rotate(0)"/>
+<path d="M198,326 Q210,310 222,326" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M198,170 Q210,156 222,170" fill="none" stroke="#3a2f25" stroke-width="1.3" transform="rotate(0)"/>
+<path d="M232,326 Q244,310 256,326" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M232,170 Q244,156 256,170" fill="none" stroke="#3a2f25" stroke-width="1.3" transform="rotate(0)"/>
+<path d="M266,326 Q278,310 290,326" fill="none" stroke="#3a2f25" stroke-width="1.3"/>
+<path d="M266,170 Q278,156 290,170" fill="none" stroke="#3a2f25" stroke-width="1.3" transform="rotate(0)"/>
+<text x="420" y="408" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">1 圭角 guījiǎo</text>
+<text x="420" y="432" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">pointed foot, cloud in notch</text>
+<line x1="414" y1="404" x2="270" y2="442" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="442" r="3" fill="#3a2f25"/>
+<text x="420" y="349" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">2 下枋 xiàfāng</text>
+<text x="420" y="373" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plain lower band</text>
+<line x1="414" y1="345" x2="310" y2="361" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="310" cy="361" r="3" fill="#3a2f25"/>
+<text x="420" y="291" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">3 下枭 xiàxiāo</text>
+<text x="420" y="315" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">hollow curve, lotus up</text>
+<line x1="414" y1="287" x2="290" y2="307" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="290" cy="307" r="3" fill="#3a2f25"/>
+<text x="420" y="214" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">4 束腰 shùyāo</text>
+<text x="420" y="238" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">waist, agate posts</text>
+<line x1="414" y1="210" x2="276" y2="226" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="276" cy="226" r="3" fill="#3a2f25"/>
+<text x="420" y="137" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">5 上枭 shàngxiāo</text>
+<text x="420" y="161" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">round curve, lotus down</text>
+<line x1="414" y1="133" x2="292" y2="153" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="292" cy="153" r="3" fill="#3a2f25"/>
+<text x="420" y="79" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">6 上枋 shàngfāng</text>
+<text x="420" y="103" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">upper band, platform edge</text>
+<line x1="414" y1="75" x2="306" y2="91" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="306" cy="91" r="3" fill="#3a2f25"/>
+<text x="20" y="478" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">bands numbered from the ground up; waist is about a quarter of the height</text>
+</svg>

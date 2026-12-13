@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<line x1="60.0" y1="150.0" x2="300.0" y2="150.0" stroke="#3a2f25" stroke-width="9" stroke-linecap="butt"/>
+<line x1="60.0" y1="150.0" x2="300.0" y2="150.0" stroke="#d4c2a0" stroke-width="6" stroke-linecap="butt"/>
+<line x1="120.0" y1="253.9" x2="240.0" y2="46.1" stroke="#3a2f25" stroke-width="9" stroke-linecap="butt"/>
+<line x1="120.0" y1="253.9" x2="240.0" y2="46.1" stroke="#d4c2a0" stroke-width="6" stroke-linecap="butt"/>
+<line x1="240.0" y1="253.9" x2="120.0" y2="46.1" stroke="#3a2f25" stroke-width="9" stroke-linecap="butt"/>
+<line x1="240.0" y1="253.9" x2="120.0" y2="46.1" stroke="#d4c2a0" stroke-width="6" stroke-linecap="butt"/>
+<ellipse cx="225.0" cy="124.0" rx="40" ry="15" transform="rotate(-30.0 225.0 124.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="180.0" cy="98.0" rx="40" ry="15" transform="rotate(-90.0 180.0 98.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="135.0" cy="124.0" rx="40" ry="15" transform="rotate(-150.0 135.0 124.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="135.0" cy="176.0" rx="40" ry="15" transform="rotate(-210.0 135.0 176.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="180.0" cy="202.0" rx="40" ry="15" transform="rotate(-270.0 180.0 202.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="225.0" cy="176.0" rx="40" ry="15" transform="rotate(-330.0 225.0 176.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="180" cy="150" r="9" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="455.1" y1="234.9" x2="624.9" y2="65.1" stroke="#3a2f25" stroke-width="9" stroke-linecap="butt"/>
+<line x1="455.1" y1="234.9" x2="624.9" y2="65.1" stroke="#d4c2a0" stroke-width="6" stroke-linecap="butt"/>
+<line x1="624.9" y1="234.9" x2="455.1" y2="65.1" stroke="#3a2f25" stroke-width="9" stroke-linecap="butt"/>
+<line x1="624.9" y1="234.9" x2="455.1" y2="65.1" stroke="#d4c2a0" stroke-width="6" stroke-linecap="butt"/>
+<ellipse cx="596.0" cy="150.0" rx="42" ry="16" transform="rotate(0.0 596.0 150.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="540.0" cy="94.0" rx="42" ry="16" transform="rotate(-90.0 540.0 94.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="484.0" cy="150.0" rx="42" ry="16" transform="rotate(-180.0 484.0 150.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="540.0" cy="206.0" rx="42" ry="16" transform="rotate(-270.0 540.0 206.0)" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="540" cy="150" r="9" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="180" y="330" text-anchor="middle" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">三交六椀</text>
+<text x="180" y="358" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">three bars cross, six petals</text>
+<text x="180" y="384" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">(angles 60 degrees)</text>
+<text x="180" y="410" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">top rank: 太和殿</text>
+<text x="540" y="330" text-anchor="middle" font-size="24" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">双交四椀</text>
+<text x="540" y="358" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">two bars cross, four petals</text>
+<text x="540" y="384" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">(angles 90 degrees, set at 45)</text>
+<text x="540" y="410" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">one rank lower</text>
+<text x="180" y="22" text-anchor="middle" font-size="19" font-family="Noto Serif SC, serif" fill="#3a2f25">椀 petal</text>
+<line x1="180" y1="28" x2="180" y2="56" stroke="#3a2f25" stroke-width="1.2"/>
+</svg>

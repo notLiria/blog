@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 790" width="720" height="790">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="32" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">A. Section across the tile rows</text>
+<path d="M50.0,150 Q95.0,194 140.0,150" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M140.0,150 Q185.0,194 230.0,150" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M230.0,150 Q275.0,194 320.0,150" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M320.0,150 Q365.0,194 410.0,150" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<path d="M118,152 A22 26 0 0 1 162,152 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M208,152 A22 26 0 0 1 252,152 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M298,152 A22 26 0 0 1 342,152 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="50" y1="150" x2="410" y2="150" stroke="#3a2f25" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="400" y="70" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">筒瓦  tǒngwǎ</text>
+<text x="400" y="92" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">half-round cover tile</text>
+<line x1="400" y1="84" x2="238" y2="130" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="238" cy="130" r="3" fill="#3a2f25"/>
+<text x="60" y="222" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">板瓦  bǎnwǎ</text>
+<text x="60" y="244" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">flat pan tile (trough)</text>
+<line x1="150" y1="220" x2="205.0" y2="180" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="205.0" cy="180" r="3" fill="#3a2f25"/>
+<text x="20" y="292" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">B. The slope seen from the front</text>
+<rect x="40" y="360" width="340" height="300" fill="#f5eee0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="60.0" y="414" width="28" height="216" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="128.0" y="414" width="28" height="216" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="196.0" y="414" width="28" height="216" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="264.0" y="414" width="28" height="216" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="332.0" y="414" width="28" height="216" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="60.0" y1="450" x2="88.0" y2="450" stroke="#3a2f25" stroke-width="1"/>
+<line x1="128.0" y1="450" x2="156.0" y2="450" stroke="#3a2f25" stroke-width="1"/>
+<line x1="196.0" y1="450" x2="224.0" y2="450" stroke="#3a2f25" stroke-width="1"/>
+<line x1="264.0" y1="450" x2="292.0" y2="450" stroke="#3a2f25" stroke-width="1"/>
+<line x1="332.0" y1="450" x2="360.0" y2="450" stroke="#3a2f25" stroke-width="1"/>
+<line x1="60.0" y1="490" x2="88.0" y2="490" stroke="#3a2f25" stroke-width="1"/>
+<line x1="128.0" y1="490" x2="156.0" y2="490" stroke="#3a2f25" stroke-width="1"/>
+<line x1="196.0" y1="490" x2="224.0" y2="490" stroke="#3a2f25" stroke-width="1"/>
+<line x1="264.0" y1="490" x2="292.0" y2="490" stroke="#3a2f25" stroke-width="1"/>
+<line x1="332.0" y1="490" x2="360.0" y2="490" stroke="#3a2f25" stroke-width="1"/>
+<line x1="60.0" y1="530" x2="88.0" y2="530" stroke="#3a2f25" stroke-width="1"/>
+<line x1="128.0" y1="530" x2="156.0" y2="530" stroke="#3a2f25" stroke-width="1"/>
+<line x1="196.0" y1="530" x2="224.0" y2="530" stroke="#3a2f25" stroke-width="1"/>
+<line x1="264.0" y1="530" x2="292.0" y2="530" stroke="#3a2f25" stroke-width="1"/>
+<line x1="332.0" y1="530" x2="360.0" y2="530" stroke="#3a2f25" stroke-width="1"/>
+<line x1="60.0" y1="570" x2="88.0" y2="570" stroke="#3a2f25" stroke-width="1"/>
+<line x1="128.0" y1="570" x2="156.0" y2="570" stroke="#3a2f25" stroke-width="1"/>
+<line x1="196.0" y1="570" x2="224.0" y2="570" stroke="#3a2f25" stroke-width="1"/>
+<line x1="264.0" y1="570" x2="292.0" y2="570" stroke="#3a2f25" stroke-width="1"/>
+<line x1="332.0" y1="570" x2="360.0" y2="570" stroke="#3a2f25" stroke-width="1"/>
+<line x1="60.0" y1="610" x2="88.0" y2="610" stroke="#3a2f25" stroke-width="1"/>
+<line x1="128.0" y1="610" x2="156.0" y2="610" stroke="#3a2f25" stroke-width="1"/>
+<line x1="196.0" y1="610" x2="224.0" y2="610" stroke="#3a2f25" stroke-width="1"/>
+<line x1="264.0" y1="610" x2="292.0" y2="610" stroke="#3a2f25" stroke-width="1"/>
+<line x1="332.0" y1="610" x2="360.0" y2="610" stroke="#3a2f25" stroke-width="1"/>
+<rect x="60.0" y="630" width="28" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="74.0" cy="650" r="19" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="74.0" cy="650" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M82.0,636 L134.0,636 L134.0,654 L108.0,674 L82.0,654 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="128.0" y="630" width="28" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="142.0" cy="650" r="19" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="142.0" cy="650" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M150.0,636 L202.0,636 L202.0,654 L176.0,674 L150.0,654 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="196.0" y="630" width="28" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="210.0" cy="650" r="19" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="210.0" cy="650" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M218.0,636 L270.0,636 L270.0,654 L244.0,674 L218.0,654 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="264.0" y="630" width="28" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="278.0" cy="650" r="19" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="278.0" cy="650" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M286.0,636 L338.0,636 L338.0,654 L312.0,674 L286.0,654 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="332.0" y="630" width="28" height="12" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="346.0" cy="650" r="19" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="346.0" cy="650" r="8" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="40" y="382" width="340" height="32" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="40" y="326" width="340" height="56" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="77.77777777777777" y1="326" x2="77.77777777777777" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="115.55555555555556" y1="326" x2="115.55555555555556" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="153.33333333333331" y1="326" x2="153.33333333333331" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="191.11111111111111" y1="326" x2="191.11111111111111" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="228.88888888888889" y1="326" x2="228.88888888888889" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="266.66666666666663" y1="326" x2="266.66666666666663" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="304.44444444444446" y1="326" x2="304.44444444444446" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="342.22222222222223" y1="326" x2="342.22222222222223" y2="382" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M380,326 L388,270 L416,264 L440,290 L434,326 L446,382 L380,382 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="414" cy="296" r="5" fill="#3a2f25"/>
+<text x="470" y="210" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">正吻  zhèngwěn</text>
+<text x="470" y="232" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">main-ridge end beast</text>
+<line x1="490" y1="236" x2="424" y2="288" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="424" cy="288" r="3" fill="#3a2f25"/>
+<text x="470" y="350" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">脊筒  jǐtǒng</text>
+<text x="470" y="372" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">hollow ridge pieces</text>
+<line x1="488" y1="374" x2="350" y2="352" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="350" cy="352" r="3" fill="#3a2f25"/>
+<text x="470" y="418" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">当沟  dānggōu</text>
+<text x="470" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">ridge-foot cover piece</text>
+<line x1="488" y1="442" x2="360" y2="400" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="360" cy="400" r="3" fill="#3a2f25"/>
+<text x="470" y="490" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">筒瓦 + 板瓦</text>
+<text x="470" y="512" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">cover and pan rows</text>
+<line x1="488" y1="514" x2="356.0" y2="510" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="356.0" cy="510" r="3" fill="#3a2f25"/>
+<text x="470" y="590" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">勾头  gōutóu</text>
+<text x="470" y="612" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">eave cover tile with disc</text>
+<line x1="488" y1="616" x2="360.0" y2="650" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="360.0" cy="650" r="3" fill="#3a2f25"/>
+<text x="470" y="664" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">滴水  dīshuǐ</text>
+<text x="470" y="686" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">eave pan tile with lip</text>
+<line x1="488" y1="688" x2="336.0" y2="664" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="336.0" cy="664" r="3" fill="#3a2f25"/>
+<text x="20" y="725" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">The rows sit on a bed of lime and clay, not on nails.</text>
+<text x="20" y="752" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Schematic; the ridge animals (走兽) are in section 25.</text>
+</svg>

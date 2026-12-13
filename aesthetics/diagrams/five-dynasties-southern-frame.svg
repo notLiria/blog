@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">One bay, southern style (Hualin, 964)</text>
+<path d="M96,300 C88,360 86,440 93,520 L127,520 C134,440 132,360 124,300 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="80" y="520" width="60" height="16" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M396,300 C388,360 386,440 393,520 L427,520 C434,440 432,360 424,300 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="380" y="520" width="60" height="16" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="86" y="278" width="48" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="386" y="278" width="48" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="86" y="256" width="48" height="22" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M134,256 L134,278 L180,278 L180,262 L170,262 L170,256 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M80,256 L440,256 L440,232 Q260.0,170 80,232 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<path d="M80,256 L440,256 L440,232 Q260.0,170 80,232 Z" fill="none"/>
+<path d="M214.0,206 C200.0,186 230.0,176 240.0,186 C246.0,170 274.0,170 280.0,186 C292.0,174 320.0,188 306.0,206 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="150.0" y="150" width="220" height="28" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="500" y="150" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">月梁</text>
+<text x="500" y="174" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">moon beam</text>
+<line x1="494" y1="146" x2="436" y2="232" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="436" cy="232" r="3" fill="#3a2f25"/>
+<text x="500" y="70" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">驼峰</text>
+<text x="500" y="94" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">cloud corbel</text>
+<line x1="494" y1="66" x2="300.0" y2="196" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="300.0" cy="196" r="3" fill="#3a2f25"/>
+<text x="500" y="335" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">丁头栱</text>
+<text x="500" y="359" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">T-bracket</text>
+<line x1="494" y1="331" x2="176" y2="274" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="176" cy="274" r="3" fill="#3a2f25"/>
+<text x="500" y="383" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">arm on one side only</text>
+<text x="500" y="450" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">梭柱</text>
+<text x="500" y="474" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">spindle column</text>
+<line x1="494" y1="446" x2="430" y2="440" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="430" cy="440" r="3" fill="#3a2f25"/>
+<text x="500" y="498" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">tapers at both ends</text>
+</svg>

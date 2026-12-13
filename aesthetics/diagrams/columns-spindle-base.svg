@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<line x1="60" y1="60" x2="300" y2="60" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="60" y1="180" x2="300" y2="180" stroke="#3a2f25" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M120,400 L120,180 A260,260 0 0 1 121.5,140 A260,260 0 0 1 124.5,100 A260,260 0 0 1 130,60 L210,60 A260,260 0 0 1 215.5,100 A260,260 0 0 1 218.5,140 A260,260 0 0 1 220,180 L220,400 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M120,400 Q108,404 98,422 L242,422 Q232,404 220,400 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="70" y="422" width="200" height="46" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="70" y1="496" x2="270" y2="496" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="70" y1="488" x2="70" y2="504" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="270" y1="488" x2="270" y2="504" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="170" y="530" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">slab side = 2 x column diameter</text>
+<text x="380" y="48" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">上三分之一 卷杀</text>
+<text x="380" y="73" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">top third, three arcs</text>
+<line x1="378" y1="44" x2="214" y2="85" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="214" cy="85" r="3" fill="#3a2f25"/>
+<text x="380" y="140" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">头径 ≈ 80% 足径</text>
+<text x="380" y="165" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">head about 80% of foot</text>
+<line x1="378" y1="136" x2="212" y2="64" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="212" cy="64" r="3" fill="#3a2f25"/>
+<text x="380" y="232" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">下三分之二</text>
+<text x="380" y="257" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">lower two thirds, straight</text>
+<line x1="378" y1="228" x2="220" y2="290" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="220" cy="290" r="3" fill="#3a2f25"/>
+<text x="380" y="340" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">梭柱</text>
+<text x="380" y="365" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">spindle column</text>
+<line x1="378" y1="336" x2="220" y2="340" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="220" cy="340" r="3" fill="#3a2f25"/>
+<text x="380" y="440" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">覆盆</text>
+<text x="380" y="465" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">inverted basin</text>
+<line x1="378" y1="436" x2="236" y2="414" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="236" cy="414" r="3" fill="#3a2f25"/>
+<text x="380" y="520" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">柱础</text>
+<text x="380" y="545" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">base slab</text>
+<line x1="378" y1="516" x2="270" y2="446" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="446" r="3" fill="#3a2f25"/>
+</svg>

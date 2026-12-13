@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<path d="M85.0,230 V188 H155.0 V230 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M75.0,192 L85.0,183 H155.0 L165.0,192 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M91.0,188 V152 H149.0 V188 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M81.0,156 L91.0,147 H149.0 L159.0,156 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M97.0,152 V122 H143.0 V152 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M87.0,126 L97.0,117 H143.0 L153.0,126 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="120" y1="116" x2="120" y2="82" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="120" cy="82" r="3.5" fill="#3a2f25"/>
+<text x="120" y="266" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">楼阁式</text>
+<text x="120" y="289" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">storeyed</text>
+<path d="M324,230 V160 H396 V230 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M314,164 L324,155 H396 L406,164 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M326.0,160 V151 H394.0 V160 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M316.0,155 L326.0,146 H394.0 L404.0,155 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M328.8,151 V142 H391.2 V151 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M318.8,146 L328.8,137 H391.2 L401.2,146 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M331.6,142 V133 H388.4 V142 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M321.6,137 L331.6,128 H388.4 L398.4,137 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M334.4,133 V124 H385.6 V133 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M324.4,128 L334.4,119 H385.6 L395.6,128 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M337.2,124 V115 H382.8 V124 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M327.2,119 L337.2,110 H382.8 L392.8,119 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M340.0,115 V106 H380.0 V115 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M330.0,110 L340.0,101 H380.0 L390.0,110 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M342.8,106 V97 H377.2 V106 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M332.8,101 L342.8,92 H377.2 L387.2,101 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M345.6,97 V88 H374.4 V97 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M335.6,92 L345.6,83 H374.4 L384.4,92 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="360" y1="82" x2="360" y2="48" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="48" r="3.5" fill="#3a2f25"/>
+<text x="360" y="266" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">密檐式</text>
+<text x="360" y="289" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">dense-eaved</text>
+<path d="M560,230 V170 H640 V230 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M586,230 V200 H614 V230 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M546,174 L600,130 L654,174 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="600" y1="130" x2="600" y2="104" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="600" cy="104" r="3.5" fill="#3a2f25"/>
+<text x="600" y="266" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">亭阁式</text>
+<text x="600" y="289" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">single pavilion</text>
+<path d="M64,520 V508 H176 V520 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M76,508 V496 H164 V508 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M82,496 Q78,442 120,436 Q162,442 158,496 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M108,436 V424 H132 V436 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M111.0,424 h18.0 v-7 h-18.0 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M112.2,417 h15.6 v-7 h-15.6 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M113.4,410 h13.2 v-7 h-13.2 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M114.6,403 h10.8 v-7 h-10.8 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M115.8,396 h8.4 v-7 h-8.4 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M117.0,389 h6.0 v-7 h-6.0 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M96,382 H144 L136,374 H104 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="120" y1="374" x2="120" y2="358" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="120" cy="358" r="3.5" fill="#3a2f25"/>
+<text x="120" y="556" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">覆钵式</text>
+<text x="120" y="579" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">stupa (white pagoda)</text>
+<path d="M280,520 V468 H440 V520 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M346,520 V498 Q360,488 374,498 V520 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M281,468 V459 H307 V468 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M271,463 L281,454 H307 L317,463 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M283,457 V448 H305 V457 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M273,452 L283,443 H305 L315,452 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M285,446 V437 H303 V446 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M275,441 L285,432 H303 L313,441 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M287,435 V426 H301 V435 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M277,430 L287,421 H301 L311,430 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="294" y1="422" x2="294" y2="410" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="294" cy="410" r="3.5" fill="#3a2f25"/>
+<path d="M413,468 V459 H439 V468 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M403,463 L413,454 H439 L449,463 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M415,457 V448 H437 V457 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M405,452 L415,443 H437 L447,452 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M417,446 V437 H435 V446 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M407,441 L417,432 H435 L445,441 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M419,435 V426 H433 V435 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M409,430 L419,421 H433 L443,430 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="426" y1="422" x2="426" y2="410" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="426" cy="410" r="3.5" fill="#3a2f25"/>
+<path d="M323,468 V459 H349 V468 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M313,463 L323,454 H349 L359,463 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M325,457 V448 H347 V457 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M315,452 L325,443 H347 L357,452 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M327,446 V437 H345 V446 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M317,441 L327,432 H345 L355,441 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M329,435 V426 H343 V435 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M319,430 L329,421 H343 L353,430 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="336" y1="422" x2="336" y2="410" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="336" cy="410" r="3.5" fill="#3a2f25"/>
+<path d="M371,468 V459 H397 V468 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M361,463 L371,454 H397 L407,463 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M373,457 V448 H395 V457 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M363,452 L373,443 H395 L405,452 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M375,446 V437 H393 V446 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M365,441 L375,432 H393 L403,441 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M377,435 V426 H391 V435 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M367,430 L377,421 H391 L401,430 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="384" y1="422" x2="384" y2="410" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="384" cy="410" r="3.5" fill="#3a2f25"/>
+<path d="M347,468 V459 H373 V468 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M337,463 L347,454 H373 L383,463 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M349,457 V448 H371 V457 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M339,452 L349,443 H371 L381,452 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M351,446 V437 H369 V446 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M341,441 L351,432 H369 L379,441 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M353,435 V426 H367 V435 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M343,430 L353,421 H367 L377,430 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M355,424 V415 H365 V424 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M345,419 L355,410 H365 L375,419 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="360" y1="411" x2="360" y2="399" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="399" r="3.5" fill="#3a2f25"/>
+<text x="360" y="556" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">金刚宝座式</text>
+<text x="360" y="579" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">diamond throne</text>
+<path d="M570.0,520 V484 H630.0 V520 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M560.0,488 L570.0,479 H630.0 L640.0,488 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M574.0,484 V452 H626.0 V484 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M564.0,456 L574.0,447 H626.0 L636.0,456 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M578.0,452 V424 H622.0 V452 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M568.0,428 L578.0,419 H622.0 L632.0,428 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M578,424 L566,370 Q600,354 634,370 L622,424 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M570,402 V390 L576,382 L582,390 V402 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M594,398 V386 L600,378 L606,386 V398 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M618,402 V390 L624,382 L630,390 V402 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M580,376 V364 L586,356 L592,364 V376 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<path d="M608,376 V364 L614,356 L620,364 V376 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2" stroke-linejoin="round"/>
+<line x1="600" y1="362" x2="600" y2="344" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="600" cy="344" r="3.5" fill="#3a2f25"/>
+<text x="600" y="556" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle" font-weight="bold">花塔</text>
+<text x="600" y="579" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">flower pagoda</text>
+<line x1="40" y1="230" x2="200" y2="230" stroke="#3a2f25" stroke-width="2"/>
+<line x1="280" y1="230" x2="440" y2="230" stroke="#3a2f25" stroke-width="2"/>
+<line x1="520" y1="230" x2="680" y2="230" stroke="#3a2f25" stroke-width="2"/>
+<line x1="40" y1="520" x2="200" y2="520" stroke="#3a2f25" stroke-width="2"/>
+<line x1="280" y1="520" x2="440" y2="520" stroke="#3a2f25" stroke-width="2"/>
+<line x1="520" y1="520" x2="680" y2="520" stroke="#3a2f25" stroke-width="2"/>
+</svg>

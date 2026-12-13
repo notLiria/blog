@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="20" y="50" width="340" height="340" fill="#b8bfa0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="43.0" y="73.0" width="124" height="124" fill="#a89880" stroke="#3a2f25" stroke-width="3"/>
+<rect x="57.0" y="87.0" width="96" height="96" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="105.0" cy="135.0" r="40" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="105.0" cy="135.0" r="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M63.0,93.0 Q63.0,91.0 65.0,103.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M63.0,177.0 Q63.0,179.0 65.0,167.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M135.0,93.0 Q147.0,91.0 145.0,103.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M135.0,177.0 Q147.0,179.0 145.0,167.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<rect x="43.0" y="243.0" width="124" height="124" fill="#a89880" stroke="#3a2f25" stroke-width="3"/>
+<rect x="57.0" y="257.0" width="96" height="96" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="105.0" cy="305.0" r="40" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="105.0" cy="305.0" r="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M63.0,263.0 Q63.0,261.0 65.0,273.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M63.0,347.0 Q63.0,349.0 65.0,337.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M135.0,263.0 Q147.0,261.0 145.0,273.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M135.0,347.0 Q147.0,349.0 145.0,337.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<rect x="213.0" y="73.0" width="124" height="124" fill="#a89880" stroke="#3a2f25" stroke-width="3"/>
+<rect x="227.0" y="87.0" width="96" height="96" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="275.0" cy="135.0" r="40" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="275.0" cy="135.0" r="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M233.0,93.0 Q233.0,91.0 235.0,103.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M233.0,177.0 Q233.0,179.0 235.0,167.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M305.0,93.0 Q317.0,91.0 315.0,103.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M305.0,177.0 Q317.0,179.0 315.0,167.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<rect x="213.0" y="243.0" width="124" height="124" fill="#a89880" stroke="#3a2f25" stroke-width="3"/>
+<rect x="227.0" y="257.0" width="96" height="96" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="275.0" cy="305.0" r="40" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="275.0" cy="305.0" r="26" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M233.0,263.0 Q233.0,261.0 235.0,273.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M233.0,347.0 Q233.0,349.0 235.0,337.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M305.0,263.0 Q317.0,261.0 315.0,273.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<path d="M305.0,347.0 Q317.0,349.0 315.0,337.0" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="20" cy="50" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="20" cy="50" r="4" fill="#3a2f25"/>
+<circle cx="20" cy="220" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="20" cy="220" r="4" fill="#3a2f25"/>
+<circle cx="20" cy="390" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="20" cy="390" r="4" fill="#3a2f25"/>
+<circle cx="190" cy="50" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="190" cy="50" r="4" fill="#3a2f25"/>
+<circle cx="190" cy="220" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="190" cy="220" r="4" fill="#3a2f25"/>
+<circle cx="190" cy="390" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="190" cy="390" r="4" fill="#3a2f25"/>
+<circle cx="360" cy="50" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="50" r="4" fill="#3a2f25"/>
+<circle cx="360" cy="220" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="220" r="4" fill="#3a2f25"/>
+<circle cx="360" cy="390" r="13" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="360" cy="390" r="4" fill="#3a2f25"/>
+<polygon points="87.4,39.0 105.0,52.2 122.6,39.0 122.6,50.0 105.0,63.2 87.4,50.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="87.4,209.0 105.0,222.2 122.6,209.0 122.6,220.0 105.0,233.2 87.4,220.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="87.4,379.0 105.0,392.2 122.6,379.0 122.6,390.0 105.0,403.2 87.4,390.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="257.4,39.0 275.0,52.2 292.6,39.0 292.6,50.0 275.0,63.2 257.4,50.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="257.4,209.0 275.0,222.2 292.6,209.0 292.6,220.0 275.0,233.2 257.4,220.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="257.4,379.0 275.0,392.2 292.6,379.0 292.6,390.0 275.0,403.2 257.4,390.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="9.0,117.4 22.2,135.0 9.0,152.6 20.0,152.6 33.2,135.0 20.0,117.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="9.0,287.4 22.2,305.0 9.0,322.6 20.0,322.6 33.2,305.0 20.0,287.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="179.0,117.4 192.2,135.0 179.0,152.6 190.0,152.6 203.2,135.0 190.0,117.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="179.0,287.4 192.2,305.0 179.0,322.6 190.0,322.6 203.2,305.0 190.0,287.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="349.0,117.4 362.2,135.0 349.0,152.6 360.0,152.6 373.2,135.0 360.0,117.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<polygon points="349.0,287.4 362.2,305.0 349.0,322.6 360.0,322.6 373.2,305.0 360.0,287.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1"/>
+<text x="400" y="40" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">圆光</text>
+<text x="400" y="64" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">round light, holds the motif</text>
+<line x1="394" y1="32" x2="303.0" y2="107.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="303.0" cy="107.0" r="3.5" fill="#3a2f25"/>
+<text x="400" y="110" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">燕尾</text>
+<text x="400" y="134" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">swallow-tail chevron</text>
+<line x1="394" y1="102" x2="360" y2="135.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="360" cy="135.0" r="3.5" fill="#3a2f25"/>
+<text x="400" y="180" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">井口</text>
+<text x="400" y="204" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">sunk well</text>
+<line x1="394" y1="172" x2="333.0" y2="155.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="333.0" cy="155.0" r="3.5" fill="#3a2f25"/>
+<text x="400" y="250" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">岔角</text>
+<text x="400" y="274" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">corner piece</text>
+<line x1="394" y1="242" x2="311.0" y2="171.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="311.0" cy="171.0" r="3.5" fill="#3a2f25"/>
+<text x="400" y="320" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">天花板</text>
+<text x="400" y="344" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">painted board</text>
+<line x1="394" y1="312" x2="275.0" y2="180.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="275.0" cy="180.0" r="3.5" fill="#3a2f25"/>
+<text x="400" y="390" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">支条</text>
+<text x="400" y="414" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">bar between wells</text>
+<line x1="394" y1="382" x2="350" y2="262" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="350" cy="262" r="3.5" fill="#3a2f25"/>
+<text x="400" y="460" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">宝珠</text>
+<text x="400" y="484" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">gilded boss</text>
+<line x1="394" y1="452" x2="360" y2="390" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="360" cy="390" r="3.5" fill="#3a2f25"/>
+</svg>

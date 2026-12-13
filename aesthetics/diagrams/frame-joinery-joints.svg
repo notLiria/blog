@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<polygon points="20,30 170,30 170,115 130,85 130,175 170,145 170,230 20,230" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="210,85 250,115 250,145 210,175" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="250" y="115" width="110" height="30" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="185" y="280" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle"><tspan font-weight="bold">燕尾榫</tspan></text>
+<text x="185" y="304" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">dovetail</text>
+<rect x="470" y="30" width="70" height="200" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="380" y="90" width="90" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="470" y="90" width="70" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="540" y="115" width="50" height="30" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="560" y="105" width="12" height="50" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="500" y="280" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle"><tspan font-weight="bold">大进小出</tspan></text>
+<text x="500" y="304" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">big in, small out</text>
+<rect x="20" y="420" width="300" height="60" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="140" y="350" width="60" height="200" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="140" y="420" width="60" height="60" fill="#c9b48b" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="180" y="590" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle"><tspan font-weight="bold">十字刻半</tspan></text>
+<text x="180" y="614" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">cross halving</text>
+<rect x="380" y="410" width="145" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="525" y="410" width="145" height="100" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="480,435 525,450 570,435 570,485 525,470 480,485" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="525" y="590" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle"><tspan font-weight="bold">银锭榫</tspan></text>
+<text x="525" y="614" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">bow-tie key</text>
+</svg>

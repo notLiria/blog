@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<path d="M10,520 q20,-10 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M280,400 L440,400 L452,520 L268,520 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="276" y1="430" x2="444" y2="430" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="276" y1="460" x2="444" y2="460" stroke="#3a2f25" stroke-width="0.8"/>
+<line x1="276" y1="490" x2="444" y2="490" stroke="#3a2f25" stroke-width="0.8"/>
+<rect x="210" y="362" width="300" height="38" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="210" y1="381.0" x2="510" y2="381.0" stroke="#3a2f25" stroke-width="1"/>
+<rect x="150" y="322" width="420" height="38" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="150" y1="341.0" x2="570" y2="341.0" stroke="#3a2f25" stroke-width="1"/>
+<rect x="20" y="282" width="680" height="38" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="20" y1="301.0" x2="700" y2="301.0" stroke="#3a2f25" stroke-width="1"/>
+<rect x="15" y="268" width="690" height="14" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="290" y="188" width="140" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="325" y1="188" x2="325" y2="268" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="360" y1="188" x2="360" y2="268" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="395" y1="188" x2="395" y2="268" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="312" y="138" width="96" height="26" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="328" y="94" width="64" height="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M250,188 Q270,182 284,162 L436,162 Q450,182 470,188 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M276,140 Q296,134 310,114 L410,114 Q424,134 444,140 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M302,96 Q322,90 336,70 L384,70 Q398,90 418,96 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="360" y1="70" x2="360" y2="52" stroke="#3a2f25" stroke-width="2.5"/>
+<path d="M338,96 L360,70 L382,96" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="470" y="60" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">桥亭</text>
+<text x="470" y="82" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">tower pavilion</text>
+<line x1="464" y1="78" x2="440" y2="120" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="440" cy="120" r="3" fill="#3a2f25"/>
+<text x="14" y="70" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">桥板</text>
+<text x="14" y="92" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">deck planks</text>
+<line x1="60" y1="98" x2="110" y2="270" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="110" cy="270" r="3" fill="#3a2f25"/>
+<text x="14" y="360" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">大梁</text>
+<text x="14" y="382" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">main beams</text>
+<line x1="40" y1="338" x2="60" y2="320" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="60" cy="320" r="3" fill="#3a2f25"/>
+<text x="470" y="450" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">挑梁</text>
+<text x="470" y="472" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">cantilever courses</text>
+<line x1="490" y1="428" x2="490" y2="401" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="490" cy="401" r="3" fill="#3a2f25"/>
+<text x="14" y="440" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">石墩</text>
+<text x="14" y="462" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">stone pier</text>
+<line x1="110" y1="462" x2="274" y2="460" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="274" cy="460" r="3" fill="#3a2f25"/>
+</svg>

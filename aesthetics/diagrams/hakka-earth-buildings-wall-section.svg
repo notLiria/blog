@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<line x1="10" y1="470" x2="710" y2="470" stroke="#3a2f25" stroke-width="2"/>
+<rect x="148" y="430" width="112" height="40" fill="#bdb2a0" stroke="#3a2f25" stroke-width="2"/>
+<ellipse cx="160" cy="445" rx="12" ry="7" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<ellipse cx="190" cy="455" rx="12" ry="7" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<ellipse cx="225" cy="445" rx="12" ry="7" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<ellipse cx="240" cy="458" rx="12" ry="7" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<ellipse cx="175" cy="438" rx="12" ry="7" fill="none" stroke="#3a2f25" stroke-width="1"/>
+<path d="M150,430 L166,92 L236,92 L252,430 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="166" y1="100" x2="236" y2="100" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="168" y1="134" x2="238" y2="134" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="170" y1="168" x2="240" y2="168" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="171" y1="202" x2="241" y2="202" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="173" y1="236" x2="243" y2="236" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="174" y1="270" x2="244" y2="270" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="176" y1="304" x2="246" y2="304" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="178" y1="338" x2="248" y2="338" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="179" y1="372" x2="249" y2="372" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<line x1="181" y1="406" x2="251" y2="406" stroke="#3a2f25" stroke-width="0.8" stroke-dasharray="6 6"/>
+<rect x="150" y="205" width="14" height="22" fill="#3a2f25"/><rect x="157" y="115" width="10" height="20" fill="#3a2f25"/>
+<rect x="228" y="345" width="26" height="14" fill="#3a2f25"/>
+<rect x="228" y="263" width="26" height="14" fill="#3a2f25"/>
+<rect x="228" y="181" width="26" height="14" fill="#3a2f25"/>
+<rect x="240" y="345" width="166" height="9" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="240" y="354" width="166" height="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="240" y="263" width="166" height="9" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="240" y="272" width="166" height="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="240" y="181" width="166" height="9" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="240" y="190" width="166" height="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="252" y="430" width="154" height="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="312" y="60" width="12" height="372" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="390" y="60" width="12" height="372" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="328" y1="100" x2="328" y2="430" stroke="#3a2f25" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="396" y1="314" x2="418" y2="314" stroke="#3a2f25" stroke-width="2"/>
+<line x1="418" y1="314" x2="418" y2="345" stroke="#3a2f25" stroke-width="2"/>
+<rect x="396" y="345" width="22" height="9" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="396" y1="232" x2="418" y2="232" stroke="#3a2f25" stroke-width="2"/>
+<line x1="418" y1="232" x2="418" y2="263" stroke="#3a2f25" stroke-width="2"/>
+<rect x="396" y="263" width="22" height="9" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="396" y1="150" x2="418" y2="150" stroke="#3a2f25" stroke-width="2"/>
+<line x1="418" y1="150" x2="418" y2="181" stroke="#3a2f25" stroke-width="2"/>
+<rect x="396" y="181" width="22" height="9" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="312" y="302" width="90" height="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="312" y="220" width="90" height="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="312" y="138" width="90" height="6" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M50,138 L274,40 L452,121" fill="none" stroke="#3a2f25" stroke-width="4"/>
+<path d="M50,147 L274,49 L452,130" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="62" cy="154" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="107" cy="134" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="152" cy="115" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="196" cy="95" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="241" cy="76" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="318" cy="76" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="363" cy="96" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="408" cy="117" r="5" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="10" y="180" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">出檐</text>
+<text x="10" y="202" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Deep eave</text>
+<line x1="80" y1="173" x2="76" y2="142" stroke="#3a2f25" stroke-width="1.2"/><circle cx="76" cy="142" r="3" fill="#3a2f25"/>
+<text x="10" y="262" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">小窗</text>
+<text x="10" y="284" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Small window</text>
+<line x1="80" y1="255" x2="152" y2="217" stroke="#3a2f25" stroke-width="1.2"/><circle cx="152" cy="217" r="3" fill="#3a2f25"/>
+<text x="10" y="338" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">夯土墙</text>
+<text x="10" y="360" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Rammed earth</text>
+<line x1="110" y1="331" x2="166" y2="330" stroke="#3a2f25" stroke-width="1.2"/><circle cx="166" cy="330" r="3" fill="#3a2f25"/>
+<text x="10" y="498" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">石脚</text>
+<text x="10" y="520" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Stone footing</text>
+<line x1="150" y1="490" x2="190" y2="462" stroke="#3a2f25" stroke-width="1.2"/><circle cx="190" cy="462" r="3" fill="#3a2f25"/>
+<text x="470" y="60" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">瓦屋面</text>
+<text x="470" y="82" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Tiled roof</text>
+<line x1="466" y1="53" x2="380" y2="100" stroke="#3a2f25" stroke-width="1.2"/><circle cx="380" cy="100" r="3" fill="#3a2f25"/>
+<text x="470" y="170" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">走马廊</text>
+<text x="470" y="192" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Ring gallery</text>
+<line x1="466" y1="163" x2="416" y2="196" stroke="#3a2f25" stroke-width="1.2"/><circle cx="416" cy="196" r="3" fill="#3a2f25"/>
+<text x="470" y="262" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">木柱与穿枋</text>
+<text x="470" y="284" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Posts, tie beams</text>
+<line x1="466" y1="255" x2="400" y2="250" stroke="#3a2f25" stroke-width="1.2"/><circle cx="400" cy="250" r="3" fill="#3a2f25"/>
+<text x="470" y="352" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">楼板</text>
+<text x="470" y="374" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Floor planks</text>
+<line x1="466" y1="345" x2="330" y2="362" stroke="#3a2f25" stroke-width="1.2"/><circle cx="330" cy="362" r="3" fill="#3a2f25"/>
+<text x="470" y="432" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">梁窝</text>
+<text x="470" y="454" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">Joist pocket</text>
+<line x1="466" y1="425" x2="240" y2="352" stroke="#3a2f25" stroke-width="1.2"/><circle cx="240" cy="352" r="3" fill="#3a2f25"/>
+<text x="360" y="540" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">Wall about 1.5 m at foot, 1.0 m at top (Chengqi)</text>
+</svg>

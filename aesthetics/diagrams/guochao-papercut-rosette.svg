@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<polygon points="385.0,220.0 368.2,236.6 381.4,256.1 361.7,269.1 370.9,290.8 349.0,299.7 353.8,322.8 330.6,327.2 330.8,350.8 307.2,350.6 302.8,373.8 279.7,369.0 270.8,390.9 249.1,381.7 236.1,401.4 216.6,388.2 200.0,405.0 183.4,388.2 163.9,401.4 150.9,381.7 129.2,390.9 120.3,369.0 97.2,373.8 92.8,350.6 69.2,350.8 69.4,327.2 46.2,322.8 51.0,299.7 29.1,290.8 38.3,269.1 18.6,256.1 31.8,236.6 15.0,220.0 31.8,203.4 18.6,183.9 38.3,170.9 29.1,149.2 51.0,140.3 46.2,117.2 69.4,112.8 69.2,89.2 92.8,89.4 97.2,66.2 120.3,71.0 129.2,49.1 150.9,58.3 163.9,38.6 183.4,51.8 200.0,35.0 216.6,51.8 236.1,38.6 249.1,58.3 270.8,49.1 279.7,71.0 302.8,66.2 307.2,89.4 330.8,89.2 330.6,112.8 353.8,117.2 349.0,140.3 370.9,149.2 361.7,170.9 381.4,183.9 368.2,203.4" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="349.9,201.9 349.9,238.1 323.0,220.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="345.4,260.7 331.6,294.1 313.6,267.1" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="318.8,313.2 293.2,338.8 287.0,307.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="274.1,351.6 240.7,365.4 247.1,333.6" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="218.1,369.9 181.9,369.9 200.0,343.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="159.3,365.4 125.9,351.6 152.9,333.6" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="106.8,338.8 81.2,313.2 113.0,307.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="68.4,294.1 54.6,260.7 86.4,267.1" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="50.1,238.1 50.1,201.9 77.0,220.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="54.6,179.3 68.4,145.9 86.4,172.9" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="81.2,126.8 106.8,101.2 113.0,133.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="125.9,88.4 159.3,74.6 152.9,106.4" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="181.9,70.1 218.1,70.1 200.0,97.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="240.7,74.6 274.1,88.4 247.1,106.4" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="293.2,101.2 318.8,126.8 287.0,133.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<polygon points="331.6,145.9 345.4,179.3 313.6,172.9" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="299.1" cy="239.7" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="291.8" cy="238.3" r="22.2" fill="#d4c2a0"/>
+<circle cx="284.0" cy="276.1" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="277.8" cy="272.0" r="22.2" fill="#d4c2a0"/>
+<circle cx="256.1" cy="304.0" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="252.0" cy="297.8" r="22.2" fill="#d4c2a0"/>
+<circle cx="219.7" cy="319.1" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="218.3" cy="311.8" r="22.2" fill="#d4c2a0"/>
+<circle cx="180.3" cy="319.1" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="181.7" cy="311.8" r="22.2" fill="#d4c2a0"/>
+<circle cx="143.9" cy="304.0" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="148.0" cy="297.8" r="22.2" fill="#d4c2a0"/>
+<circle cx="116.0" cy="276.1" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="122.2" cy="272.0" r="22.2" fill="#d4c2a0"/>
+<circle cx="100.9" cy="239.7" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="108.2" cy="238.3" r="22.2" fill="#d4c2a0"/>
+<circle cx="100.9" cy="200.3" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="108.2" cy="201.7" r="22.2" fill="#d4c2a0"/>
+<circle cx="116.0" cy="163.9" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="122.2" cy="168.0" r="22.2" fill="#d4c2a0"/>
+<circle cx="143.9" cy="136.0" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="148.0" cy="142.2" r="22.2" fill="#d4c2a0"/>
+<circle cx="180.3" cy="120.9" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="181.7" cy="128.2" r="22.2" fill="#d4c2a0"/>
+<circle cx="219.7" cy="120.9" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="218.3" cy="128.2" r="22.2" fill="#d4c2a0"/>
+<circle cx="256.1" cy="136.0" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="252.0" cy="142.2" r="22.2" fill="#d4c2a0"/>
+<circle cx="284.0" cy="163.9" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="277.8" cy="168.0" r="22.2" fill="#d4c2a0"/>
+<circle cx="299.1" cy="200.3" r="27.8" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.4"/>
+<circle cx="291.8" cy="201.7" r="22.2" fill="#d4c2a0"/>
+<ellipse cx="260.0" cy="220.0" rx="18" ry="7" transform="rotate(0.0 260.0 220.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="255.4" cy="243.0" rx="18" ry="7" transform="rotate(22.5 255.4 243.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="242.4" cy="262.4" rx="18" ry="7" transform="rotate(45.0 242.4 262.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="223.0" cy="275.4" rx="18" ry="7" transform="rotate(67.5 223.0 275.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="200.0" cy="280.0" rx="18" ry="7" transform="rotate(90.0 200.0 280.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="177.0" cy="275.4" rx="18" ry="7" transform="rotate(112.5 177.0 275.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="157.6" cy="262.4" rx="18" ry="7" transform="rotate(135.0 157.6 262.4)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="144.6" cy="243.0" rx="18" ry="7" transform="rotate(157.5 144.6 243.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="140.0" cy="220.0" rx="18" ry="7" transform="rotate(180.0 140.0 220.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="144.6" cy="197.0" rx="18" ry="7" transform="rotate(202.5 144.6 197.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="157.6" cy="177.6" rx="18" ry="7" transform="rotate(225.0 157.6 177.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="177.0" cy="164.6" rx="18" ry="7" transform="rotate(247.5 177.0 164.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="200.0" cy="160.0" rx="18" ry="7" transform="rotate(270.0 200.0 160.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="223.0" cy="164.6" rx="18" ry="7" transform="rotate(292.5 223.0 164.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="242.4" cy="177.6" rx="18" ry="7" transform="rotate(315.0 242.4 177.6)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<ellipse cx="255.4" cy="197.0" rx="18" ry="7" transform="rotate(337.5 255.4 197.0)" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.3"/>
+<circle cx="200" cy="220" r="16" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="434" y1="44" x2="360.2146997001212" y2="127.50000000000001" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="360.2146997001212" cy="127.50000000000001" r="3" fill="#3a2f25"/>
+<text x="440" y="50" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">锯齿纹</text>
+<text x="440" y="72" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">32-tooth rim</text>
+<line x1="434" y1="129" x2="338.6375296238199" y2="200.51576586559085" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="338.6375296238199" cy="200.51576586559085" r="3" fill="#3a2f25"/>
+<text x="440" y="135" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">三角纹</text>
+<text x="440" y="157" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">ring of triangle cuts</text>
+<line x1="434" y1="214" x2="320.7903072463715" y2="252.43538703185476" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="320.7903072463715" cy="252.43538703185476" r="3" fill="#3a2f25"/>
+<text x="440" y="220" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">月牙纹</text>
+<text x="440" y="242" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">16 crescents</text>
+<line x1="434" y1="299" x2="255.4327719506772" y2="242.9610059419054" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="255.4327719506772" cy="242.9610059419054" r="3" fill="#3a2f25"/>
+<text x="440" y="305" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">叶纹</text>
+<text x="440" y="327" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">16 leaf cuts</text>
+<line x1="434" y1="379" x2="206" y2="226" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="206" cy="226" r="3" fill="#3a2f25"/>
+<text x="440" y="385" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">中心孔</text>
+<text x="440" y="407" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25">centre hole</text>
+</svg>

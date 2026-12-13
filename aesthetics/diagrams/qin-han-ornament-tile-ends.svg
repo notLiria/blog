@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<circle cx="180" cy="160" r="130" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="180" cy="160" r="116" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="64" y1="154" x2="296" y2="154" stroke="#3a2f25" stroke-width="2"/>
+<line x1="174" y1="44" x2="174" y2="276" stroke="#3a2f25" stroke-width="2"/>
+<line x1="64" y1="166" x2="296" y2="166" stroke="#3a2f25" stroke-width="2"/>
+<line x1="186" y1="44" x2="186" y2="276" stroke="#3a2f25" stroke-width="2"/>
+<g transform="translate(228.1,208.1) rotate(45)">
+<path d="M-30,10 Q-8,-24 14,-8 Q26,4 14,12 Q6,16 4,6" fill="none" stroke="#3a2f25" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(131.9,208.1) rotate(135)">
+<path d="M-30,10 Q-8,-24 14,-8 Q26,4 14,12 Q6,16 4,6" fill="none" stroke="#3a2f25" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(131.9,111.9) rotate(225)">
+<path d="M-30,10 Q-8,-24 14,-8 Q26,4 14,12 Q6,16 4,6" fill="none" stroke="#3a2f25" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(228.1,111.9) rotate(315)">
+<path d="M-30,10 Q-8,-24 14,-8 Q26,4 14,12 Q6,16 4,6" fill="none" stroke="#3a2f25" stroke-width="5" stroke-linecap="round"/>
+</g>
+<circle cx="180" cy="160" r="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="200.0" cy="160.0" r="3.6" fill="#3a2f25"/>
+<circle cx="194.1" cy="174.1" r="3.6" fill="#3a2f25"/>
+<circle cx="180.0" cy="180.0" r="3.6" fill="#3a2f25"/>
+<circle cx="165.9" cy="174.1" r="3.6" fill="#3a2f25"/>
+<circle cx="160.0" cy="160.0" r="3.6" fill="#3a2f25"/>
+<circle cx="165.9" cy="145.9" r="3.6" fill="#3a2f25"/>
+<circle cx="180.0" cy="140.0" r="3.6" fill="#3a2f25"/>
+<circle cx="194.1" cy="145.9" r="3.6" fill="#3a2f25"/>
+<circle cx="180" cy="160" r="6" fill="#3a2f25"/>
+<circle cx="540" cy="160" r="130" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="540" cy="160" r="116" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="561.2" y1="181.2" x2="622.0" y2="242.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="518.8" y1="181.2" x2="458.0" y2="242.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="518.8" y1="138.8" x2="458.0" y2="78.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="561.2" y1="138.8" x2="622.0" y2="78.0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="540" cy="160" r="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="540" y="96" font-size="40" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">长</text>
+<text x="618" y="174" font-size="40" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">乐</text>
+<text x="540" y="252" font-size="40" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">未</text>
+<text x="462" y="174" font-size="40" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">央</text>
+<text x="180" y="338" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">云纹瓦当 cloud tile</text>
+<text x="180" y="364" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">double cross, 4 sectors</text>
+<text x="180" y="388" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">a cloud hook in each</text>
+<text x="180" y="412" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">beaded 当心 centre</text>
+<text x="540" y="338" font-size="22" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">文字瓦当 text tile</text>
+<text x="540" y="364" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">4 fan sections,</text>
+<text x="540" y="388" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">one character each</text>
+<text x="540" y="412" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">plain 当心 centre disc</text>
+</svg>

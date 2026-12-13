@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" width="720" height="840">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">满洲窗 Manzhou window: elevation and glass</text>
+<rect x="28" y="88" width="324" height="324" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2.5"/>
+<rect x="44" y="104" width="92" height="92" fill="#7fa2c4" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="144" y="104" width="92" height="92" fill="#f3efe6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="244" y="104" width="92" height="92" fill="#7fa2c4" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="44" y="204" width="92" height="92" fill="#f3efe6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="144" y="204" width="92" height="92" fill="#7fa2c4" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="244" y="204" width="92" height="92" fill="#f3efe6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="44" y="304" width="92" height="92" fill="#7fa2c4" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="144" y="304" width="92" height="92" fill="#f3efe6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="244" y="304" width="92" height="92" fill="#7fa2c4" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="190.0" cy="250.0" r="32" fill="#c9605a" stroke="#3a2f25" stroke-width="2.5"/>
+<line x1="190.0" y1="70" x2="190.0" y2="422" stroke="#3a2f25" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="198.0" y="66" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">mirror axis</text>
+<text x="28" y="456" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">方斗组合</text>
+<text x="28" y="478" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">square-cell set, 3 x 3 sashes</text>
+<text x="420" y="110" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">棂条</text>
+<text x="420" y="132" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">muntin (wood bar)</text>
+<line x1="414" y1="128" x2="345" y2="200" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="345" cy="200" r="3" fill="#3a2f25"/>
+<text x="420" y="215" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">套色玻璃</text>
+<text x="420" y="237" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">coloured glass pane</text>
+<line x1="414" y1="235" x2="290.0" y2="150.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="290.0" cy="150.0" r="3" fill="#3a2f25"/>
+<text x="420" y="320" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">中心纹样</text>
+<text x="420" y="342" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">etched central motif</text>
+<line x1="414" y1="330" x2="216.0" y2="258.0" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="216.0" cy="258.0" r="3" fill="#3a2f25"/>
+<text x="30" y="565" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">section through one pane (thickness exaggerated)</text>
+<rect x="60" y="660" width="300" height="36" fill="#f3efe6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="60" y="651" width="300" height="9" fill="#c9605a" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="140" y="651" width="60" height="9" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="420" y="600" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">彩色罩层 0.1 mm</text>
+<text x="420" y="622" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">colour overlay (red has gold)</text>
+<line x1="414" y1="615" x2="300" y2="655" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="300" cy="655" r="3" fill="#3a2f25"/>
+<text x="420" y="670" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">玻璃 ~3 mm</text>
+<text x="420" y="692" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">imported, cylinder-blown</text>
+<line x1="414" y1="682" x2="340" y2="685" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="340" cy="685" r="3" fill="#3a2f25"/>
+<text x="420" y="740" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">蚀刻 0.01-0.2 mm</text>
+<text x="420" y="762" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">etched away by acid</text>
+<line x1="414" y1="752" x2="170" y2="656" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="170" cy="656" r="3" fill="#3a2f25"/>
+</svg>

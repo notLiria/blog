@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<path d="M40,20 L360,20 Q360,70 200.0,70 Q40,70 40,20 Z" fill="#d9e6ea" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="40" y="80" width="320" height="40" fill="#f3ecdd" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="70" y="134" width="260" height="56" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="156.66666666666669" y1="134" x2="156.66666666666669" y2="190" stroke="#3a2f25" stroke-width="1"/>
+<line x1="243.33333333333334" y1="134" x2="243.33333333333334" y2="190" stroke="#3a2f25" stroke-width="1"/>
+<rect x="44" y="142" width="22" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="334" y="142" width="22" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="70" y="190" width="260" height="70" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="70" y="190" width="26" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="304" y="190" width="26" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="70" y="260" width="260" height="76" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="156.66666666666669" y1="260" x2="156.66666666666669" y2="336" stroke="#3a2f25" stroke-width="1"/>
+<line x1="243.33333333333334" y1="260" x2="243.33333333333334" y2="336" stroke="#3a2f25" stroke-width="1"/>
+<rect x="70" y="336" width="260" height="70" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="70" y="336" width="26" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="304" y="336" width="26" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="70" y="406" width="260" height="80" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="156.66666666666669" y1="406" x2="156.66666666666669" y2="486" stroke="#3a2f25" stroke-width="1"/>
+<line x1="243.33333333333334" y1="406" x2="243.33333333333334" y2="486" stroke="#3a2f25" stroke-width="1"/>
+<rect x="184.0" y="434" width="32" height="24" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="200.0" y1="14" x2="200.0" y2="508" stroke="#3a2f25" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="392" y="30" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">风水塘</text>
+<text x="392" y="54" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">pond</text>
+<line x1="384" y1="36" x2="344" y2="40" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="344" cy="40" r="3" fill="#3a2f25"/>
+<text x="392" y="84" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">广场</text>
+<text x="392" y="108" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plaza</text>
+<line x1="384" y1="92" x2="354" y2="100" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="354" cy="100" r="3" fill="#3a2f25"/>
+<text x="392" y="142" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">头门</text>
+<text x="392" y="166" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">head gate</text>
+<line x1="384" y1="150" x2="320" y2="158" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="320" cy="158" r="3" fill="#3a2f25"/>
+<text x="392" y="212" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">钓鱼台  廊</text>
+<text x="392" y="236" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">fishing platform; corridor</text>
+<line x1="384" y1="214" x2="345" y2="168" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="345" cy="168" r="3" fill="#3a2f25"/>
+<line x1="384" y1="222" x2="318" y2="225" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="318" cy="225" r="3" fill="#3a2f25"/>
+<text x="392" y="276" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">中堂</text>
+<text x="392" y="300" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">middle hall (meetings)</text>
+<line x1="384" y1="284" x2="320" y2="298" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="320" cy="298" r="3" fill="#3a2f25"/>
+<text x="392" y="352" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">天井</text>
+<text x="392" y="376" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">courtyard</text>
+<line x1="384" y1="360" x2="290" y2="372" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="290" cy="372" r="3" fill="#3a2f25"/>
+<text x="392" y="418" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">后寝</text>
+<text x="392" y="442" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">rear chamber, tablets</text>
+<line x1="384" y1="426" x2="216.0" y2="450" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="216.0" cy="450" r="3" fill="#3a2f25"/>
+<text x="20" y="540" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">plan, no scale: three bays wide, three halls deep (三开三进)</text>
+<text x="20" y="566" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">after the CSSN Panyu description</text>
+</svg>

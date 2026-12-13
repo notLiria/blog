@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" width="720" height="800">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">甲  一扇格子门    A  One door leaf</text>
+<rect x="50" y="50" width="170" height="440" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="62" y="62" width="146" height="220" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="91" y1="62" x2="91" y2="282" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="120" y1="62" x2="120" y2="282" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="150" y1="62" x2="150" y2="282" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="179" y1="62" x2="179" y2="282" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="62" y1="93" x2="208" y2="93" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="62" y1="125" x2="208" y2="125" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="62" y1="156" x2="208" y2="156" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="62" y1="188" x2="208" y2="188" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="62" y1="219" x2="208" y2="219" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="62" y1="251" x2="208" y2="251" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="135.0" cy="172.0" r="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="62" y="292" width="146" height="34" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="62" y="336" width="146" height="142" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<circle cx="135.0" cy="407.0" r="32" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="290" y="100" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">格心</text>
+<text x="290" y="122" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lattice heart: carved through</text>
+<line x1="284" y1="95" x2="188" y2="102" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="188" cy="102" r="3" fill="#3a2f25"/>
+<text x="290" y="258" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">中绦环板</text>
+<text x="290" y="280" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">middle band: relief</text>
+<line x1="284" y1="253" x2="198" y2="309" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="198" cy="309" r="3" fill="#3a2f25"/>
+<text x="290" y="358" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">裙板</text>
+<text x="290" y="380" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">skirt panel: relief</text>
+<line x1="284" y1="353" x2="188" y2="376" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="188" cy="376" r="3" fill="#3a2f25"/>
+<text x="290" y="450" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">三合六扇: six such leaves</text>
+<text x="290" y="474" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">across the hall front</text>
+<text x="20" y="545" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">乙  透漏雕的层次    B  Openwork layers, seen from the side</text>
+<rect x="150" y="580" width="30" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="150" y="592" width="30" height="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="150" y="644" width="30" height="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="300" y="580" width="30" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="300" y="600" width="30" height="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="300" y="652" width="30" height="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="450" y="580" width="30" height="110" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="450" y="608" width="30" height="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="450" y="660" width="30" height="22" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="640" y1="612" x2="90" y2="612" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M96,605 L86,612 L96,619" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="640" y1="664" x2="90" y2="664" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M96,657 L86,664 L96,671" fill="none" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="640" y="572" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">光 light</text>
+<text x="70" y="572" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">看 viewer</text>
+<text x="165" y="728" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">前景</text>
+<text x="165" y="750" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">front</text>
+<text x="315" y="728" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">中景</text>
+<text x="315" y="750" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">middle</text>
+<text x="465" y="728" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">背景</text>
+<text x="465" y="750" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">back</text>
+<text x="360" y="786" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">3 to 5 planes usual; planes are undercut so light passes</text>
+</svg>

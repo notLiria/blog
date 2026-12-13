@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="28" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">壁藏 wall cabinet, 19 chi tall (Fashi 卷十一)</text>
+<rect x="100.0" y="413.0" width="300" height="57.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="400.0" y1="441.5" x2="482" y2="441.5" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="400.0" cy="441.5" r="2.5" fill="#3a2f25"/>
+<text x="490" y="439.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">帐坐 Base</text>
+<text x="490" y="461.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">3 chi = 936 mm</text>
+<rect x="125.0" y="261.0" width="250" height="152.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="154" y="275.0" width="52" height="124.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="224" y="275.0" width="52" height="124.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="294" y="275.0" width="52" height="124.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="375.0" y1="337.0" x2="482" y2="337.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="375.0" cy="337.0" r="2.5" fill="#3a2f25"/>
+<text x="490" y="335.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">帐身 Body</text>
+<text x="490" y="357.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">8 chi = 2496 mm</text>
+<rect x="100.0" y="223.0" width="300" height="38.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="112" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="155" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="198" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="241" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="284" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="327" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="370" y="227.0" width="18" height="30.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="400.0" y1="242.0" x2="482" y2="264.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="400.0" cy="242.0" r="2.5" fill="#3a2f25"/>
+<text x="490" y="262.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">腰檐 Waist eave</text>
+<text x="490" y="284.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">2 chi = 624 mm</text>
+<rect x="120.0" y="204.0" width="260" height="19.0" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="130" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="167" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="204" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="241" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="278" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="315" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="352" y="208.0" width="18" height="11.0" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="380.0" y1="213.5" x2="482" y2="203.5" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="380.0" cy="213.5" r="2.5" fill="#3a2f25"/>
+<text x="490" y="201.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">平坐 Balcony</text>
+<text x="490" y="223.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">1 chi = 312 mm</text>
+<rect x="180.0" y="109.0" width="140" height="95.0" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M179,151.75 L205,117.0 L231,151.75 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M224,151.75 L250,117.0 L276,151.75 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M269,151.75 L295,117.0 L321,151.75 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="320.0" y1="156.5" x2="482" y2="126.5" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="320.0" cy="156.5" r="2.5" fill="#3a2f25"/>
+<text x="490" y="124.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">天宫楼阁 Pavilions</text>
+<text x="490" y="146.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">5 chi = 1560 mm</text>
+<line x1="80" y1="470" x2="420" y2="470" stroke="#3a2f25" stroke-width="2"/>
+<line x1="40" y1="109.0" x2="40" y2="470" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="32" y1="109.0" x2="48" y2="109.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="32" y1="470" x2="48" y2="470" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="56" y="289.5" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">19 chi</text>
+</svg>

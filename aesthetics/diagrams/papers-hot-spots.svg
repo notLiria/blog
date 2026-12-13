@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="150" y="350" width="60" height="70" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="150" y="340" width="60" height="10" fill="#fffdf8" stroke="#3a2f25" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="115" y="290" width="130" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="245" width="300" height="45" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="30" y="215" width="50" height="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="150" y="215" width="60" height="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="280" y="215" width="50" height="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="40" y="175" width="280" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="40" y="150" width="50" height="25" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="150" y="150" width="60" height="25" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="270" y="150" width="50" height="25" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="15" y="120" width="330" height="30" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<ellipse cx="180" cy="290" rx="70" ry="14" fill="none" stroke="#c8553d" stroke-width="3"/>
+<line x1="265" y1="290" x2="250" y2="290" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="250" cy="290" r="3.5" fill="#c8553d" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="387" cy="134" r="13" fill="#c8553d" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="387" y="141" font-size="18" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#fff" font-weight="bold" style="stroke:none">1</text>
+<text x="411" y="140" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">枋  tie-timbers</text>
+<text x="411" y="164" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">stiffer along the beam</text>
+<line x1="395" y1="135" x2="346" y2="135" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="346" cy="135" r="3.5" fill="#c8553d" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="387" cy="219" r="13" fill="#c8553d" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="387" y="226" font-size="18" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#fff" font-weight="bold" style="stroke:none">2</text>
+<text x="411" y="225" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">层间滑移</text>
+<text x="411" y="249" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">layers slide first</text>
+<line x1="395" y1="220" x2="330" y2="230" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="330" cy="230" r="3.5" fill="#c8553d" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="387" cy="304" r="13" fill="#c8553d" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="387" y="311" font-size="18" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#fff" font-weight="bold" style="stroke:none">3</text>
+<text x="411" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">栌斗–华栱 crossing</text>
+<text x="411" y="334" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">peak stress 27.4 and 18.8 MPa</text>
+<line x1="395" y1="305" x2="255" y2="292" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="255" cy="292" r="3.5" fill="#c8553d" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="387" cy="389" r="13" fill="#c8553d" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="387" y="396" font-size="18" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#fff" font-weight="bold" style="stroke:none">4</text>
+<text x="411" y="395" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">栌斗 seat gap</text>
+<text x="411" y="419" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">stiffness dips, then recovers</text>
+<line x1="395" y1="390" x2="212" y2="345" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="212" cy="345" r="3.5" fill="#c8553d" stroke="#3a2f25" stroke-width="1"/>
+<text x="20" y="28" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Where the tests look: a column-head bracket set</text>
+</svg>

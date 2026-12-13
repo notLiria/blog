@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>藏式柱头 Tibetan column head with bracket tiers</title>
+
+<meta name="claude:search" content="3D model of the Tibetan column head with bracket tiers (藏式柱头): take it apart, cut a section through it and read each part&#x27;s name and role.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@600;700&display=swap">
+<link rel="stylesheet" href="../atlas.css"><script src="../lightbox.js" defer></script><script src="../filter.js" defer></script>
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span>中华</span>美学图谱</a><nav><a href="../index.html">Topics</a><a href="../models.html" class=on>3D models</a><a href="../patterns.html">Patterns</a><a href="../reading.html">All reading</a><a href="../eras.html">Eras</a></nav></div></header>
+<div class="disclaimer"><div class="wrap">For information and entertainment only, not for commercial use. The research may contain mistakes. <a href="#disclaimer">Disclaimer</a></div></div><main class="wrap">
+<h1>藏式柱头<span class="en">Tibetan column head with bracket tiers · <i>Zàngshì zhùtóu</i></span></h1>
+<p class="lede">A Tibetan column head built up in tiers: tapering column, carved seat block, a short ingot-shaped bracket, a long bracket with scalloped ends, then the beams and a row of rafters. Hardwood dowels stack the tiers. No tie-beam or brackets cross the column: the long bracket alone widens its head.</p>
+<p class="meta">Tibetan building, traditional (drawing 图12-3-27). 32 pieces. <span class="meta">Model units: mm.</span></p>
+<div class="plate" id="viewer"><p class="muted" style="padding:20px">Loading the 3D model…</p></div>
+
+<div class="cols"><div><h2>Notes</h2><p>Numbers from the exploded drawing and section 44: column about 2.2 m, spacing 200-220 cm, short bracket 40-55 cm long, long bracket 110-150 cm long, beam 20 cm square. <b>Estimates:</b> column base and head widths (300 / 240), seat block size and dish depth, bracket heights at the ends, scallop count and depth, dowel size, rafter size and spacing, and the 70 cm beam stubs.</p><p>Simplified to one beam line: in a real room the rafters rest on several parallel beams; here one beam line carries them, so read the rafters as running on to the next row.</p></div>
+<div>
+<h3>Read more</h3><ul><li><a href="../sections/tibetan-building.html">44 - 藏式建筑 Tibetan building: timber frame, brushwood parapet, black window frames and gilded roofs</a></li></ul><h3>Sources</h3><ul class="src"><li>图12-3-27 柱子结构 (section 44, photo 06)</li></ul></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
+<script type="module">
+import {mountViewer} from '../atlas.js';
+const el = document.getElementById('viewer');
+// the model is fetched, not inlined: the page stays small and the browser caches the model between visits
+fetch('../data/zang_zhutou.json').then(r => r.json()).then(d => mountViewer(el, d))
+  .catch(e => { el.innerHTML = '<p style="padding:20px">The 3D viewer could not start: ' + String(e).replace(/[<&]/g, '') + '</p>'; });
+</script></main>
+<footer><div class="wrap">Hua Sheng Studio reference atlas. Research gathered December 2026 from the sources listed on each page; items marked unverified, (M) or (?) still need checking against the primary texts. Models are built in code from those numbers.<p id="disclaimer" class="disc"><b>Disclaimer.</b> Everything on this site is provided for general information and entertainment only, as is, with no warranty of any kind. It is not professional, historical, engineering or legal advice: facts, dates, measurements and models may be wrong, incomplete or out of date, and many are marked as unverified. Do not rely on it for any decision, building work or product. Use is for personal, non-commercial purposes only; the text, drawings and models may not be sold or used commercially. Pictures belong to their owners and are credited on each page; ask them before reusing one. No affiliation with or endorsement by any museum, publisher or source cited is implied.</p></div></footer>
+</body></html>

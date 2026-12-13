@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:4px;stroke-linejoin:round}</style>
+<polygon points="92,252 150,238 150,214 220,196 220,172 300,150 360,108 420,150 500,172 500,196 570,214 570,238 628,252 628,330 92,330" fill="#fbf7ee" stroke="#3a2f25" stroke-width="2"/>
+<line x1="420" y1="147" x2="500" y2="169" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="420" y1="159" x2="500" y2="181" stroke="#3a2f25" stroke-width="1"/>
+<line x1="420" y1="164" x2="500" y2="186" stroke="#3a2f25" stroke-width="1"/>
+<line x1="420" y1="169" x2="500" y2="191" stroke="#3a2f25" stroke-width="1"/>
+<line x1="500" y1="193" x2="570" y2="211" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="500" y1="205" x2="570" y2="223" stroke="#3a2f25" stroke-width="1"/>
+<line x1="500" y1="210" x2="570" y2="228" stroke="#3a2f25" stroke-width="1"/>
+<line x1="500" y1="215" x2="570" y2="233" stroke="#3a2f25" stroke-width="1"/>
+<line x1="570" y1="235" x2="628" y2="249" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="570" y1="247" x2="628" y2="261" stroke="#3a2f25" stroke-width="1"/>
+<line x1="570" y1="252" x2="628" y2="266" stroke="#3a2f25" stroke-width="1"/>
+<line x1="570" y1="257" x2="628" y2="271" stroke="#3a2f25" stroke-width="1"/>
+<line x1="300" y1="147" x2="220" y2="169" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="300" y1="159" x2="220" y2="181" stroke="#3a2f25" stroke-width="1"/>
+<line x1="300" y1="164" x2="220" y2="186" stroke="#3a2f25" stroke-width="1"/>
+<line x1="300" y1="169" x2="220" y2="191" stroke="#3a2f25" stroke-width="1"/>
+<line x1="220" y1="193" x2="150" y2="211" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="220" y1="205" x2="150" y2="223" stroke="#3a2f25" stroke-width="1"/>
+<line x1="220" y1="210" x2="150" y2="228" stroke="#3a2f25" stroke-width="1"/>
+<line x1="220" y1="215" x2="150" y2="233" stroke="#3a2f25" stroke-width="1"/>
+<line x1="150" y1="235" x2="92" y2="249" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="150" y1="247" x2="92" y2="261" stroke="#3a2f25" stroke-width="1"/>
+<line x1="150" y1="252" x2="92" y2="266" stroke="#3a2f25" stroke-width="1"/>
+<line x1="150" y1="257" x2="92" y2="271" stroke="#3a2f25" stroke-width="1"/>
+<line x1="300" y1="150" x2="360" y2="105" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<line x1="420" y1="150" x2="360" y2="105" stroke="#6b6258" stroke-width="7" stroke-linecap="round"/>
+<path d="M486,166 Q500,166 502,148 Q508,166 504,176 L486,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M556,208 Q570,208 572,190 Q578,208 574,218 L556,218 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M614,246 Q628,246 630,228 Q636,246 632,256 L614,256 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M234,166 Q220,166 218,148 Q212,166 216,176 L234,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M164,208 Q150,208 148,190 Q142,208 146,218 L164,218 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M106,246 Q92,246 90,228 Q84,246 88,256 L106,256 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="460.0" y="131.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">1</text>
+<text x="535.0" y="175.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">2</text>
+<text x="599.0" y="215.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">3</text>
+<line x1="40" y1="330" x2="680" y2="330" stroke="#3a2f25" stroke-width="2"/>
+<text x="20" y="36" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">座头</text>
+<text x="20" y="60" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">seat, the 'head'</text>
+<line x1="70" y1="96" x2="152" y2="222" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="152" cy="222" r="3" fill="#3a2f25"/>
+<text x="700" y="36" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">小青瓦</text>
+<text x="700" y="60" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">small grey tiles</text>
+<line x1="660" y1="90" x2="470" y2="161" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="470" cy="161" r="3" fill="#3a2f25"/>
+<text x="700" y="366" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="end">三线排檐砖</text>
+<text x="700" y="390" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">three eave-brick courses</text>
+<line x1="600" y1="346" x2="600" y2="262" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="600" cy="262" r="3" fill="#3a2f25"/>
+<text x="20" y="366" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="start">白墙</text>
+<text x="20" y="390" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">white lime wall</text>
+<line x1="110" y1="346" x2="150" y2="290" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="150" cy="290" r="3" fill="#3a2f25"/>
+<text x="360" y="36" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">叠</text>
+<text x="360" y="60" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">tiers, 1 to 5 a side (3 shown)</text>
+<line x1="30" y1="418" x2="690" y2="418" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="360" y="452" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">五种座头  five kinds of head</text>
+<rect x="48" y="526" width="52" height="14" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M48,526 L48,518 L100,518 L100,526" fill="#6b6258" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="192" y="526" width="52" height="14" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="198" y="488" width="40" height="38" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<path d="M208,498 h20 M208,507 h20 M208,498 v18 M218,498 v18 M228,498 v18 M208,516 h20" stroke="#3a2f25" stroke-width="1" fill="none"/>
+<rect x="336" y="526" width="52" height="14" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M354,526 L332,484 Q352,492 362,500 Q372,492 392,484 L370,526 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="480" y="526" width="52" height="14" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<path d="M486,526 L486,506 Q484,488 502,486 Q514,486 516,496 Q508,496 510,504 Q530,500 528,526 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<circle cx="500" cy="496" r="2" fill="#3a2f25"/>
+<rect x="624" y="526" width="52" height="14" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<g transform="rotate(-30 650 526)"><rect x="641" y="478" width="18" height="48" rx="3" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/></g>
+<text x="74" y="566" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">无座头</text>
+<text x="74" y="588" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">plain</text>
+<text x="218" y="566" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">印斗式</text>
+<text x="218" y="588" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">seal-box</text>
+<text x="362" y="566" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">鹊尾式</text>
+<text x="362" y="588" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">magpie tail</text>
+<text x="506" y="566" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">坐吻式</text>
+<text x="506" y="588" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">beast kiss</text>
+<text x="650" y="566" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold" text-anchor="middle">朝笏式</text>
+<text x="650" y="588" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">court tablet</text>
+</svg>

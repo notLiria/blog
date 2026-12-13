@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">The five 栱 arms: lengths to scale (height is not)</text>
+<polygon points="47.2,70.0 672.8,70.0 672.8,83.6 652.4,88.7 632.0,93.8 611.6,98.9 591.2,104.0 128.8,104.0 108.4,98.9 88.0,93.8 67.6,88.7 47.2,83.6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="360" y1="64" x2="360" y2="110" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="47.19999999999999" y="62" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">慢栱 long arm 92</text>
+<text x="672.8" y="62" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">4 × 3</text>
+<polygon points="115.2,150.0 604.8,150.0 604.8,163.6 577.6,168.7 550.4,173.8 523.2,178.9 496.0,184.0 224.0,184.0 196.8,178.9 169.6,173.8 142.4,168.7 115.2,163.6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="360" y1="144" x2="360" y2="190" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="115.20000000000002" y="142" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">华栱 projecting arm 72</text>
+<text x="604.8" y="142" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">4 × 4</text>
+<polygon points="115.2,230.0 604.8,230.0 604.8,243.6 577.6,247.7 550.4,251.8 523.2,255.8 496.0,259.9 468.8,264.0 251.2,264.0 224.0,259.9 196.8,255.8 169.6,251.8 142.4,247.7 115.2,243.6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="360" y1="224" x2="360" y2="270" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="115.20000000000002" y="222" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">令栱 outer cross arm 72</text>
+<text x="604.8" y="222" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">5 × 4</text>
+<polygon points="149.2,310.0 570.8,310.0 570.8,323.6 547.0,328.7 523.2,333.8 499.4,338.9 475.6,344.0 244.4,344.0 220.6,338.9 196.8,333.8 173.0,328.7 149.2,323.6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="360" y1="304" x2="360" y2="350" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="149.20000000000002" y="302" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">泥道栱 wall arm 62</text>
+<text x="570.8" y="302" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">4 × 3.5</text>
+<polygon points="149.2,390.0 570.8,390.0 570.8,403.6 543.6,408.7 516.4,413.8 489.2,418.9 462.0,424.0 258.0,424.0 230.8,418.9 203.6,413.8 176.4,408.7 149.2,403.6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="360" y1="384" x2="360" y2="430" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="149.20000000000002" y="382" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">瓜子栱 step arm 62</text>
+<text x="570.8" y="382" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="end">4 × 4</text>
+<line x1="258.0" y1="474" x2="462.0" y2="474" stroke="#3a2f25" stroke-width="3"/>
+<line x1="258.0" y1="466" x2="258.0" y2="482" stroke="#3a2f25" stroke-width="2"/>
+<line x1="462.0" y1="466" x2="462.0" y2="482" stroke="#3a2f25" stroke-width="2"/>
+<text x="360" y="508" font-size="18" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">30 分 = longest 跳 step</text>
+<text x="360" y="532" font-size="16" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="middle">right: facets × facet length (分); dashed: centre</text>
+</svg>

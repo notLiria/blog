@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<polygon points="254,40 250,50 246,60 242,70 238,80 234,90 230,100 229,110 229,120 228,130 227,140 227,150 226,160 231,170 236,180 240,190 245,200 250,210 258,220 266,230 274,240 282,250 290,260 293,270 295,280 298,290 300,300 303,310 305,320 308,330 307,340 306,350 305,360 305,370 304,380 303,390 302,400 298,410 295,420 291,430 287,440 284,450 280,460 275,470 270,480 266,490 261,500 256,510 253,520 250,530 130,530 127,520 124,510 119,500 114,490 110,480 105,470 100,460 96,450 93,440 89,430 85,420 82,410 78,400 77,390 76,380 75,370 75,360 74,350 73,340 72,330 75,320 77,310 80,300 82,290 85,280 87,270 90,260 98,250 106,240 114,230 122,220 130,210 135,200 140,190 144,180 149,170 154,160 153,150 153,140 152,130 151,120 151,110 150,100 146,90 142,80 138,70 134,60 130,50 126,40" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="126,40 130,50 134,60 135,62 245,62 246,60 250,50 254,40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="135,62 139,72 143,82 147,92 148,96 232,96 233,92 237,82 241,72 245,62" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="148,96 150,106 151,116 152,126 152,136 153,146 154,156 151,166 146,176 144,180 236,180 234,176 229,166 226,156 227,146 228,136 228,126 229,116 230,106 232,96" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="144,180 140,190 135,200 130,210 122,220 114,230 106,240 98,250 98,250 282,250 282,250 274,240 266,230 258,220 250,210 245,200 240,190 236,180" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="98,250 90,260 87,270 85,280 82,290 80,300 77,310 75,320 72,330 73,340 74,350 75,360 75,370 76,380 77,390 78,400 82,410 85,420 85,420 295,420 295,420 298,410 302,400 303,390 304,380 305,370 305,360 306,350 307,340 308,330 305,320 303,310 300,300 298,290 295,280 293,270 290,260 282,250" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="85,420 89,430 93,440 96,450 100,460 105,470 110,480 110,480 270,480 270,480 275,470 280,460 284,450 287,440 291,430 295,420" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="110,480 114,490 119,500 124,510 127,520 130,530 130,530 250,530 250,530 253,520 256,510 261,500 266,490 270,480" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<rect x="137" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="147" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="157" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="167" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="177" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="187" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="197" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="207" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="217" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="227" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="237" y="46" width="7" height="9" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M152,176 Q158,104 164,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M168,176 Q174,104 180,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M184,176 Q190,104 196,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M200,176 Q206,104 212,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M216,176 Q222,104 228,176 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M107,186 L129,186 L129,206 Q118,228 107,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M131,186 L153,186 L153,206 Q142,228 131,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M155,186 L177,186 L177,206 Q166,228 155,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M179,186 L201,186 L201,206 Q190,228 179,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M203,186 L225,186 L225,206 Q214,228 203,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M227,186 L249,186 L249,206 Q238,228 227,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M251,186 L273,186 L273,206 Q262,228 251,206 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<ellipse cx="190" cy="335" rx="62" ry="56" fill="none" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="190" y="341" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">picture</text>
+<path d="M107,474 L107,452 Q118,426 129,452 L129,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M131,474 L131,452 Q142,426 153,452 L153,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M155,474 L155,452 Q166,426 177,452 L177,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M179,474 L179,452 Q190,426 201,452 L201,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M203,474 L203,452 Q214,426 225,452 L225,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M227,474 L227,452 Q238,426 249,452 L249,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<path d="M251,474 L251,452 Q262,426 273,452 L273,474 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="138" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="150" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="162" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="174" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="186" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="198" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="210" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="222" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="234" y="496" width="8" height="10" fill="none" stroke="#3a2f25" stroke-width="1.2"/>
+<line x1="254" y1="51" x2="380" y2="40" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="254" cy="51" r="2.5" fill="#3a2f25"/>
+<text x="388" y="42" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">口沿 lip</text>
+<text x="388" y="64" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">回纹 fret, wave, ruyi</text>
+<line x1="232" y1="130" x2="380" y2="120" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="232" cy="130" r="2.5" fill="#3a2f25"/>
+<text x="388" y="122" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">颈 neck</text>
+<text x="388" y="144" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">蕉叶 plantain leaf</text>
+<line x1="258" y1="215" x2="380" y2="205" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="258" cy="215" r="2.5" fill="#3a2f25"/>
+<text x="388" y="207" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">肩 shoulder</text>
+<text x="388" y="229" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">如意云头 / 覆莲</text>
+<line x1="312" y1="335" x2="380" y2="305" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="312" cy="335" r="2.5" fill="#3a2f25"/>
+<text x="388" y="307" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">腹 body</text>
+<text x="388" y="329" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">the picture, 缠枝</text>
+<line x1="288" y1="450" x2="380" y2="430" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="288" cy="450" r="2.5" fill="#3a2f25"/>
+<text x="388" y="432" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">下腹 lower body</text>
+<text x="388" y="454" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">仰莲 lotus lappets</text>
+<line x1="262" y1="505" x2="380" y2="495" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="262" cy="505" r="2.5" fill="#3a2f25"/>
+<text x="388" y="497" font-size="21" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">足 foot</text>
+<text x="388" y="519" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">回纹, waves, rings</text>
+</svg>

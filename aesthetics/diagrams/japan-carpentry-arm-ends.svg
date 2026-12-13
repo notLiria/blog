@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">肘木 arm ends, side view (end at right)</text>
+<path d="M30,60 L300,60 L300,95.0 L286,95.0 Q250,130 190,130 L30,130 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="350" y="78" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">和様</text>
+<text x="350" y="102" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">wayō: vertical cut, small step</text>
+<line x1="345" y1="90" x2="292" y2="98.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="292" cy="98.0" r="3" fill="#3a2f25"/>
+<path d="M30,195 L300,195 L300,223.0 A42.0,42.0 0 0 1 258.0,265 L30,265 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="350" y="213" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">禅宗様</text>
+<text x="350" y="237" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Zen: quarter arc, smooth</text>
+<line x1="345" y1="225" x2="287.4" y2="252.4" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="287.4" cy="252.4" r="3" fill="#3a2f25"/>
+<text x="30" y="291" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">radius r = 0.6 h (my recipe)</text>
+<path d="M30,405 Q90,413 140,391 T240,391 C295,391 308,349.0 286,343 C266,329 244,351 260,365 Q230,345 190,351 T90,349 Q60,341 30,355 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="350" y="353" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">雲肘木</text>
+<text x="350" y="377" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">cloud arm: wave and scroll</text>
+<line x1="345" y1="365" x2="270" y2="359" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="270" cy="359" r="3" fill="#3a2f25"/>
+</svg>

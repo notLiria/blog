@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<rect x="370" y="30" width="148" height="60" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="522" y="30" width="148" height="60" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<rect x="453" y="100" width="14" height="24" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<rect x="573" y="100" width="14" height="24" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<path d="M410,135 L630,135 L670,195 L640,195 Q625,175 610,195 L430,195 Q415,175 400,195 L370,195 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="453" y="205" width="14" height="24" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<rect x="573" y="205" width="14" height="24" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<path d="M440,240 L600,240 L586,275 Q520,315 454,275 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="483" y="305" width="14" height="24" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<rect x="543" y="305" width="14" height="24" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<path d="M445,335 L595,335 L595,360 L572,360 L572,385 L468,385 L468,360 L445,360 Z" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M468,400 L572,400 L584,600 L456,600 Z" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<rect x="513" y="388" width="14" height="22" fill="#8a6a45" stroke="#3a2f25" stroke-width="2"/>
+<text x="10" y="55" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">梁</text>
+<text x="10" y="78" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Beam, in two pieces</text>
+<line x1="250" y1="52" x2="370" y2="60" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="370" cy="60" r="3" fill="#3a2f25"/>
+<text x="10" y="135" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">大弓木</text>
+<text x="10" y="158" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Long bracket</text>
+<line x1="230" y1="150" x2="395" y2="165" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="395" cy="165" r="3" fill="#3a2f25"/>
+<text x="10" y="225" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">硬木销</text>
+<text x="10" y="248" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Hardwood dowel</text>
+<line x1="230" y1="220" x2="453" y2="217" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="453" cy="217" r="3" fill="#3a2f25"/>
+<text x="10" y="285" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">元宝木</text>
+<text x="10" y="308" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Short bracket (小弓木)</text>
+<line x1="280" y1="285" x2="448" y2="265" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="448" cy="265" r="3" fill="#3a2f25"/>
+<text x="10" y="360" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">栌斗</text>
+<text x="10" y="383" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Seat block</text>
+<line x1="160" y1="360" x2="445" y2="348" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="445" cy="348" r="3" fill="#3a2f25"/>
+<text x="10" y="470" font-size="21" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">柱</text>
+<text x="10" y="493" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Column, thick end down</text>
+<line x1="190" y1="470" x2="462" y2="480" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="462" cy="480" r="3" fill="#3a2f25"/>
+</svg>

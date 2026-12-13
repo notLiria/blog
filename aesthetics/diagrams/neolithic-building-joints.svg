@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<polygon points="120,20 260,20 260,60 212,60 212,70 168,70 168,60 120,60" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="168,60 212,60 212,70 168,70" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="156,92 176,92 176,78 204,78 204,92 224,92 224,135 156,135" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="190" y="162" text-anchor="middle" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">柱头榫</text>
+<text x="190" y="188" text-anchor="middle" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">post-head tenon</text>
+<polygon points="560,15 610,15 610,135 560,135" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="560,60 576,60 576,90 560,90" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="430,48 516,48 516,60 532,60 532,90 516,90 516,102 430,102" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="540" y="162" text-anchor="middle" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">梁头榫</text>
+<text x="540" y="188" text-anchor="middle" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">beam-head tenon</text>
+<polygon points="204,230 270,230 270,345 204,345" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="204,272 224,260 224,315 204,303" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="70,265 156,265 156,277 180,260 180,315 156,298 156,310 70,310" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="190" y="372" text-anchor="middle" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">燕尾榫</text>
+<text x="190" y="398" text-anchor="middle" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">dovetail</text>
+<polygon points="560,225 610,225 610,345 560,345" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="560,250 574,250 574,272 560,272" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="560,298 574,298 574,320 560,320" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="420,240 516,240 516,250 532,250 532,272 516,272 516,298 532,298 532,320 516,320 516,330 420,330" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<text x="540" y="372" text-anchor="middle" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">双凸榫</text>
+<text x="540" y="398" text-anchor="middle" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">double tenon</text>
+<polygon points="60,450 166,450 166,478 182,478 182,502 166,502 166,530 60,530" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="250,450 340,450 340,530 250,530 250,502 234,502 234,478 250,478" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="234,478 250,478 250,502 234,502" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="190" y="582" text-anchor="middle" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">企口板</text>
+<text x="190" y="608" text-anchor="middle" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">tongue-and-groove boards</text>
+<polygon points="530,435 620,435 620,555 530,555" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="530,478 556,478 556,512 530,512" fill="#fffdf8" stroke="#3a2f25" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="390,466 480,466 480,478 506,478 506,512 480,512 480,524 390,524" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="493" cy="495" r="6" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="543" cy="495" r="6" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<line x1="493" y1="495" x2="543" y2="495" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="540" y="582" text-anchor="middle" font-size="22" font-weight="bold" font-family="Noto Serif SC, serif" fill="#3a2f25">带销钉孔榫</text>
+<text x="540" y="608" text-anchor="middle" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">tenon with pin hole</text>
+</svg>

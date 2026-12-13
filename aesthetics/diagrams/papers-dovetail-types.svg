@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="180" y="30" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Type 1: at the column top</text>
+<polygon points="130,170 250,170 250,420 130,420" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="30,200 130,200 130,260 30,260" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="130,215 200,200 200,260 130,245" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="120,140 260,140 260,170 120,170" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<line x1="190" y1="62" x2="190" y2="120" stroke="#c8553d" stroke-width="3"/>
+<polygon points="190,134 178,114 202,114" fill="#c8553d"/>
+<text x="190" y="56" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25">weight holds it down</text>
+<text x="20" y="300" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">dovetail tenon</text>
+<text x="20" y="322" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">drops in from above</text>
+<line x1="70" y1="280" x2="165" y2="235" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="165" cy="235" r="3" fill="#3a2f25"/>
+<text x="20" y="400" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">column 柱</text>
+<text x="540" y="30" font-size="20" text-anchor="middle" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">Type 2: below the column top</text>
+<polygon points="490,170 610,170 610,420 490,420" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="390,300 490,300 490,360 390,360" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<polygon points="490,315 560,300 560,360 490,345" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="490" y="250" width="80" height="50" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon points="525,262 560,262 560,300 525,300" fill="#c8553d" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="580" y="270" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">wedge 楔</text>
+<line x1="575" y1="262" x2="555" y2="275" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="555" cy="275" r="3" fill="#3a2f25"/>
+<text x="390" y="400" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">wide upper slot passes the tenon</text>
+<line x1="520" y1="384" x2="520" y2="308" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="520" cy="308" r="3" fill="#3a2f25"/>
+<text x="390" y="150" font-size="20" text-anchor="start" font-family="Noto Serif SC, serif" fill="#3a2f25">column 柱</text>
+</svg>

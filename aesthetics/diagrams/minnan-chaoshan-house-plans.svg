@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" width="720" height="760">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="30" y="28" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">潮汕民居平面 Chaoshan plans (gate at the bottom)</text>
+<rect x="110" y="60" width="30" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="230" y="60" width="30" height="80" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="140" y="60" width="90" height="50" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<rect x="140" y="110" width="30" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="170" y="110" width="30" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="200" y="110" width="30" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="300" y="60" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">下山虎</text>
+<text x="300" y="84" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Tiger descending</text>
+<text x="300" y="118" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">3-bay hall, small court</text>
+<text x="300" y="144" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">天井 court, 伸手 wings</text>
+<line x1="185" y1="85" x2="290" y2="138" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="185" cy="85" r="3" fill="#3a2f25"/>
+<rect x="110" y="250" width="50" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="110" y="340" width="50" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="160" y="250" width="50" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="160" y="340" width="50" height="50" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="210" y="250" width="50" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="210" y="340" width="50" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="110" y="290" width="50" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="210" y="290" width="50" height="50" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="160" y="290" width="50" height="50" fill="#fffdf8" stroke="#3a2f25" stroke-width="1.2"/>
+<text x="300" y="260" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">四点金</text>
+<text x="300" y="284" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Four points of gold</text>
+<text x="300" y="310" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">nine cells, two ranks</text>
+<text x="300" y="336" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">around a central court</text>
+<line x1="185" y1="315" x2="290" y2="330" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="185" cy="315" r="3" fill="#3a2f25"/>
+<rect x="60" y="460" width="200" height="250" fill="#fffdf8" stroke="#3a2f25" stroke-width="2"/>
+<rect x="70" y="470" width="180" height="30" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="70" y="510" width="40" height="150" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="210" y="510" width="40" height="150" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="120" y="510" width="80" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="120" y="560" width="80" height="40" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.8"/>
+<rect x="120" y="610" width="80" height="40" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.8"/>
+<text x="300" y="470" font-size="22" font-family="Noto Serif SC, serif" fill="#3a2f25" font-weight="bold">驷马拖车</text>
+<text x="300" y="494" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">Four horses, one cart</text>
+<text x="300" y="528" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">三厅 three halls</text>
+<text x="300" y="554" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">厝包 rear annex</text>
+<text x="300" y="580" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">从厝 side wings</text>
+<text x="300" y="606" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25">阳埕 front yard</text>
+<line x1="200" y1="580" x2="290" y2="522" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="200" cy="580" r="3" fill="#3a2f25"/>
+<line x1="240" y1="485" x2="290" y2="548" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="240" cy="485" r="3" fill="#3a2f25"/>
+<line x1="230" y1="610" x2="290" y2="574" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="230" cy="610" r="3" fill="#3a2f25"/>
+<line x1="240" y1="685" x2="290" y2="600" stroke="#3a2f25" stroke-width="1.2"/>
+<circle cx="240" cy="685" r="3" fill="#3a2f25"/>
+</svg>
