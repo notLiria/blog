@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>thumb</title>
+<style>html,body{margin:0;height:100%;background:#1b1d1c}#v{position:absolute;inset:0}.av-stage{position:absolute;inset:0}.av-labels,.av-hint{display:none}canvas{width:100%;height:100%}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
+</head><body><div id="v"></div>
+<script type="module">
+import {mountViewer} from './atlas.js';
+const q = new URLSearchParams(location.search), id = q.get('m'), ex = parseFloat(q.get('e') ?? '0.45');
+fetch(`data/${id}.json`).then(r => r.json()).then(d => { mountViewer(document.getElementById('v'), d, {compact: true, explode: ex, labels: false}); setTimeout(() => document.title = 'ready', 600); });
+</script></body></html>

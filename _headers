@@ -2,8 +2,13 @@
   X-Frame-Options: DENY
   X-XSS-Protection: 1; mode=block
   X-Content-Type-Options: nosniff
-  Content-Security-Policy: script-src 'self'
   Referrer-Policy: same-origin
   Strict-Transport-Security: max-age=31536000
+/
+  Content-Security-Policy: script-src 'self'
+/index.html
+  Content-Security-Policy: script-src 'self'
+/aesthetics/*
+  Content-Security-Policy: script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net
 /static/*
   Cache-Control: "public, max-age=360000"
