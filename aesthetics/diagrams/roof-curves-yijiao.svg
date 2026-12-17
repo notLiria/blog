@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 750" width="720" height="750">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<text x="20" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">A  Plan, seen from above</text>
+<line x1="310.0" y1="210.0" x2="700.0" y2="210.0" stroke="#3a2f25" stroke-width="4"/>
+<line x1="330.0" y1="75.0" x2="330.0" y2="230.0" stroke="#3a2f25" stroke-width="4"/>
+<line x1="450.0" y1="210.0" x2="450.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="90.0" x2="230.0" y2="90.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="470.0" y1="210.0" x2="470.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="70.0" x2="230.0" y2="70.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="490.0" y1="210.0" x2="490.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="50.0" x2="230.0" y2="50.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="510.0" y1="210.0" x2="510.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="530.0" y1="210.0" x2="530.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="550.0" y1="210.0" x2="550.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="570.0" y1="210.0" x2="570.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="450.0" y1="310.0" x2="700.0" y2="310.0" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="230.0" y1="90.0" x2="230.0" y2="50.0" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="430.0" y1="210.0" x2="407.3" y2="310.5" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="110.0" x2="229.5" y2="132.7" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="410.0" y1="210.0" x2="364.7" y2="312.6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="130.0" x2="227.4" y2="175.3" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="390.0" y1="210.0" x2="322.0" y2="316.8" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="150.0" x2="223.2" y2="218.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="370.0" y1="210.0" x2="279.3" y2="323.6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="170.0" x2="216.4" y2="260.7" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="350.0" y1="210.0" x2="236.7" y2="333.2" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="190.0" x2="206.8" y2="303.3" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="330.0" y1="210.0" x2="215.6" y2="324.4" stroke="#3a2f25" stroke-width="11"/>
+<line x1="330.0" y1="210.0" x2="215.6" y2="324.4" stroke="#d4c2a0" stroke-width="8"/>
+<line x1="215.6" y1="324.4" x2="194.0" y2="346.0" stroke="#3a2f25" stroke-width="7"/>
+<line x1="215.6" y1="324.4" x2="194.0" y2="346.0" stroke="#e8dcc6" stroke-width="4"/>
+<rect x="321.0" y="201.0" width="18" height="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="230.0" cy="310.0" r="4" fill="#e8dcc6" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="230.0" y1="372.0" x2="194.0" y2="372.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="230.0" y1="364.0" x2="230.0" y2="380.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="194.0" y1="364.0" x2="194.0" y2="380.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="230.0" y1="316.0" x2="230.0" y2="364.0" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="194.0" y1="356.0" x2="194.0" y2="364.0" stroke="#3a2f25" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="44.0" y="404.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">冲三: 3 椽径 out</text>
+<text x="520" y="196.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">檐檩 eave purlin</text>
+<line x1="515" y1="190.0" x2="500" y2="210.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="500.0" cy="210.0" r="3.5" fill="#3a2f25"/>
+<text x="520" y="380.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">正身椽 plain rafters</text>
+<line x1="515" y1="372.0" x2="530.0" y2="306.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="530.0" cy="306.0" r="3.5" fill="#3a2f25"/>
+<text x="396" y="440.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">翼角椽 wing rafters</text>
+<line x1="390" y1="432.0" x2="326.0" y2="318.8207245492968" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="326.0" cy="318.8" r="3.5" fill="#3a2f25"/>
+<text x="396" y="470.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">老角梁 old corner beam</text>
+<line x1="390" y1="462.0" x2="278.0" y2="262.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="278.0" cy="262.0" r="3.5" fill="#3a2f25"/>
+<text x="396" y="500.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">仔角梁 young corner beam</text>
+<line x1="390" y1="492.0" x2="202.0" y2="338.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="202.0" cy="338.0" r="3.5" fill="#3a2f25"/>
+<text x="20" y="560" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">B  Elevation of the eave line</text>
+<polyline points="60.0,618.0 65.0,620.7 70.0,623.4 75.0,626.1 80.0,628.7 85.0,631.2 90.0,633.7 95.0,636.1 100.0,638.4 105.0,640.8 110.0,643.0 115.0,645.2 120.0,647.4 125.0,649.5 130.0,651.6 135.0,653.5 140.0,655.5 145.0,657.4 150.0,659.2 155.0,661.0 160.0,662.7 165.0,664.4 170.0,666.0 175.0,667.6 180.0,669.1 185.0,670.6 190.0,672.0 195.0,673.4 200.0,674.7 205.0,675.9 210.0,677.1 215.0,678.3 220.0,679.3 225.0,680.4 230.0,681.4 235.0,682.3 240.0,683.2 245.0,684.0 250.0,684.8 255.0,685.5 260.0,686.2 265.0,686.8 270.0,687.3 275.0,687.8 280.0,688.3 285.0,688.7 290.0,689.0 295.0,689.3 300.0,689.6 305.0,689.8 310.0,689.9 315.0,690.0 320.0,690.0 325.0,690.0 330.0,690.0 335.0,690.0 340.0,690.0 345.0,690.0 350.0,690.0 355.0,690.0 360.0,690.0 365.0,690.0 370.0,690.0 375.0,690.0 380.0,690.0 385.0,690.0 390.0,690.0 395.0,690.0 400.0,690.0 405.0,690.0 410.0,690.0 415.0,690.0 420.0,690.0 425.0,690.0 430.0,690.0 435.0,690.0 440.0,690.0 445.0,690.0 450.0,690.0 455.0,690.0 460.0,690.0 465.0,690.0 470.0,690.0 475.0,690.0 480.0,690.0 485.0,690.0 490.0,690.0 495.0,690.0 500.0,690.0 505.0,690.0 510.0,690.0 515.0,690.0 520.0,690.0 525.0,690.0 530.0,690.0 535.0,690.0 540.0,690.0 545.0,690.0 550.0,690.0 555.0,690.0 560.0,690.0 565.0,690.0 570.0,690.0 575.0,690.0 580.0,690.0 585.0,690.0 590.0,690.0 595.0,690.0 600.0,690.0 605.0,690.0 610.0,690.0 615.0,690.0 620.0,690.0 625.0,690.0 630.0,690.0 635.0,690.0 640.0,690.0 645.0,690.0 650.0,690.0 655.0,690.0 660.0,690.0 665.0,690.0 670.0,690.0 675.0,690.0 680.0,690.0" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<line x1="60.0" y1="690.0" x2="680.0" y2="690.0" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="50.0" y1="618.0" x2="50.0" y2="690.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="44.0" y1="618.0" x2="56.0" y2="618.0" stroke="#3a2f25" stroke-width="1.5"/>
+<line x1="44.0" y1="690.0" x2="56.0" y2="690.0" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="90.0" y="602.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">翘四: lift 4 椽径</text>
+<text x="400" y="662.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">正身 plain eave, level</text>
+<rect x="390.0" y="718.0" width="18" height="18" fill="#d4c2a0" stroke="#3a2f25" stroke-width="1.5"/>
+<text x="420.0" y="736.0" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">椽径 d: one rafter diameter</text>
+</svg>

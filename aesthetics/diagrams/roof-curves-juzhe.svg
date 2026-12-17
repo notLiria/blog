@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<line x1="30" y1="352" x2="430.0" y2="352" stroke="#3a2f25" stroke-width="1.5"/>
+<polygon points="60.0,330 60.0,330.0 150.0,290.0 240.0,238.0 330.0,174.0 420.0,90.0 420.0,330" fill="#e8dcc6" opacity="0.7"/>
+<line x1="60.0" y1="330.0" x2="420.0" y2="90.0" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="7 6"/>
+<polyline points="60.0,330.0 150.0,290.0 240.0,238.0 330.0,174.0 420.0,90.0" fill="none" stroke="#3a2f25" stroke-width="3"/>
+<line x1="420.0" y1="70.0" x2="420.0" y2="352" stroke="#3a2f25" stroke-width="1" stroke-dasharray="2 4"/>
+<circle cx="60.0" cy="330.0" r="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="150.0" cy="290.0" r="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="240.0" cy="238.0" r="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="330.0" cy="174.0" r="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="420.0" cy="90.0" r="8" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="316.0" y1="150.0" x2="316.0" y2="174.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="226.0" y1="210.0" x2="226.0" y2="238.0" stroke="#3a2f25" stroke-width="2"/>
+<line x1="136.0" y1="270.0" x2="136.0" y2="290.0" stroke="#3a2f25" stroke-width="2"/>
+<text x="500" y="395" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">橑檐方</text>
+<text x="500" y="419" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">eave purlin</text>
+<line x1="494" y1="389" x2="69.0" y2="330.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="69.0" cy="330.0" r="3.5" fill="#3a2f25"/>
+<text x="500" y="320" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">下平槫</text>
+<text x="500" y="344" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">lower purlin</text>
+<line x1="494" y1="314" x2="159.0" y2="290.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="159.0" cy="290.0" r="3.5" fill="#3a2f25"/>
+<text x="500" y="245" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">中平槫</text>
+<text x="500" y="269" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">middle purlin</text>
+<line x1="494" y1="239" x2="249.0" y2="238.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="249.0" cy="238.0" r="3.5" fill="#3a2f25"/>
+<text x="500" y="170" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">上平槫</text>
+<text x="500" y="194" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">upper purlin</text>
+<line x1="494" y1="164" x2="339.0" y2="174.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="339.0" cy="174.0" r="3.5" fill="#3a2f25"/>
+<text x="500" y="95" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">脊槫</text>
+<text x="500" y="119" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">ridge purlin</text>
+<line x1="494" y1="89" x2="429.0" y2="90.0" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="429.0" cy="90.0" r="3.5" fill="#3a2f25"/>
+<text x="40" y="30" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">虚线 straight line, eave to ridge</text>
+<text x="40" y="56" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">实线 举折 curve</text>
+<text x="40" y="82" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">举 16 尺 = 1/3 of 48 尺 span</text>
+<text x="40" y="108" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">折 1.6, 0.8, 0.4 尺</text>
+</svg>

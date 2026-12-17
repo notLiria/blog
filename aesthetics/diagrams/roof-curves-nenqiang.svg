@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<style>text{paint-order:stroke;stroke:#fffdf8;stroke-width:3px;stroke-linejoin:round}</style>
+<line x1="330.0" y1="278.1" x2="196.3" y2="346.2" stroke="#3a2f25" stroke-width="1.5" stroke-dasharray="3 5"/>
+<polygon points="654.1,98.4 324.1,266.6 335.9,289.7 665.9,121.6" fill="#d4c2a0" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="324.0,248.1 376.0,254.1 360.0,280.1 316.0,282.1" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<polygon points="342.1,259.0 93.6,146.5 85.3,164.7 333.9,277.3" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<circle cx="656" cy="144" r="22" fill="#e8dcc6" stroke="#3a2f25" stroke-width="2"/>
+<path d="M284.5,240.9 A60,60 0 0 1 391.5,240.9" fill="none" stroke="#3a2f25" stroke-width="2"/>
+<text x="268" y="194.14339833316149" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">122° to 130°</text>
+<text x="470" y="300" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">老戗 old prop</text>
+<line x1="465" y1="292" x2="500" y2="191.52407191910862" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="500.0" cy="191.5" r="3.5" fill="#3a2f25"/>
+<text x="30" y="80" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">嫩戗 young prop</text>
+<line x1="150" y1="86" x2="115.42823846914067" y2="167.56596340348386" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="115.4" cy="167.6" r="3.5" fill="#3a2f25"/>
+<text x="470" y="360" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">菱角木 + 扁担木</text>
+<text x="470" y="384" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">wedge blocks under the 嫩戗</text>
+<line x1="465" y1="352" x2="366" y2="272.1433983331615" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="366.0" cy="272.1" r="3.5" fill="#3a2f25"/>
+<text x="560" y="50" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start" font-weight="bold">戗根 on the</text>
+<text x="560" y="74" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">ridge purlin</text>
+<line x1="615" y1="80" x2="656" y2="130" stroke="#3a2f25" stroke-width="1"/>
+<circle cx="656.0" cy="130.0" r="3.5" fill="#3a2f25"/>
+<text x="30" y="330" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">点线 the 老戗 carried on:</text>
+<text x="30" y="356" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">a plain corner would stop here</text>
+<text x="30" y="410" font-size="20" font-family="Noto Serif SC, serif" fill="#3a2f25" text-anchor="start">两个锐角相等: both slopes about 27°</text>
+</svg>

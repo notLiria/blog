@@ -4710,6 +4710,60 @@
 },
 {
 "kind": "section",
+"id": "roof-curves",
+"zh": "",
+"en": "76 - 屋面曲线与翼角 Roof curves and 翼角: why Chinese roofs bend",
+"short": "屋面曲线 Roof curves and 翼角",
+"eras": [
+"qin-han",
+"sui-tang",
+"song",
+"liao-jin",
+"ming",
+"qing"
+],
+"topic": "architecture",
+"summary": "The curves of a Chinese roof: 举折 and 举架 slopes, 生起, the 翼角 corner lift, southern 发戗, the ridge, and roofs in miniature, with measurements and rules.",
+"headings": [
+"Index",
+"1. 举折, 举架 and 提栈: the concave slope in section",
+"1.1 Song 举折 (营造法式 卷五)",
+"1.2 A worked example",
+"1.3 Qing 举架 (工程做法则例)",
+"1.4 Suzhou 提栈 (营造法原)",
+"1.5 Tang roofs are flatter",
+"2. 生起: corner columns taller than the middle ones",
+"3. 翼角: the corner wing",
+"3.1 The parts",
+"3.2 Song: 生出 and the 造檐之制",
+"3.3 Qing: 冲三翘四",
+"4. Southern 发戗: the sharp corner",
+"4.1 The numbers for 嫩戗发戗",
+"4.2 Where to see it",
+"4.3 Huizhou, Lingnan, Minnan",
+"4.4 Why the regions differ",
+"5. The ridge curve",
+"6. Curved members that echo the roof",
+"7. Roofs in miniature: 天宫楼阁 and the caisson",
+"7.1 Jingtu Temple, Yingxian (Jin)",
+"7.2 Bojia Jiaocang Hall, Datong (Liao, 1038)",
+"7.3 The Fashi 小木作 rules",
+"8. Through time and place",
+"9. Published measurements",
+"10. Measured on the photos",
+"11. Rules that fit",
+"11.1 The slope: about 25° at the eave, about 43° at the ridge",
+"11.2 How big the corner lift is: about 1/11 of the eave column",
+"11.3 Where the lift starts: in the end bay, not at the corner column",
+"11.4 The shape: a curve that keeps getting steeper",
+"Still to find",
+"Sources"
+],
+"file": "aesthetics/atlas/sections/76-roof-curves.md",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "section",
 "id": "research-gaps",
 "zh": "",
 "en": "Research gaps: still to find",
@@ -4774,6 +4828,7 @@
 "瓷器纹饰 Porcelain motifs",
 "漆器 Lacquer",
 "十二章 补子 Twelve Symbols and rank badges",
+"屋面曲线 Roof curves and 翼角",
 "Drawings checked against originals"
 ],
 "file": "aesthetics/atlas/sections/98-research-gaps.md",
@@ -22770,6 +22825,278 @@
 "license": "CC0",
 "file": "aesthetics/atlas/photos/_twelve-symbols-rank-badges/18.jpg",
 "page": "sections/twelve-symbols-rank-badges.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/01.jpg",
+"zh": "",
+"en": "Nanchan Temple Great Hall (南禅寺大殿, Tang, 782), front: very low, long eave, the end of the ridge turning up. Taken from the courtyard with a wide lens, nearly square-on, so the whole eave line and ridge can be measured, with some barrel distortion at the edges.",
+"eras": [
+"sui-tang"
+],
+"period": "",
+"summary": "Nanchan Temple Great Hall (南禅寺大殿, Tang, 782), front: very low, long eave, the end of the ridge turning up. Taken from the courtyard with a wide lens, nearly square-on, so the whole eave line and ridge can be measured, with some barrel distortion at the edges.",
+"place": "Wutai, Shanxi",
+"own": false,
+"license": "CC BY-SA 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/01.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/02.jpg",
+"zh": "",
+"en": "Nanchan Great Hall seen from the end (side) wall: the roof slope profile and the eave rising at the corners. Wide lens, a little oblique (about 15 degrees off square), so slopes read roughly but not exactly.",
+"eras": [],
+"period": "",
+"summary": "Nanchan Great Hall seen from the end (side) wall: the roof slope profile and the eave rising at the corners. Wide lens, a little oblique (about 15 degrees off square), so slopes read roughly but not exactly.",
+"place": "Wutai, Shanxi",
+"own": false,
+"license": "CC BY-SA 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/02.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/03.jpg",
+"zh": "",
+"en": "Nanchan Great Hall, eave corner from the side and below: the bracket set at the corner, the eave rafters ending in a straight row and the 檐口 curving up at the tip. Not an elevation; look at how the rafter ends climb toward the corner.",
+"eras": [],
+"period": "",
+"summary": "Nanchan Great Hall, eave corner from the side and below: the bracket set at the corner, the eave rafters ending in a straight row and the 檐口 curving up at the tip. Not an elevation; look at how the rafter ends climb toward the corner.",
+"place": "Wutai, Shanxi",
+"own": false,
+"license": "CC BY-SA 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/03.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/04.jpg",
+"zh": "",
+"en": "Foguang Temple East Hall (佛光寺东大殿, Tang, 857), long side elevation: a four-slope hip roof of very gentle pitch with an eave that curves up at both ends. Taken a little oblique from one end (about 20 degrees), so the eave line can be traced but the left-hand end is foreshortened.",
+"eras": [
+"sui-tang"
+],
+"period": "",
+"summary": "Foguang Temple East Hall (佛光寺东大殿, Tang, 857), long side elevation: a four-slope hip roof of very gentle pitch with an eave that curves up at both ends. Taken a little oblique from one end (about 20 degrees), so the eave line can be traced but the left-hand end is foreshortened.",
+"place": "Wutai, Shanxi",
+"own": false,
+"license": "CC BY-SA 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/04.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/05.jpg",
+"zh": "",
+"en": "Foguang East Hall, corner from below: the corner bracket set, 角梁 end and the fan of rafters under the lifted corner. A close-up, not square-on; good for seeing how the rafters spread toward the corner.",
+"eras": [
+"sui-tang"
+],
+"period": "2011",
+"summary": "Foguang East Hall, corner from below: the corner bracket set, 角梁 end and the fan of rafters under the lifted corner. A close-up, not square-on; good for seeing how the rafters spread toward the corner.",
+"place": "Wutai, Shanxi",
+"own": false,
+"license": "CC BY-SA 3.0",
+"file": "aesthetics/atlas/photos/_roof-curves/05.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/06.jpg",
+"zh": "",
+"en": "Hall of Preserving Harmony (保和殿, Qing): wide front elevation of a double-eave 歇山 palace hall. Taken about 25 degrees off square from the right, so the upper eave line and the corner lifts are visible but cannot be measured without correcting the angle.",
+"eras": [
+"qing"
+],
+"period": "10 January 2015",
+"summary": "Hall of Preserving Harmony (保和殿, Qing): wide front elevation of a double-eave 歇山 palace hall. Taken about 25 degrees off square from the right, so the upper eave line and the corner lifts are visible but cannot be measured without correcting the angle.",
+"place": "Forbidden City, Beijing",
+"own": false,
+"license": "CC BY-SA 2.0",
+"file": "aesthetics/atlas/photos/_roof-curves/06.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/07.jpg",
+"zh": "",
+"en": "Hall of Central Harmony (中和殿, Qing): square-plan pavilion hall with a pyramid roof; four equal curved hip lines rise to the finial. Oblique corner view, not square-on; the hip curve (the 角脊 line) is the thing to trace.",
+"eras": [
+"qing"
+],
+"period": "10 January 2020",
+"summary": "Hall of Central Harmony (中和殿, Qing): square-plan pavilion hall with a pyramid roof; four equal curved hip lines rise to the finial. Oblique corner view, not square-on; the hip curve (the 角脊 line) is the thing to trace.",
+"place": "Forbidden City, Beijing",
+"own": false,
+"license": "CC0",
+"file": "aesthetics/atlas/photos/_roof-curves/07.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/08.jpg",
+"zh": "",
+"en": "Corner of a double-eave hall in the Forbidden City from below: painted brackets, the lifted corner, ridge beasts. A close-up looking up, not square-on.",
+"eras": [],
+"period": "",
+"summary": "Corner of a double-eave hall in the Forbidden City from below: painted brackets, the lifted corner, ridge beasts. A close-up looking up, not square-on.",
+"place": "Beijing, Forbidden City (故宫)",
+"own": true,
+"license": "own photo",
+"file": "aesthetics/atlas/photos/_roof-curves/08.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/09.jpg",
+"zh": "",
+"en": "Flying-eave corner of a hall with green glazed tiles, from below: the rafter ends rise toward the tip. Close-up from below, not square-on.",
+"eras": [],
+"period": "",
+"summary": "Flying-eave corner of a hall with green glazed tiles, from below: the rafter ends rise toward the tip. Close-up from below, not square-on.",
+"place": "Datong, Shanxi",
+"own": true,
+"license": "own photo",
+"file": "aesthetics/atlas/photos/_roof-curves/09.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/10.jpg",
+"zh": "",
+"en": "Upswept hip eave of a hall in Datong, green glazed tiles with ridge beasts, side-on and from below. Not an elevation, but the whole lift from plain eave to tip is in frame.",
+"eras": [],
+"period": "",
+"summary": "Upswept hip eave of a hall in Datong, green glazed tiles with ridge beasts, side-on and from below. Not an elevation, but the whole lift from plain eave to tip is in frame.",
+"place": "Datong, Shanxi",
+"own": true,
+"license": "own photo",
+"file": "aesthetics/atlas/photos/_roof-curves/10.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/11.jpg",
+"zh": "",
+"en": "Water pavilion in the Humble Administrator's Garden (拙政园), Suzhou: a long Jiangnan front elevation with both eave corners swept up in hooks. Taken nearly square-on across the pond, so the eave line from corner to corner can be traced.",
+"eras": [],
+"period": "",
+"summary": "Water pavilion in the Humble Administrator's Garden (拙政园), Suzhou: a long Jiangnan front elevation with both eave corners swept up in hooks. Taken nearly square-on across the pond, so the eave line from corner to corner can be traced.",
+"place": "Suzhou, Jiangsu",
+"own": false,
+"license": "CC BY-SA 3.0",
+"file": "aesthetics/atlas/photos/_roof-curves/11.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/12.jpg",
+"zh": "",
+"en": "Garden pavilion in Suzhou from a low angle: the four tall hooked corners of a Jiangnan pyramid roof, each a 老戗 with a 嫩戗 standing on its end. Oblique, not square-on; look at the angle where each hook leaves the hip line.",
+"eras": [],
+"period": "",
+"summary": "Garden pavilion in Suzhou from a low angle: the four tall hooked corners of a Jiangnan pyramid roof, each a 老戗 with a 嫩戗 standing on its end. Oblique, not square-on; look at the angle where each hook leaves the hip line.",
+"place": "Humble Administrator's Garden, Suzhou",
+"own": false,
+"license": "CC BY-SA 3.0",
+"file": "aesthetics/atlas/photos/_roof-curves/12.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/13.jpg",
+"zh": "",
+"en": "Xuanmiao Temple (玄妙观), Suzhou: a Jiangnan 歇山 hall whose eave corners and main-ridge ends all hook up. Taken oblique from the front-left, so not measurable as an elevation.",
+"eras": [],
+"period": "2015-04-23",
+"summary": "Xuanmiao Temple (玄妙观), Suzhou: a Jiangnan 歇山 hall whose eave corners and main-ridge ends all hook up. Taken oblique from the front-left, so not measurable as an elevation.",
+"place": "Xuanmiao Temple (玄妙观), Suzhou",
+"own": false,
+"license": "CC BY-SA 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/13.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/14.jpg",
+"zh": "",
+"en": "Hualin Temple Great Hall (华林寺大殿, Fuzhou, Northern Song, 964): a deep eave running nearly flat and lifting gently at the corner. Taken from the front-left, about 30 degrees off square.",
+"eras": [
+"song"
+],
+"period": "2012-03-04",
+"summary": "Hualin Temple Great Hall (华林寺大殿, Fuzhou, Northern Song, 964): a deep eave running nearly flat and lifting gently at the corner. Taken from the front-left, about 30 degrees off square.",
+"place": "Hualin Temple (华林寺) Great Hall, Fuzhou",
+"own": false,
+"license": "CC BY-SA 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/14.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/15.jpg",
+"zh": "",
+"en": "Gao Yi que (高颐阙, Eastern Han, about 209 CE): the stone roof of the gate tower copies a timber roof. The eave line here is straight with no corner lift, the Han norm. Seen from a low side angle, not an elevation.",
+"eras": [
+"qin-han"
+],
+"period": "Eastern Han, 209 CE or soon after",
+"summary": "Gao Yi que (高颐阙, Eastern Han, about 209 CE): the stone roof of the gate tower copies a timber roof. The eave line here is straight with no corner lift, the Han norm. Seen from a low side angle, not an elevation.",
+"place": "Ya'an, Sichuan",
+"own": false,
+"license": "CC0",
+"file": "aesthetics/atlas/photos/_roof-curves/15.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/16.jpg",
+"zh": "",
+"en": "Han watchtower model (Eastern Han, green-glazed earthenware, H 104.1 cm): straight roof lines, tile ribs and a brace-and-bracket body. Studio view from the front-left; the Han roof as a straight-sided hip.",
+"eras": [
+"qin-han"
+],
+"period": "1st to early 3rd century (Eastern Han)",
+"summary": "Han watchtower model (Eastern Han, green-glazed earthenware, H 104.1 cm): straight roof lines, tile ribs and a brace-and-bracket body. Studio view from the front-left; the Han roof as a straight-sided hip.",
+"place": "Metropolitan Museum of Art, 1984.397a,b (Open Access)",
+"own": false,
+"license": "Public domain (Met Open Access)",
+"file": "aesthetics/atlas/photos/_roof-curves/16.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/17.jpg",
+"zh": "",
+"en": "Caisson in the main hall of Jingtu Temple (净土寺大雄宝殿), Yingxian: an octagonal well with a dragon at its centre, ringed by small pavilions (天宫楼阁) with bracketed eaves and upturned corners. Looking straight up; not an elevation.",
+"eras": [
+"liao-jin"
+],
+"period": "3 July 2026",
+"summary": "Caisson in the main hall of Jingtu Temple (净土寺大雄宝殿), Yingxian: an octagonal well with a dragon at its centre, ringed by small pavilions (天宫楼阁) with bracketed eaves and upturned corners. Looking straight up; not an elevation.",
+"place": "Yingxian, Shanxi",
+"own": false,
+"license": "CC0 1.0",
+"file": "aesthetics/atlas/photos/_roof-curves/17.jpg",
+"page": "sections/roof-curves.html"
+},
+{
+"kind": "photo",
+"id": "_roof-curves/18.jpg",
+"zh": "",
+"en": "天宫楼阁 and arched bridge at the rear window of the Bojia Jiaocang Hall (薄伽教藏殿, Datong, Liao 1038): miniature hip-and-gable roofs with lifted corners on bracket bands. Close view from the side; shows the tiny roofs, not measurable.",
+"eras": [
+"liao-jin"
+],
+"period": "published 2024",
+"summary": "天宫楼阁 and arched bridge at the rear window of the Bojia Jiaocang Hall (薄伽教藏殿, Datong, Liao 1038): miniature hip-and-gable roofs with lifted corners on bracket bands. Close view from the side; shows the tiny roofs, not measurable.",
+"place": "Datong, Shanxi (hall built 1038, Liao)",
+"own": false,
+"license": "CC BY 4.0",
+"file": "aesthetics/atlas/photos/_roof-curves/18.jpg",
+"page": "sections/roof-curves.html"
 },
 {
 "kind": "photo",

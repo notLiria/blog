@@ -239,3 +239,26 @@ figure.diagram figcaption{font-size:.88em;color:var(--muted,#888);margin-top:6px
 .disclaimer{background:#f6f1e7;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
 .disclaimer .wrap{padding-block:6px}
 footer .disc{margin-top:10px;font-size:12.5px;line-height:1.5}
+/* Search: the box in the header, the search page (search.html) and the marked words on a page a result opens (web/search.js) */
+header.top form.hq{margin-left:auto}
+header.top form.hq input{width:170px;font:inherit;font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+header.top form.hq input:focus{outline:2px solid var(--lv);outline-offset:0;width:220px}
+form.sq input{width:100%;font:inherit;font-size:19px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+form.sq input:focus{outline:2px solid var(--lv);outline-offset:0}
+#sstat{margin:10px 0 18px;font-size:14px}
+.shit{border-top:1px solid var(--line);padding:14px 0 10px}
+.shit h2{font-size:20px;margin:0 0 6px}
+.shit h2 a{color:var(--ink);text-decoration:none}
+.shit h2 a:hover{color:var(--zhu)}
+.shit h2 small{font-family:Inter,sans-serif;font-weight:500;font-size:13px;color:var(--mute);margin-left:10px}
+.snip{display:block;color:var(--ink);text-decoration:none;padding:6px 10px;margin:0 -10px;border-radius:6px;font-size:15px;line-height:1.5}
+.snip:hover{background:var(--panel);color:var(--ink)}
+.snip b{display:block;font-size:13px;font-weight:600;color:var(--lv)}
+.snip mark,mark.hl{background:light-dark(#f6dc8a,#6b5a1c);color:inherit;border-radius:2px;padding:0 1px}
+mark.hl.cur{background:light-dark(#f0a868,#a8501f);outline:2px solid var(--zhu)}
+button.smore,button.sall{font:inherit;font-size:14px;color:var(--lv);background:none;border:0;padding:4px 0;cursor:pointer}
+button.sall{display:block;margin:18px 0;padding:8px 14px;border:1px solid var(--line);border-radius:6px}
+.hlbar{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:6px;align-items:center;padding:6px 8px 6px 12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.15);font-size:14px}
+.hlbar button{font:inherit;background:none;border:1px solid var(--line);border-radius:5px;color:var(--ink);cursor:pointer;padding:1px 8px}
+.hlbar a{text-decoration:none}
+@media (max-width:700px){header.top form.hq{margin-left:0;flex-basis:100%}header.top form.hq input,header.top form.hq input:focus{width:100%}}
