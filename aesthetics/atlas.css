@@ -195,7 +195,11 @@ body.lb-on{overflow:hidden}
 .lb button:hover{color:#fff}
 .lb-x{top:6px;right:10px}.lb-p{left:6px;top:50%;transform:translateY(-50%)}.lb-n{right:6px;top:50%;transform:translateY(-50%)}
 .lb.one .lb-p,.lb.one .lb-n{display:none}
-@media (max-width:700px){.lb{padding:44px 8px 12px}.lb-p,.lb-n{top:auto;bottom:8px;transform:none}}
+.lb{--sw:calc(100vw - 128px)}
+.lb img.sized{width:min(var(--w) * 1px, var(--sw), (100vh - 190px) * var(--w) / var(--h));height:auto;aspect-ratio:var(--w) / var(--h)}
+.lb.wait img{visibility:hidden}
+.lb.wait figure::before{content:"Loading…";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#a9a195;font-size:14px}
+@media (max-width:700px){.lb{padding:44px 8px 12px;--sw:calc(100vw - 16px)}.lb-p,.lb-n{top:auto;bottom:8px;transform:none}}
 /* eras: chips on pages, the filter bar, the eras overview and photo strips */
 p.eras{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
 p.eras a{font-size:13px;padding:2px 9px;border:1px solid var(--line);border-radius:99px;color:var(--mute);text-decoration:none;background:var(--panel)}
@@ -262,3 +266,9 @@ button.sall{display:block;margin:18px 0;padding:8px 14px;border:1px solid var(--
 .hlbar button{font:inherit;background:none;border:1px solid var(--line);border-radius:5px;color:var(--ink);cursor:pointer;padding:1px 8px}
 .hlbar a{text-decoration:none}
 @media (max-width:700px){header.top form.hq{margin-left:0;flex-basis:100%}header.top form.hq input,header.top form.hq input:focus{width:100%}}
+p.tagchips span{font-size:13px;color:var(--mute);padding:2px 4px 2px 0}
+.tagrows{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.tagrows a{display:flex;gap:8px;align-items:baseline;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:15px}
+.tagrows a b{font-weight:500}
+.tagrows a span{font-size:13px;color:var(--mute)}
+.tagrows a:hover{border-color:var(--zhu);color:var(--zhu)}

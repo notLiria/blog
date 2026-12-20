@@ -91,12 +91,19 @@
       const q = box.value.trim();
       history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
       document.title = q ? q + ' · Search' : 'Search';
-      const ts = terms(q);
-      if (!ts.length) { res.innerHTML = ''; stat.textContent = `Search ${flat.length.toLocaleString()} paragraphs on ${pages.length} pages.`; return; }
+      const tagq = [];
+      const words = q.replace(/(^|\s)tag:(\S+)/gi, (_, sp, v) => { tagq.push(fold(v)); return sp; }).trim();
+      const ts = terms(words);
+      if (!ts.length && !tagq.length) { res.innerHTML = ''; stat.textContent = `Search ${flat.length.toLocaleString()} paragraphs on ${pages.length} pages. Add tag:circular (or any tag) to keep to one tag.`; return; }
       const t0 = performance.now();
-      const whole = fold(q.replace(/"/g, ''));
+      const allowed = tagq.length ? new Set(pages.map((pg, i) => tagq.every(t => (pg.g || []).some(g => g === t || g.endsWith('-' + t))) ? i : -1).filter(i => i >= 0)) : null;
+      const whole = fold(words.replace(/"/g, ''));
       const hits = new Map();
-      for (const b of flat) {
+      if (!ts.length) {
+        for (const i of allowed) { const b = flat.find(x => x.pi === i); if (b) hits.set(i, { pi: i, best: 0, bs: [[0, b]] }); }
+      }
+      for (const b of ts.length ? flat : []) {
+        if (allowed && !allowed.has(b.pi)) continue;
         const pg = pages[b.pi], fh = pg.fh[b.hi] || '';
         let inText = 0, ok = true, score = 0;
         for (const t of ts) {
@@ -114,14 +121,15 @@
         h.bs.push([score, b]);
         if (score > h.best) h.best = score;
       }
-      const ranked = [...hits.values()].map(h => ({ ...h, rank: h.best + Math.log2(1 + h.bs.length) })).sort((x, y) => y.rank - x.rank);
+      const ranked = [...hits.values()].map(h => ({ ...h, rank: h.best + Math.log2(1 + h.bs.length) })).sort((x, y) => y.rank - x.rank || pages[x.pi].t.localeCompare(pages[y.pi].t));
       const nb = ranked.reduce((s, h) => s + h.bs.length, 0);
       const ms = performance.now() - t0;
       stat.textContent = ranked.length
         ? `${nb.toLocaleString()} paragraph${nb === 1 ? '' : 's'} on ${ranked.length} page${ranked.length === 1 ? '' : 's'} (${ms < 1 ? '<1' : Math.round(ms)} ms)`
         : `Nothing found for ${q}.`;
+      if (!ts.length && ranked.length) stat.textContent = `${ranked.length} page${ranked.length === 1 ? '' : 's'} tagged ${tagq.join(' + ')}`;
       const kind = { sections: 'Reading', models: '3D model', patterns: 'Pattern', topics: 'Topic' };
-      const hl = encodeURIComponent(q);
+      const hl = encodeURIComponent(words);
       let o = '';
       for (const h of ranked.slice(0, shown)) {
         const pg = pages[h.pi];
